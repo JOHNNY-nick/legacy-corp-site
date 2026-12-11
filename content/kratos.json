@@ -1,0 +1,656 @@
+{
+  "title": "Kratos, partage de fichiers sécurisé | Legacy Corporation",
+  "meta_description": "Logiciel de partage de fichiers sécurisé et souverain. Entreprise : vos données restent chez vous. Particulier : entre proches et entre vos appareils.",
+  "shape": "brand/kratos-symbol-glass-D.svg",
+  "glass_paint": {
+    "strength": 0.35,
+    "glow": 0.9,
+    "lines": [
+      {
+        "points": [
+          [
+            0.3154,
+            0.2433
+          ],
+          [
+            0.3282,
+            0.2476
+          ],
+          [
+            0.3432,
+            0.2527
+          ],
+          [
+            0.3602,
+            0.2585
+          ],
+          [
+            0.3784,
+            0.2646
+          ],
+          [
+            0.3975,
+            0.271
+          ],
+          [
+            0.417,
+            0.2775
+          ],
+          [
+            0.4364,
+            0.2838
+          ],
+          [
+            0.4551,
+            0.2898
+          ],
+          [
+            0.4727,
+            0.2954
+          ],
+          [
+            0.4897,
+            0.3005
+          ],
+          [
+            0.5069,
+            0.3055
+          ],
+          [
+            0.5242,
+            0.3105
+          ],
+          [
+            0.5415,
+            0.3153
+          ],
+          [
+            0.5589,
+            0.3201
+          ],
+          [
+            0.5762,
+            0.3249
+          ],
+          [
+            0.5933,
+            0.3297
+          ],
+          [
+            0.6103,
+            0.3345
+          ],
+          [
+            0.627,
+            0.3393
+          ],
+          [
+            0.6433,
+            0.3442
+          ],
+          [
+            0.6595,
+            0.3492
+          ],
+          [
+            0.6757,
+            0.3542
+          ],
+          [
+            0.6917,
+            0.3592
+          ],
+          [
+            0.7076,
+            0.3643
+          ],
+          [
+            0.7233,
+            0.3693
+          ],
+          [
+            0.7388,
+            0.3744
+          ],
+          [
+            0.7539,
+            0.3794
+          ],
+          [
+            0.7687,
+            0.3845
+          ],
+          [
+            0.783,
+            0.3896
+          ],
+          [
+            0.7969,
+            0.3948
+          ],
+          [
+            0.8104,
+            0.3999
+          ],
+          [
+            0.8235,
+            0.4049
+          ],
+          [
+            0.8362,
+            0.41
+          ],
+          [
+            0.8486,
+            0.4151
+          ],
+          [
+            0.8607,
+            0.4202
+          ],
+          [
+            0.8725,
+            0.4254
+          ],
+          [
+            0.8839,
+            0.4306
+          ],
+          [
+            0.895,
+            0.4359
+          ],
+          [
+            0.9058,
+            0.4413
+          ],
+          [
+            0.9164,
+            0.4469
+          ],
+          [
+            0.9269,
+            0.4529
+          ],
+          [
+            0.9375,
+            0.4594
+          ],
+          [
+            0.9481,
+            0.4663
+          ],
+          [
+            0.9583,
+            0.4733
+          ],
+          [
+            0.9682,
+            0.4803
+          ],
+          [
+            0.9775,
+            0.487
+          ],
+          [
+            0.986,
+            0.4933
+          ],
+          [
+            0.9935,
+            0.4988
+          ],
+          [
+            1.0,
+            0.5035
+          ]
+        ],
+        "color": "#ffd08a",
+        "width": 0.007,
+        "shade": {
+          "color": "#7a1410",
+          "strength": 0.6,
+          "glow": 0.35
+        }
+      },
+      {
+        "points": [
+          [
+            0.0082,
+            0.5553
+          ],
+          [
+            0.0207,
+            0.5587
+          ],
+          [
+            0.0355,
+            0.5628
+          ],
+          [
+            0.0522,
+            0.5673
+          ],
+          [
+            0.0702,
+            0.5721
+          ],
+          [
+            0.0891,
+            0.577
+          ],
+          [
+            0.1086,
+            0.5818
+          ],
+          [
+            0.1281,
+            0.5863
+          ],
+          [
+            0.1472,
+            0.5902
+          ],
+          [
+            0.1655,
+            0.5935
+          ],
+          [
+            0.1836,
+            0.5961
+          ],
+          [
+            0.2023,
+            0.5982
+          ],
+          [
+            0.2214,
+            0.5999
+          ],
+          [
+            0.2408,
+            0.6014
+          ],
+          [
+            0.2602,
+            0.6027
+          ],
+          [
+            0.2796,
+            0.6039
+          ],
+          [
+            0.2988,
+            0.6051
+          ],
+          [
+            0.3176,
+            0.6064
+          ],
+          [
+            0.3358,
+            0.608
+          ],
+          [
+            0.3532,
+            0.6098
+          ],
+          [
+            0.3701,
+            0.6118
+          ],
+          [
+            0.3867,
+            0.6138
+          ],
+          [
+            0.4029,
+            0.6159
+          ],
+          [
+            0.4188,
+            0.618
+          ],
+          [
+            0.4343,
+            0.6202
+          ],
+          [
+            0.4495,
+            0.6226
+          ],
+          [
+            0.4643,
+            0.6251
+          ],
+          [
+            0.4788,
+            0.6279
+          ],
+          [
+            0.493,
+            0.6309
+          ],
+          [
+            0.5068,
+            0.6342
+          ],
+          [
+            0.5204,
+            0.6378
+          ],
+          [
+            0.5336,
+            0.6416
+          ],
+          [
+            0.5466,
+            0.6457
+          ],
+          [
+            0.5592,
+            0.6499
+          ],
+          [
+            0.5715,
+            0.6543
+          ],
+          [
+            0.5833,
+            0.659
+          ],
+          [
+            0.5948,
+            0.6638
+          ],
+          [
+            0.6058,
+            0.6689
+          ],
+          [
+            0.6163,
+            0.6743
+          ],
+          [
+            0.6263,
+            0.6799
+          ],
+          [
+            0.6359,
+            0.6861
+          ],
+          [
+            0.6453,
+            0.6932
+          ],
+          [
+            0.6544,
+            0.7009
+          ],
+          [
+            0.6631,
+            0.7089
+          ],
+          [
+            0.6713,
+            0.7169
+          ],
+          [
+            0.6789,
+            0.7248
+          ],
+          [
+            0.6858,
+            0.7321
+          ],
+          [
+            0.6919,
+            0.7386
+          ],
+          [
+            0.6971,
+            0.7441
+          ]
+        ],
+        "color": "#ffd08a",
+        "width": 0.007,
+        "shade": {
+          "color": "#7a1410",
+          "strength": 0.6,
+          "glow": 0.35
+        }
+      }
+    ]
+  },
+  "glass_rotation": [
+    0,
+    0,
+    0
+  ],
+  "glass_halo": {
+    "colors": [
+      "#ffd08a",
+      "#ff8a2a",
+      "#e0461a",
+      "#8c1a14"
+    ],
+    "size": 2.0,
+    "strength": 0.9,
+    "y": 0.25
+  },
+  "palette": [
+    "#7a1410",
+    "#c2410c",
+    "#d2691e",
+    "#9a2a12",
+    "#0175f2"
+  ],
+  "frame": {
+    "x": [
+      -1.7,
+      1.5,
+      -1.6,
+      -1.4
+    ],
+    "radius": 0.8,
+    "portrait_radius": 3.2,
+    "tablet_radius": 2.2
+  },
+  "glass_tint": {
+    "color": "#b88a62",
+    "mix": 0.4,
+    "distance": 4,
+    "glow": 0.12
+  },
+  "hero": {
+    "kicker": "Partage de fichiers sécurisé",
+    "badge": {
+      "logo": "brand/kratos-logo.svg",
+      "label": "Kratos"
+    },
+    "title": [
+      "Vos données.",
+      "Vos règles."
+    ],
+    "lead": "Kratos est un logiciel de partage de fichiers ultra sécurisé, qui défend la souveraineté et la confidentialité de vos données. Il existe en deux éditions : Kratos Entreprise et Kratos Particulier.",
+    "cta": {
+      "label": "Demander une démo",
+      "href": "#contact",
+      "subject": "[Kratos Entreprise] Demande de démo"
+    },
+    "cta_secondary": {
+      "label": "Bientôt disponible",
+      "note": "Particulier",
+      "soon": true
+    },
+    "ctas_extra": [
+      {
+        "demo_only": true,
+        "label": "Acheter",
+        "href": "boutique/#offre-kratos"
+      }
+    ]
+  },
+  "about": {
+    "title": [
+      "Deux éditions,",
+      "un même principe"
+    ],
+    "text": "Kratos Entreprise est pensé pour les PME et les grandes entreprises : il assure un partage de fichiers sécurisé et professionnel au sein de l'organisation, ainsi que la confidentialité et la souveraineté de ses données. Kratos Particulier permet de transférer des fichiers entre deux personnes, ou entre deux appareils d'un même utilisateur."
+  },
+  "benefits": {
+    "title": [
+      "Confidentiel",
+      "par conception"
+    ],
+    "items": [
+      {
+        "icon": "lock",
+        "text": "Kratos Entreprise : architecture client-serveur et chiffrement fondé sur le protocole Signal. [PROVISOIRE]"
+      },
+      {
+        "icon": "people",
+        "text": "Kratos Particulier : architecture pair-à-pair (peer-to-peer), d'un appareil à l'autre."
+      },
+      {
+        "icon": "globe",
+        "text": "Avec Kratos Entreprise, vos données restent sur votre infrastructure, là où vous la choisissez."
+      },
+      {
+        "icon": "shield",
+        "text": "Avec Kratos Entreprise, vos fichiers ne transitent que par vos propres serveurs. [PROVISOIRE]"
+      }
+    ]
+  },
+  "results": {
+    "title": [
+      "Kratos",
+      "en aperçu"
+    ],
+    "lead": "Maquettes de conception de Kratos Entreprise et Particulier, en attendant les captures du logiciel.",
+    "captures": true,
+    "public": {
+      "title": [
+        "Kratos",
+        "bientôt en images"
+      ],
+      "lead": "Les captures de Kratos seront publiées à sa sortie. Pour découvrir Kratos Entreprise dès maintenant, demandez une démonstration."
+    }
+  },
+  "contact": {
+    "title": [
+      "Reprenez la main",
+      "sur vos données."
+    ],
+    "lead": "Une démo de Kratos Entreprise, une question sur Kratos Particulier ?<br>Écrivez-nous.",
+    "subject": "[Kratos] Demande",
+    "select_label": "Édition",
+    "edition_select": [
+      {
+        "label": "Entreprise — démo",
+        "subject": "[Kratos Entreprise] Demande de démo"
+      },
+      {
+        "label": "Particulier — question",
+        "subject": "[Kratos Particulier] Question"
+      }
+    ]
+  },
+  "more": {
+    "title": "Un logiciel de partage de fichiers sécurisé, hébergé chez vous",
+    "paragraphs": [
+      "Kratos est le logiciel de partage de fichiers de Legacy Corporation, une entreprise tech africaine. Il part d'une question simple : quand vous échangez un fichier, qui le garde ? Avec beaucoup de services de transfert, vos documents passent par les serveurs d'un prestataire que vous ne contrôlez pas, souvent loin du continent.",
+      "Kratos Entreprise s'installe sur les serveurs de votre organisation. Vous possédez toute l'infrastructure et toute la configuration : c'est un partage de fichiers auto-hébergé, pensé pour les PME et les grandes entreprises qui veulent échanger leurs documents en interne sans les confier à un tiers.",
+      "Kratos Particulier sert à transférer des fichiers entre deux personnes, ou entre les appareils d'une même personne, directement d'un appareil à l'autre, en pair-à-pair."
+    ],
+    "link": {
+      "label": "Toutes les questions et nos lectures",
+      "href": "faq/"
+    },
+    "faq_title": "Questions fréquentes sur Kratos",
+    "faq": [
+      {
+        "q": "Où sont stockés les fichiers avec Kratos Entreprise ?",
+        "a": "Sur les serveurs de votre organisation. Kratos Entreprise s'installe chez vous : vous possédez l'infrastructure et la configuration, et Legacy Corporation n'héberge pas vos fichiers."
+      },
+      {
+        "q": "Quelle différence entre Kratos Entreprise et Kratos Particulier ?",
+        "a": "Kratos Entreprise fonctionne en client-serveur, sur l'infrastructure de votre organisation, pour le partage de fichiers en interne. Kratos Particulier fonctionne en pair-à-pair, entre deux personnes ou entre vos propres appareils."
+      },
+      {
+        "q": "Kratos est-il chiffré de bout en bout ?",
+        "a": "C'est prévu : un chiffrement de bout en bout inspiré du protocole Signal. Il n'est pas encore disponible. [PROVISOIRE]"
+      },
+      {
+        "q": "Comment obtenir Kratos ?",
+        "a": "Pour Kratos Entreprise, demandez une démo avec le formulaire ci-dessus. Kratos Particulier n'est pas encore sorti : écrivez-nous pour être prévenu de sa sortie."
+      }
+    ],
+    "testimonials": {
+      "demo_only": true,
+      "title": "Ce qu'ils pourraient en dire",
+      "flag": "Exemple fictif",
+      "items": [
+        {
+          "quote": "Nous voulions partager nos dossiers sans qu'ils quittent nos murs. Avec Kratos Entreprise, tout reste sur notre propre serveur.",
+          "name": "Aminata",
+          "note": "[PROVISOIRE]"
+        },
+        {
+          "quote": "Nos données restent sur notre infrastructure, là où nous l'avons choisi. C'était notre première exigence.",
+          "name": "Koffi",
+          "note": "[PROVISOIRE]"
+        }
+      ]
+    }
+  },
+  "gallery": {
+    "demo_only": true,
+    "title": "Kratos en aperçu",
+    "band_notice": "Maquettes de conception, non contractuelles. [PROVISOIRE]",
+    "items": [
+      {
+        "src": "brand/Kratos/Tableau de bord Kratos en mode sombre.png",
+        "format": "desktop",
+        "alt": "Maquette du tableau de bord de Kratos Entreprise : cartes de synthèse, graphique d'activité et derniers transferts. Noms et chiffres fictifs ; le chiffrement de bout en bout est prévu, pas encore disponible.",
+        "caption": "Tableau de bord"
+      },
+      {
+        "src": "brand/Kratos/Envoi sécurisé Kratos Entreprise-2.png",
+        "format": "desktop",
+        "alt": "Maquette de l'écran d'envoi d'un fichier dans Kratos Entreprise : fichier choisi, destinataire, options de chiffrement et d'hébergement sur vos serveurs, message. Noms fictifs ; le chiffrement de bout en bout est prévu, pas encore disponible.",
+        "caption": "Envoi sécurisé"
+      },
+      {
+        "src": "brand/Kratos/Tableau de transfert sécurisé Kratos-1.png",
+        "format": "desktop",
+        "alt": "Maquette de l'écran de transfert de Kratos Entreprise, avec le récapitulatif avant l'envoi. Noms fictifs ; le chiffrement de bout en bout est prévu, pas encore disponible.",
+        "caption": "Récapitulatif du transfert"
+      },
+      {
+        "src": "brand/Kratos/Gestion des utilisateurs – Kratos Entreprise.png",
+        "format": "desktop",
+        "alt": "Maquette d'un écran de gestion des utilisateurs de Kratos Entreprise : liste de comptes avec rôles et statuts. Noms, adresses et chiffres fictifs ; fonction non confirmée.",
+        "caption": "Gestion des utilisateurs"
+      },
+      {
+        "src": "brand/Kratos/Transfert Kratos en cours.png",
+        "format": "mobile",
+        "alt": "Maquette de Kratos sur téléphone : envoi d'une photo en cours avec la progression du transfert. Nom fictif ; le chiffrement de bout en bout est prévu, pas encore disponible.",
+        "caption": "Transfert sur téléphone"
+      },
+      {
+        "src": "brand/Kratos/Kratos Device Pairing Screen.png",
+        "format": "desktop",
+        "alt": "Maquette de Kratos sur téléphone : appairage d'un nouvel appareil par code QR ou par code à saisir. Code fictif ; fonction non confirmée.",
+        "caption": "Appairage d'un appareil"
+      },
+      {
+        "src": "brand/Kratos/Kratos File Sync Dashboard.png",
+        "format": "desktop",
+        "alt": "Maquette de l'accueil de Kratos Particulier : appareils connectés et fichiers reçus. Noms, fichiers et quota fictifs ; le chiffrement de bout en bout est prévu, pas encore disponible.",
+        "caption": "Accueil de Kratos Particulier"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "template": "editorial",
+  "title": "Qui sommes-nous | Legacy Corporation",
+  "meta_description": "Les fondateurs de Legacy Corporation et la vision qui les réunit : héritage et souveraineté numérique.",
+  "palette": ["#2f7dff", "#3b2bd8", "#7a2bff", "#ff7a1a", "#c2410c"],
+  "hero": {
+    "eyebrow": "Qui sommes-nous",
+    "title": ["Deux fondateurs,", "une même vision"],
+    "lead": "Legacy Corporation est née d'une conviction : l'Afrique peut concevoir ses propres outils numériques et les transmettre. Voici l'équipe qui la porte. [PROVISOIRE]"
+  },
+  "team": [
+    {
+      "name": "Prénom Nom [PROVISOIRE]",
+      "role": "Cofondateur, direction générale [PROVISOIRE]",
+      "photo": "",
+      "bio": "Texte de présentation fictif, à remplacer : parcours, expertise et rôle dans Legacy Corporation. Il porte la vision de l'entreprise et la relation avec les partenaires. [PROVISOIRE]"
+    },
+    {
+      "name": "Prénom Nom [PROVISOIRE]",
+      "role": "Cofondateur, direction technique [PROVISOIRE]",
+      "photo": "",
+      "bio": "Texte de présentation fictif, à remplacer : parcours, expertise et rôle dans Legacy Corporation. Il conduit la conception des logiciels et la sécurité des produits. [PROVISOIRE]"
+    }
+  ],
+  "mission": {
+    "title": "Notre héritage : l'émancipation",
+    "text": "L'Afrique utilise chaque jour des technologies conçues, hébergées et contrôlées ailleurs. Legacy Corp existe pour changer ce rapport : des outils pensés ici, des données qui restent entre les mains de ceux à qui elles appartiennent. Chaque produit que nous livrons est une pierre de l'héritage que nous laisserons aux générations qui viennent."
+  },
+  "contact": {
+    "title": "Écrire aux fondateurs",
+    "lead": "Un projet, un partenariat, une question sur Legacy Corporation : écrivez-nous.",
+    "subject": "[Legacy Corp] Prise de contact"
+  },
+  "photo_hint": "Photo à venir"
+}

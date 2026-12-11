@@ -1,0 +1,188 @@
+/* Page Vision, mise en page « manifeste » du gabarit éditorial (2026-12-01, direction A du
+   prototype qa/prototypes/vision-editorial/) : le texte est le visuel. CSS seul, aucune ressource
+   externe ; tout mouvement coupé sous prefers-reduced-motion ; apparitions pilotées par le
+   défilement (animation-timeline: view()) en amélioration progressive : sans elles, tout est
+   visible d'emblée. Chargée par la seule page en layout « manifeste ». */
+
+:root {
+    --aube-1: #ffb21c; --aube-2: #ff7a1a; --aube-3: #e0478a; --aube-3t: #f0609c;   /* rose éclairci pour le texte en dégradé (≥ 4,5:1) */ --aube-4: #7a2bff; --aube-5: #2f7dff;
+    --legacy-bleu: #0175f2; --ink: #05060c;
+    --txt: rgba(255, 255, 255, 0.92); --txt-2: rgba(255, 255, 255, 0.78); --txt-3: rgba(255, 255, 255, 0.66);
+    --line: rgba(255, 255, 255, 0.12);
+    --radius: 20px;                                  /* une seule échelle : cartes 20 px, pastilles et boutons en pilule */
+    --glass: linear-gradient(160deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.025)), rgba(12, 12, 28, 0.55);
+    --glass-edge: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+/* Le gabarit éditorial limite .ed-main à 1120 px ; la page Vision respire plus large. */
+.vz { max-width: 1240px; margin: 0 auto; }
+.vz section { position: relative; }
+:where(.vz) :where(h1, h2, h3) { font-weight: 400; letter-spacing: -0.03em; color: #ffffff; margin: 0; }
+:where(.vz) :where(p) { margin: 0; }
+
+/* Mots clés en dégradé Aube : seulement l'or, l'orange et le rose (tous ≥ 4,5:1 sur le fond). */
+.grad {
+    background: linear-gradient(100deg, var(--aube-1) 0%, var(--aube-2) 45%, var(--aube-3t) 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    -webkit-box-decoration-break: clone; box-decoration-break: clone;
+    padding-bottom: 0.06em;                          /* réserve pour les jambages (g, p) */
+}
+
+.glass {
+    border-radius: var(--radius); border: 1px solid rgba(255, 255, 255, 0.14);
+    background: var(--glass); box-shadow: var(--glass-edge), 0 30px 80px rgba(0, 0, 0, 0.35);
+    -webkit-backdrop-filter: blur(18px) saturate(150%); backdrop-filter: blur(18px) saturate(150%);
+}
+@media (prefers-reduced-transparency: reduce) {
+    .glass { background: #12122a; -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+
+.vz-mail-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 26px; }
+.vz-mail { font-size: clamp(20px, 2vw, 26px); color: #ffffff; text-decoration: none; padding-bottom: 6px; border-bottom: 1px solid rgba(255, 255, 255, 0.4); }
+.vz-mail:hover { border-bottom-color: #ffffff; }
+.vz-mail-row .provisional, .vz .provisional { margin-left: 0.4em; }
+.vz-more-link { color: #ffffff; text-underline-offset: 4px; text-decoration-color: rgba(255, 255, 255, 0.45); font-weight: 500; }
+.vz .share { margin-top: 30px; }
+
+/* Pour aller plus loin (bloc more) et chapeau de contact, communs aux directions */
+.vz-more { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px 80px; padding: 100px 0; border-top: 1px solid var(--line); }
+/* 2026-12-02 : sans le bloc de questions (déplacé dans /faq/), le texte prend toute la largeur utile */
+.vz-more:not(:has(.vz-more-faq)) { grid-template-columns: minmax(0, 760px); }
+.vz-more h2 { font-size: clamp(28px, 2.8vw, 40px); line-height: 1.12; margin-bottom: 22px; }
+.vz-more-p { font-size: 16px; font-weight: 300; line-height: 1.75; color: var(--txt-2); }
+.vz-more-p + .vz-more-p { margin-top: 14px; }
+.vz-more-faq .more-q:first-of-type { border-top: 1px solid var(--line); }
+.vz-contact-lead { margin-top: 24px; font-size: 18px; font-weight: 300; line-height: 1.6; color: var(--txt); }
+@media (max-width: 900px) { .vz-more { grid-template-columns: 1fr; padding: 72px 0; } }
+
+/* Apparition douce au défilement : motivée (le manifeste se lit dans l'ordre). */
+@media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+        .rise { animation: vz-rise linear both; animation-timeline: view(); animation-range: entry 0% cover 28%; }
+        @keyframes vz-rise { from { opacity: 0; transform: translateY(48px); } to { opacity: 1; transform: none; } }
+    }
+    .vz-hero-in > * { animation: vz-in 1.1s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .vz-hero-in > *:nth-child(2) { animation-delay: 0.12s; }
+    .vz-hero-in > *:nth-child(3) { animation-delay: 0.24s; }
+    .vz-hero-in > *:nth-child(4) { animation-delay: 0.36s; }
+    @keyframes vz-in { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+}
+
+.vz-mf { padding: 0 0 40px; }
+.mf-h2 { font-size: clamp(40px, 5.6vw, 84px); line-height: 1.02; }
+
+/* Ouverture */
+.mf-hero { min-height: calc(100dvh - 70px); display: grid; align-items: center; padding: 48px 0 96px; isolation: isolate; }
+.mf-sun {
+    position: absolute; z-index: -1; right: -24vw; bottom: -30vh; width: min(70vw, 900px); aspect-ratio: 1;
+    border-radius: 50%; pointer-events: none; opacity: 0.55;
+    background: radial-gradient(circle at 50% 50%, rgba(255, 178, 28, 0.85) 0%, rgba(255, 122, 26, 0.6) 22%,
+        rgba(224, 71, 138, 0.35) 42%, rgba(122, 43, 255, 0.16) 58%, transparent 70%);
+}
+.mf-arcs { position: absolute; z-index: -1; right: -6vw; bottom: -14vh; width: min(62vw, 780px); fill: none;
+    stroke: rgba(255, 255, 255, 0.09); stroke-width: 1; pointer-events: none; }
+.mf-title { font-size: clamp(46px, 10.5vw, 168px); line-height: 0.98; letter-spacing: -0.05em; margin: 20px 0 32px; }
+.mf-lead { max-width: 34ch; font-size: clamp(18px, 1.6vw, 22px); font-weight: 300; line-height: 1.6; color: var(--txt); }
+@media (prefers-reduced-motion: no-preference) {
+    .mf-sun { animation: mf-dawn 2.4s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    @keyframes mf-dawn { from { transform: translateY(22%); opacity: 0; } to { transform: none; opacity: 0.55; } }
+}
+
+/* Manifeste */
+.mf-manif { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px 80px; align-items: end;
+    padding: 120px 0; border-top: 1px solid var(--line); }
+.mf-manif-text { font-size: clamp(19px, 1.6vw, 23px); font-weight: 300; line-height: 1.65; color: var(--txt); max-width: 40ch; }
+
+/* Pôles : grille de 2 colonnes, deux pôles par ligne (2026-12-02), une teinte par pôle */
+.mf-poles { padding: 40px 0 120px; }
+.mf-bento { list-style: none; margin: 48px 0 0; padding: 0; display: grid; gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "ia iot" "ent jeu"; }
+.mf-bento li { position: relative; overflow: hidden; padding: 30px; min-height: 250px; display: flex; flex-direction: column; justify-content: flex-end; gap: 16px; }
+.mf-bento li p { font-size: clamp(19px, 1.7vw, 24px); line-height: 1.35; color: #ffffff; max-width: 24ch; }
+.mf-bento .soon { align-self: flex-start; }
+.mf-bento .vz-icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; border: 1px solid rgba(255, 255, 255, 0.3); }
+.mf-bento .vz-icon svg { width: 22px; height: 22px; fill: none; stroke: #ffffff; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.mf-bento .p1 { grid-area: ia;
+    background: radial-gradient(120% 80% at 100% 0%, rgba(255, 178, 28, 0.28), transparent 60%), var(--glass); }
+.mf-bento .p2 { grid-area: iot; background: radial-gradient(100% 90% at 100% 0%, rgba(224, 71, 138, 0.26), transparent 65%), var(--glass); }
+.mf-bento .p3 { grid-area: ent; background: radial-gradient(100% 90% at 100% 0%, rgba(122, 43, 255, 0.28), transparent 65%), var(--glass); }
+.mf-bento .p4 { grid-area: jeu;
+    background: radial-gradient(70% 140% at 100% 50%, rgba(47, 125, 255, 0.3), transparent 65%), var(--glass); }
+
+/* Jeunesse : les trois formats en lettres monumentales */
+.mf-youth { padding: 120px 0; border-top: 1px solid var(--line); }
+.mf-youth-lead { margin-top: 28px; max-width: 46ch; font-size: clamp(18px, 1.5vw, 21px); font-weight: 300; line-height: 1.6; color: var(--txt); }
+.mf-formats { list-style: none; margin: 64px 0 0; padding: 0; }
+.mf-formats li { font-size: clamp(40px, 7vw, 112px); line-height: 1.05; letter-spacing: -0.04em; padding: 14px 0;
+    border-bottom: 1px solid var(--line); color: #ffffff; }
+.mf-formats li:nth-child(2) { padding-left: 8vw; }
+.mf-formats li:nth-child(3) { padding-left: 16vw; }
+@media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+        .mf-formats li {
+            background: linear-gradient(90deg, var(--aube-1), var(--aube-2), var(--aube-3t)) 0 0 / 0% 100% no-repeat, linear-gradient(#ffffff, #ffffff);
+            -webkit-background-clip: text; background-clip: text; color: transparent;
+            /* deux animations : apparition (.rise, écrasée sinon par cette règle) puis remplissage */
+            animation: vz-rise linear both, mf-fill linear both; animation-timeline: view(), view();
+            animation-range: entry 0% cover 28%, cover 20% cover 55%;
+        }
+        @keyframes mf-fill { to { background-size: 100% 100%, auto; } }
+    }
+}
+
+/* Chiffres : 54 en très grand */
+.mf-figs { padding: 80px 0 120px; }
+.mf-figs-list { display: grid; grid-template-columns: auto 1fr 1fr; align-items: end; gap: 24px 64px; margin: 0; }
+.vz-mf .vz-fig dt { font-size: clamp(56px, 6vw, 96px); line-height: 1; letter-spacing: -0.04em; color: #ffffff; }
+.vz-mf .vz-fig dd { margin: 12px 0 0; font-size: 15px; line-height: 1.5; color: var(--txt-2); }
+.vz-mf .mf-54 { grid-row: span 1; }
+.vz-mf .mf-54 dt { font-size: clamp(160px, 24vw, 360px); line-height: 0.82; letter-spacing: -0.07em;
+    background: linear-gradient(170deg, var(--aube-1), var(--aube-2) 45%, var(--aube-3t));
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+.vz-mf .mf-54 dd { font-size: clamp(20px, 2vw, 28px); color: #ffffff; }
+
+/* Contact */
+.mf-contact { padding: 120px 0 140px; text-align: center; display: grid; justify-items: center; }
+.mf-contact h2 { font-size: clamp(48px, 7.5vw, 120px); line-height: 1; letter-spacing: -0.05em; }
+.mf-contact .vz-mail-row, .mf-contact .share { justify-content: center; }
+
+@media (max-width: 900px) {
+    .mf-hero { min-height: auto; padding: 40px 0 72px; }
+    .mf-sun { right: -40vw; bottom: auto; top: 30vh; width: 120vw; opacity: 0.4; }
+    .mf-arcs { display: none; }
+    .mf-manif { grid-template-columns: 1fr; padding: 72px 0; }
+    .mf-bento { grid-template-columns: 1fr; grid-template-areas: "ia" "iot" "ent" "jeu"; }
+    .mf-bento li { min-height: 200px; }
+    .mf-formats li:nth-child(2), .mf-formats li:nth-child(3) { padding-left: 0; }
+    .mf-figs-list { grid-template-columns: 1fr 1fr; }
+    .vz-mf .mf-54 { grid-column: 1 / -1; }
+    .mf-youth { padding: 72px 0; }
+    /* Phase 10 : pas de flou d'arrière-plan sur les tuiles animées au défilement (recalculé à
+       chaque image sur mobile) ; le fond derrière est un dégradé presque uni, le rendu ne change pas. */
+    .glass { -webkit-backdrop-filter: none; backdrop-filter: none; }
+    .vz-mail { word-break: break-all; }               /* comme .ed-mail : une adresse longue ne déborde pas */
+}
+
+/* FAQ intégrée (fusion Vision + FAQ, 2026-12-01) : même typographie que le manifeste,
+   sommaire collant à gauche, rubriques à droite (blocs du gabarit « document »). */
+.mf-faq { padding: 120px 0 60px; border-top: 1px solid var(--line); scroll-margin-top: 80px; }
+.mf-faq-head { max-width: 760px; }
+.mf-faq-head .mf-h2 { margin-top: 18px; }
+.mf-faq-lead { margin-top: 28px; max-width: 46ch; font-size: clamp(18px, 1.5vw, 21px); font-weight: 300; line-height: 1.6; color: var(--txt); }
+.mf-faq-grid { display: grid; grid-template-columns: minmax(200px, 260px) minmax(0, 1fr); gap: 40px 80px; margin-top: 72px; align-items: start; }
+.mf-faq-toc { position: sticky; top: 96px; }
+.mf-faq-toc ul { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }
+.mf-faq-toc a { display: block; padding: 8px 0 8px 18px; margin-left: -1px; border-left: 1px solid transparent;
+    font-size: 15px; line-height: 1.4; color: var(--txt-3); text-decoration: none; }
+.mf-faq-toc a:hover, .mf-faq-toc a:focus-visible { color: #ffffff; border-left-color: var(--aube-2); }
+.mf-faq-body { max-width: 760px; }
+.mf-faq-body .ed-doc-section:first-child { border-top: 0; padding-top: 0; }
+.mf-faq-body .ed-h2 { font-size: clamp(24px, 2.4vw, 32px); margin-bottom: 18px; }
+.mf-faq-body .ed-text a { color: #ffffff; text-underline-offset: 3px; text-decoration-color: rgba(255, 255, 255, 0.45); }
+@media (max-width: 900px) {
+    .mf-faq { padding: 72px 0 40px; }
+    .mf-faq-grid { grid-template-columns: 1fr; margin-top: 40px; }
+    .mf-faq-toc { position: static; }
+    .mf-faq-toc ul { display: flex; flex-wrap: wrap; gap: 8px; border-left: 0; }
+    .mf-faq-toc a { padding: 6px 14px; margin: 0; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; }
+}

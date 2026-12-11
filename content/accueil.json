@@ -1,0 +1,81 @@
+{
+  "title": "Legacy Corporation | Tech africaine et souveraineté numérique",
+  "meta_description": "Éditeur de logiciels africain : partage de fichiers souverain, nettoyage du stockage, cybersécurité et développement sécurisé. Conçu en Afrique, pour durer.",
+  "shape": "brand/legacy-symbol-glass-G.svg",
+  "glass_rotation": [0, 0, 0],
+  "palette": ["#2f7dff", "#3b2bd8", "#7a2bff", "#ff7a1a", "#c2410c"],
+  "glass_halo": { "colors": ["#5cbcff", "#1a9cf0", "#0175f2", "#041983"], "size": 2.0, "strength": 0.35, "y": 0.0 },
+  "frame": { "x": [-1.7, 1.5, -1.55, -1.4], "radius": 0.6 },
+  "glass_paint": { "strength": 0.5, "glow": 0.22, "parts": [
+    { "at": [0.372, 0.359], "colors": ["#19b5ff", "#041983"], "dir": [0.35, 1] },
+    { "at": [0.563, 0.386], "colors": ["#19b5ff", "#041983"], "dir": [0.35, 1] },
+    { "at": [0.955, 0.161],  "colors": ["#ff7a00", "#ffc21a"], "dir": [1, 0] },
+    { "at": [0.707, 0.782], "colors": ["#7a12e0", "#7a12e0"], "dir": [1, 0] }
+  ] },
+  "hero": {
+    "kicker": "Entreprise tech africaine",
+    "title": ["Bâtir l'héritage", "numérique africain"],
+    "lead": "Legacy Corporation est une entreprise tech qui crée des solutions inédites pour améliorer votre vie numérique. Nous vous accompagnons aussi pour concrétiser vos idées, avec des sites, des applications et des logiciels sur mesure, et pour garder la souveraineté de vos données.",
+    "cta": { "label": "Découvrir nos solutions", "href": "#slide-3" }
+  },
+  "about": {
+    "title": ["Notre héritage :", "l'émancipation"],
+    "text": "L'Afrique utilise chaque jour des technologies conçues, hébergées et contrôlées ailleurs. Legacy Corp existe pour changer ce rapport : des outils pensés ici, des données qui restent entre les mains de ceux à qui elles appartiennent. Chaque produit que nous livrons est une pierre de l'héritage que nous laisserons aux générations qui viennent.",
+    "link": { "label": "Notre vision", "href": "vision/" }
+  },
+  "benefits": {
+    "title": ["Ce que nous", "construisons"],
+    "items": [
+      { "icon": "lock",   "text": "Kratos : le partage de fichiers où vos données restent chez vous.", "href": "kratos/" },
+      { "icon": "spark",  "text": "Clean Slate : un stockage propre, des applications désinstallées sans aucune trace.", "href": "clean-slate/" },
+      { "icon": "star",   "text": "Lyrics & Vocab : apprendre l'anglais avec ses chansons.", "href": "lyrics-vocab/" },
+      { "icon": "code",   "text": "Sur mesure : sites, applications et logiciels sécurisés.", "href": "sur-mesure/" },
+      { "icon": "shield", "text": "Cybersécurité : pentests, phishing simulé, formations.", "href": "cybersecurite/" }
+    ]
+  },
+  "results": {
+    "title": ["Nos", "engagements"],
+    "lead": ""
+  },
+  "figures": [
+    { "value": 100, "suffix": " %", "label": "de vos données<br>sous votre contrôle" },
+    { "value": 100, "suffix": " %",  "label": "confort<br>numérique" },
+    { "value": 3,   "suffix": "",    "label": "logiciels signés Legacy,<br>ainsi que d'autres bangers à venir." }
+  ],
+  "contact": {
+    "title": ["Construisons", "ensemble."],
+    "lead": "Un projet, un besoin de sécurité, une envie de partenariat ?<br>Écrivez-nous.",
+    "subject": "[Legacy Corp] Prise de contact"
+  },
+  "more": {
+    "title": "Une entreprise tech africaine, au service de la souveraineté numérique",
+    "paragraphs": [
+      "Legacy Corporation est une entreprise technologique née en Afrique. Elle conçoit des logiciels et accompagne les organisations en cybersécurité, avec une conviction : le continent peut concevoir, héberger et maîtriser ses propres outils numériques.",
+      "Aujourd'hui, une grande partie des données et des outils de travail utilisés en Afrique sont conçus, hébergés et contrôlés hors du continent. La souveraineté numérique, c'est retrouver la capacité de choisir : où vont vos données, qui y accède, et avec quels outils vous travaillez.",
+      "Nos logiciels : Kratos, pour le partage de fichiers sécurisé et auto-hébergé ; Clean Slate, pour désinstaller complètement vos applications et libérer de l'espace, en bêta gratuite pour Windows ; Lyrics &amp; Vocab, pour apprendre l'anglais avec ses chansons, en bêta gratuite. Nos services : tests d'intrusion, simulations de phishing, formations en cybersécurité, et développement de sites, d'applications web et mobiles et de logiciels sur mesure, sécurisés dès la conception."
+    ],
+    "link": {
+      "label": "Toutes les questions et nos lectures",
+      "href": "faq/"
+    },
+    "faq_title": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Qui est Legacy Corporation ?",
+        "a": "Une entreprise technologique née en Afrique. Elle conçoit des logiciels (Kratos, Clean Slate, Lyrics &amp; Vocab) et propose des services de cybersécurité et de développement sur mesure."
+      },
+      {
+        "q": "Que veut dire « souveraineté numérique » ?",
+        "a": "C'est la capacité de choisir où sont vos données, qui y accède et avec quels outils vous travaillez, plutôt que de dépendre d'acteurs lointains. Ce n'est pas un repli : c'est un héritage à transmettre."
+      },
+      {
+        "q": "Où sont stockés les fichiers avec Kratos Entreprise ?",
+        "a": "Sur les serveurs de votre organisation : Kratos Entreprise s'installe chez vous, et vous possédez l'infrastructure et la configuration."
+      },
+      {
+        "q": "Comment vous contacter ?",
+        "a": "Avec le formulaire ci-dessus : il prépare un e-mail dans votre messagerie, avec l'objet adapté à votre demande. Vous le relisez et c'est vous qui l'envoyez."
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+# Démo Cloudflare (2026-12-02) : copié dans dist/ par scripts/publier.py --cible cloudflare-demo.
+# Version de démonstration évaluée par le professeur : non indexée, achat de démonstration (simulateur).
+# Les en-têtes de sécurité (CSP…) viendront en phase 12 avec la version publique.
+/*
+  X-Robots-Tag: noindex, nofollow
+
+# Point 20 (session Licences) : aussi sur /api/*. À vérifier au déploiement : sur Cloudflare Pages,
+# _headers ne s'applique pas aux réponses des fonctions ; l'API doit alors envoyer l'en-tête elle-même.
+/api/*
+  X-Robots-Tag: noindex, nofollow

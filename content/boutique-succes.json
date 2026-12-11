@@ -1,0 +1,41 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "path": "boutique/succes/",
+  "noindex": true,
+  "referrer": "no-referrer",
+  "shop": true,
+  "title": "Votre commande | Legacy Corporation",
+  "meta_description": "Confirmation de commande et licences de la boutique de Legacy Corporation.",
+  "palette": [
+    "#2f7dff",
+    "#3b2bd8",
+    "#7a2bff",
+    "#ff7a1a",
+    "#c2410c"
+  ],
+  "hero": {
+    "eyebrow": "Boutique",
+    "title": [
+      "Votre",
+      "commande"
+    ],
+    "lead": "Vos licences s'affichent ici dès que le paiement est confirmé."
+  },
+  "contact": {
+    "title": "Un souci avec votre licence ?",
+    "lead": "Écrivez-nous en indiquant l'adresse e-mail utilisée pour la commande.",
+    "subject": "[Boutique] Licence"
+  },
+  "sections": [
+    {
+      "id": "licences",
+      "title": "Licences",
+      "blocks": [
+        {
+          "shop": "succes"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "title": "Clean Slate : désinstaller sans fichiers résiduels | Legacy Corporation",
+  "meta_description": "Désinstallez complètement vos applications, fichiers résiduels compris, et supprimez les fichiers inutiles pour libérer de l'espace sur votre machine.",
+  "shape": "brand/cleanslate-symbol-glass.svg",
+  "fragments": 5,
+  "frame": {
+    "x": [
+      -1.7,
+      1.5,
+      -1.6,
+      -1.4
+    ],
+    "radius": 0.9,
+    "portrait_radius": 2.0,
+    "tablet_radius": 2.2,
+    "tablet_x": [
+      -1.7,
+      2.5,
+      -1.6,
+      -1.4
+    ]
+  },
+  "glass_tint": {
+    "color": "#0f766e",
+    "mix": 0.45,
+    "distance": 4,
+    "glow": 0.16
+  },
+  "palette": [
+    "#0f766e",
+    "#0d9488",
+    "#14b8a6",
+    "#5eead4",
+    "#0175f2"
+  ],
+  "glass_halo": {
+    "colors": [
+      "#e6fffa",
+      "#5eead4",
+      "#14b8a6",
+      "#0f766e"
+    ],
+    "size": 2.0,
+    "strength": 0.9,
+    "y": 0.0
+  },
+  "hero": {
+    "kicker": "Logiciel de nettoyage pour Windows",
+    "badge": {
+      "logo": "brand/cleanslate-glyph-teal.svg",
+      "label": "Clean Slate"
+    },
+    "title": [
+      "Votre stockage,",
+      "enfin propre."
+    ],
+    "lead": "Clean Slate repère les fichiers inutiles qui encombrent votre machine et vous aide à les supprimer. Il sait aussi désinstaller complètement vos applications, sans laisser de traces derrière elles.",
+    "cta": {
+      "label": "Télécharger Clean Slate",
+      "note": "Bêta gratuite",
+      "href": "clean-slate/telechargement/"
+    },
+    "cta_hint": "Pour Windows 10 (version 2004 ou plus récente) et Windows 11, 64 bits."
+  },
+  "about": {
+    "title": [
+      "Désinstaller,",
+      "vraiment."
+    ],
+    "text": "Quand on désinstalle une application, une partie d'elle reste souvent sur la machine : caches, journaux, préférences, dossiers oubliés. Avec le temps, ces restes s'accumulent et grignotent votre espace. Clean Slate retrouve ces fichiers et vous rend votre stockage, en un seul outil."
+  },
+  "benefits": {
+    "title": [
+      "Tout-en-un,",
+      "sans détour"
+    ],
+    "items": [
+      {
+        "icon": "chart",
+        "text": "Une vue claire de ce qui occupe votre espace de stockage."
+      },
+      {
+        "icon": "check",
+        "text": "Les fichiers inutiles repérés et supprimés en quelques clics."
+      },
+      {
+        "icon": "wrench",
+        "text": "Des désinstallations complètes, fichiers résiduels compris."
+      },
+      {
+        "icon": "lock",
+        "text": "Aucune suppression sans votre accord."
+      }
+    ]
+  },
+  "results": {
+    "title": [
+      "Clean Slate",
+      "en images"
+    ],
+    "lead": "Quelques écrans de la bêta de Clean Slate Community.",
+    "captures": true
+  },
+  "contact": {
+    "title": [
+      "Faites",
+      "table rase."
+    ],
+    "lead": "Une question, un retour, envie d'être prévenu des nouvelles versions ?<br>Écrivez-nous.",
+    "subject": "[Clean Slate] Téléchargement / question"
+  },
+  "more": {
+    "title": "Désinstaller complètement une application et libérer de l'espace disque",
+    "paragraphs": [
+      "Quand on désinstalle un logiciel sous Windows, il laisse souvent derrière lui des dossiers, des clés de registre ou des tâches planifiées. Clean Slate retrouve ces restes orphelins, lance le désinstalleur officiel de l'application, puis propose de nettoyer ce qu'il a oublié.",
+      "Il montre aussi ce qui occupe votre disque, sous forme de carte et de liste, pour vous aider à supprimer les fichiers inutiles et à libérer de l'espace. Rien n'est coché à votre place : chaque suppression demande votre confirmation.",
+      "Clean Slate est un logiciel de nettoyage gratuit, en version bêta, pour Windows 10 (version 2004 ou plus récente) et Windows 11, 64 bits. D'après ses notes de version, il n'envoie aucune donnée sur Internet."
+    ],
+    "link": {
+      "label": "Toutes les questions et nos lectures",
+      "href": "faq/"
+    },
+    "faq_title": "Questions fréquentes sur Clean Slate",
+    "faq": [
+      {
+        "q": "Clean Slate est-il gratuit ?",
+        "a": "Oui, la version bêta est gratuite. Elle se télécharge sur la <a href=\"https://github.com/JOHNNY-nick/CleanSlate/releases\" rel=\"noopener\">page des versions du projet</a>, hébergée sur GitHub."
+      },
+      {
+        "q": "Sur quels systèmes fonctionne-t-il ?",
+        "a": "Windows 10 (version 2004 ou plus récente) et Windows 11, en 64 bits. Les droits administrateur sont demandés au lancement."
+      },
+      {
+        "q": "Peut-on annuler une suppression ?",
+        "a": "En mode « Sûr », oui : ce qui est supprimé va dans la Corbeille ou dans la quarantaine de Clean Slate, restaurable pendant 30 jours depuis l'Historique. En mode « Immédiat », la suppression est définitive."
+      },
+      {
+        "q": "Pourquoi Windows affiche-t-il un avertissement à l'installation ?",
+        "a": "L'installeur de la bêta est récent et n'est pas encore signé : Windows peut afficher « Windows a protégé votre ordinateur ». Les <a href=\"https://github.com/JOHNNY-nick/CleanSlate/releases\" rel=\"noopener\">notes de version</a> expliquent comment poursuivre et comment vérifier que le fichier est bien l'original."
+      }
+    ],
+    "testimonials": {
+      "demo_only": true,
+      "title": "Ce qu'ils pourraient en dire",
+      "flag": "Exemple fictif",
+      "items": [
+        {
+          "quote": "Une application désinstallée, et plus aucun dossier oublié derrière elle.",
+          "name": "Fatou",
+          "note": "[PROVISOIRE]"
+        },
+        {
+          "quote": "Je vois enfin ce qui occupe l'espace de mon PC portable.",
+          "name": "Yao",
+          "note": "[PROVISOIRE]"
+        },
+        {
+          "quote": "Rien n'est supprimé sans mon accord : c'est ce qui m'a convaincu d'essayer la bêta.",
+          "name": "Ibrahim",
+          "note": "[PROVISOIRE]"
+        }
+      ]
+    }
+  },
+  "gallery": {
+    "title": "Clean Slate en images",
+    "items": [
+      {
+        "src": "brand/captures/Cleanslate/01-accueil.png",
+        "format": "desktop",
+        "alt": "Écran d'accueil de Clean Slate : menu Accueil, Applications, Restes orphelins, Historique, Stockage et Gestionnaire, bouton Analyser les restes, alerte d'espace disque faible et répartition du stockage par catégorie.",
+        "caption": "L'accueil : l'état du disque et l'accès à chaque outil."
+      },
+      {
+        "src": "brand/captures/Cleanslate/02-restes-orphelins.png",
+        "format": "desktop",
+        "alt": "Écran Restes orphelins de Clean Slate : bouton Analyser les restes et filtre par niveau de confiance (Toutes, Élevée, Moyenne, Faible) au-dessus de la liste des restes détectés.",
+        "caption": "Les restes orphelins, filtrés par niveau de confiance."
+      },
+      {
+        "src": "brand/captures/Cleanslate/03-applications.png",
+        "format": "desktop",
+        "alt": "Écran Applications de Clean Slate : recherche, filtre par type, tri par nom, option pour afficher les composants système et tableau des applications avec éditeur, version, taille et date d'installation.",
+        "caption": "Les applications installées, avec leur éditeur, leur version et leur taille."
+      },
+      {
+        "src": "brand/captures/Cleanslate/04-carte-stockage.png",
+        "format": "desktop",
+        "alt": "Carte du stockage du disque C: dans Clean Slate : chaque dossier est un bloc proportionnel à sa taille, avec une légende par catégorie (applications installées, fichiers utilisateur, restes orphelins récupérables, quarantaine de Clean Slate, Windows et système, autres).",
+        "caption": "La carte du stockage : ce qui occupe le disque, dossier par dossier."
+      }
+    ]
+  }
+}

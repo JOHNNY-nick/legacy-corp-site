@@ -1,0 +1,184 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "title": "Boutique | Legacy Corporation",
+  "meta_description": "Logiciels souverains, cybersécurité et développement sur mesure : toutes les offres de Legacy Corporation, conçues en Afrique.",
+  "palette": [
+    "#2f7dff",
+    "#3b2bd8",
+    "#7a2bff",
+    "#ff7a1a",
+    "#c2410c"
+  ],
+  "background": [
+    "#7fa8ff",
+    "#7a6dff",
+    "#b18cff"
+  ],
+  "glass_cards": true,
+  "shop": true,
+  "cart_link": "boutique/panier/",
+  "hero": {
+    "eyebrow": "Boutique",
+    "title": [
+      "Nos logiciels,",
+      "nos services"
+    ],
+    "lead": "Logiciels, cybersécurité, développement sur mesure : toutes nos offres au même endroit."
+  },
+  "contact": {
+    "title": "Une question sur une offre ?",
+    "lead": "Écrivez-nous, nous vous répondrons.",
+    "subject": "[Legacy Corp] Boutique"
+  },
+  "sections": [
+    {
+      "id": "logiciels",
+      "title": "Logiciels",
+      "blocks": [
+        "Des logiciels conçus en Afrique, qui gardent vos données sous votre contrôle.",
+        {
+          "cards": [
+            {
+              "page": "kratos",
+              "wide": true,
+              "name": "Kratos",
+              "text": "Partage de fichiers sécurisé. Kratos Entreprise s'installe sur vos serveurs.",
+              "status": [
+                {
+                  "public_only": true,
+                  "value": "Pas encore disponible"
+                },
+                {
+                  "demo_only": true,
+                  "label": "Entreprise",
+                  "value": "Licence entreprise",
+                  "buy": {
+                    "product": "kratos-entreprise",
+                    "edition": "standard"
+                  }
+                },
+                {
+                  "demo_only": true,
+                  "label": "Particulier",
+                  "value": "Gratuit, sans licence",
+                  "detail": "Bientôt disponible : le logiciel est en préparation."
+                }
+              ],
+              "link_label": "Découvrir Kratos"
+            },
+            {
+              "page": "clean-slate",
+              "name": "Clean Slate",
+              "text": "Nettoyage du stockage et désinstallation complète, pour Windows.",
+              "status": [
+                {
+                  "label": "Community",
+                  "value": "Gratuit et open source"
+                },
+                {
+                  "label": "Pro",
+                  "value": "Pas encore sorti",
+                  "buy": {
+                    "product": "cleanslate-pro",
+                    "edition": "standard"
+                  },
+                  "public_only": true
+                },
+                {
+                  "demo_only": true,
+                  "label": "Pro",
+                  "value": "Licence par poste",
+                  "buy": {
+                    "product": "cleanslate-pro",
+                    "edition": "standard"
+                  }
+                }
+              ],
+              "link_label": "Découvrir Clean Slate"
+            },
+            {
+              "page": "lyrics-vocab",
+              "name": "Lyrics & Vocab",
+              "text": "Apprendre l'anglais avec ses chansons.",
+              "status": [
+                {
+                  "label": "Démo (alpha)",
+                  "value": "Gratuite, sans code",
+                  "detail": "Android 7.0 ou plus récent, Windows 10 ou 11 (64 bits)."
+                },
+                {
+                  "label": "Version complète",
+                  "value": "Sur invitation"
+                },
+                {
+                  "demo_only": true,
+                  "label": "Pack toutes les langues",
+                  "value": "Paiement unique",
+                  "buy": {
+                    "product": "lyrics-vocab-pack",
+                    "edition": "standard"
+                  },
+                  "detail": "Licence à vie, paiement unique, 1 appareil."
+                }
+              ],
+              "link_label": "Découvrir Lyrics & Vocab"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "title": "Services",
+      "blocks": [
+        {
+          "pair": true,
+          "cards": [
+            {
+              "page": "cybersecurite",
+              "visual": "object",
+              "name": "Cybersécurité",
+              "text": "Tests d'intrusion, audit de sécurité, phishing simulé, formation de vos équipes.",
+              "status": [
+                {
+                  "value": "Sur devis"
+                }
+              ],
+              "link_label": "Découvrir nos services",
+              "demo_link": {
+                "demo_only": true,
+                "label": "Demander un devis",
+                "href": "cybersecurite/#contact"
+              }
+            },
+            {
+              "page": "sur-mesure",
+              "visual": "object",
+              "name": "Développement web et logiciel",
+              "text": "Sites web, applications et logiciels sur mesure, sécurisés dès la conception.",
+              "status": [
+                {
+                  "value": "Sur devis"
+                }
+              ],
+              "link_label": "Parler de mon projet",
+              "demo_link": {
+                "demo_only": true,
+                "label": "Demander un devis",
+                "href": "sur-mesure/#contact"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "livraison",
+      "title": "Livraison et accès",
+      "blocks": [
+        "Comment recevoir nos logiciels et nos services : <a href=\"../livraison/\">livraison et accès</a>."
+      ]
+    }
+  ]
+}

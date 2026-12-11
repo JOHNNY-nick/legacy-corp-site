@@ -1,0 +1,241 @@
+{
+  "title": "Lyrics & Vocab : l'anglais avec vos chansons | Legacy Corporation",
+  "meta_description": "Apprenez l'anglais avec les chansons que vous aimez. Lyrics & Vocab, l'application de Legacy Corporation, est accessible sur invitation.",
+  "shape": "brand/lyrics-vocab-symbol-glass.svg",
+  "palette": [
+    "#2a2266",
+    "#6c4dff",
+    "#19c3b1",
+    "#c2366a",
+    "#0175f2"
+  ],
+  "glass_halo": {
+    "colors": [
+      "#ece6ff",
+      "#8f78ff",
+      "#6c4dff",
+      "#2a2266"
+    ],
+    "size": 2.0,
+    "strength": 0.9,
+    "y": 0.0
+  },
+  "frame": {
+    "x": [
+      -1.7,
+      1.9,
+      -1.6,
+      -1.4
+    ],
+    "radius": 0.6,
+    "portrait_radius": 1.8
+  },
+  "glass_paint": {
+    "strength": 0.5,
+    "glow": 0.22,
+    "parts": [
+      {
+        "at": [
+          0.5,
+          0.313
+        ],
+        "colors": [
+          "#8f78ff",
+          "#6c4dff"
+        ],
+        "dir": [
+          0,
+          1
+        ]
+      },
+      {
+        "at": [
+          0.5,
+          0.8
+        ],
+        "colors": [
+          "#6c4dff",
+          "#6c4dff"
+        ]
+      },
+      {
+        "at": [
+          0.05,
+          0.436
+        ],
+        "colors": [
+          "#ffc93c",
+          "#ffc93c"
+        ]
+      },
+      {
+        "at": [
+          0.95,
+          0.436
+        ],
+        "colors": [
+          "#ffc93c",
+          "#ffc93c"
+        ]
+      }
+    ]
+  },
+  "hero": {
+    "kicker": "Application pour apprendre l'anglais",
+    "badge": {
+      "logo": "brand/lyrics-vocab-icon.svg",
+      "label": "Lyrics & Vocab",
+      "tagline": "Apprends l'anglais avec tes chansons"
+    },
+    "title": [
+      "L'anglais,",
+      "en chansons."
+    ],
+    "lead": "Lyrics & Vocab est une application pour apprendre l'anglais avec ses chansons. Sa présentation complète arrive bientôt. [PROVISOIRE]",
+    "cta": {
+      "label": "Télécharger pour Android",
+      "note": "Démo alpha",
+      "href": "lyrics-vocab/telechargement-android/"
+    },
+    "cta_secondary": {
+      "label": "Télécharger pour Windows",
+      "note": "Démo alpha",
+      "href": "lyrics-vocab/telechargement-windows/"
+    },
+    "cta_hint": "<span class=\"hint-line\">Version de démonstration (alpha), gratuite et sans code : Android 7.0 ou plus récent, Windows 10 ou 11 (64 bits).</span><span class=\"hint-line\">Version complète sur invitation : <a href=\"#contact\">demandez un code</a>. Sur iPhone : <a href=\"https://johnny-nick.github.io/lyrics-vocab/\" rel=\"noopener\">ouvrir la version web</a>.</span>",
+    "ctas_extra": [
+      {
+        "demo_only": true,
+        "label": "Acheter",
+        "href": "boutique/#offre-lyrics-vocab"
+      }
+    ]
+  },
+  "about": {
+    "title": [
+      "L'anglais avec",
+      "vos chansons"
+    ],
+    "text": "Description détaillée de l'application à fournir par Legacy Corporation. [PROVISOIRE]"
+  },
+  "benefits": {
+    "title": [
+      "Fonctionnalités",
+      "à venir"
+    ],
+    "items": [
+      {
+        "icon": "star",
+        "text": "Première fonctionnalité à préciser. [PROVISOIRE]"
+      },
+      {
+        "icon": "spark",
+        "text": "Deuxième fonctionnalité à préciser. [PROVISOIRE]"
+      },
+      {
+        "icon": "check",
+        "text": "Troisième fonctionnalité à préciser. [PROVISOIRE]"
+      },
+      {
+        "icon": "target",
+        "text": "Quatrième fonctionnalité à préciser. [PROVISOIRE]"
+      }
+    ]
+  },
+  "results": {
+    "title": [
+      "Lyrics & Vocab",
+      "en images"
+    ],
+    "lead": "Quelques écrans de l'application, avec un jeu de mots de démonstration.",
+    "captures": true
+  },
+  "contact": {
+    "title": [
+      "Demander",
+      "une invitation."
+    ],
+    "lead": "Lyrics & Vocab est accessible sur invitation.<br>Écrivez-nous pour demander la vôtre, ou pour toute question.",
+    "subject": "[Lyrics & Vocab] Demande d'invitation"
+  },
+  "more": {
+    "title": "Apprendre l'anglais avec des chansons",
+    "paragraphs": [
+      "Lyrics &amp; Vocab est l'application de Legacy Corporation pour apprendre l'anglais avec ses chansons : la musique que vous écoutez devient une occasion d'apprendre.",
+      "L'application est accessible sur invitation. Elle traduit vos mots, les explique et vous les fait réviser à partir d'extraits de chansons, à trois niveaux de difficulté."
+    ],
+    "link": {
+      "label": "Toutes les questions et nos lectures",
+      "href": "faq/"
+    },
+    "faq_title": "Questions fréquentes sur Lyrics &amp; Vocab",
+    "faq": [
+      {
+        "q": "Comment accéder à Lyrics &amp; Vocab ?",
+        "a": "L'application est accessible sur invitation : demandez la vôtre avec le formulaire ci-dessus, nous vous répondrons par e-mail."
+      },
+      {
+        "q": "Sur quels appareils fonctionne-t-elle ?",
+        "a": "La version de démonstration (alpha), gratuite et sans code, fonctionne sur Android 7.0 ou plus récent et sur Windows 10 ou 11 (64 bits). La version complète est sur invitation ; sur iPhone, elle s'utilise dans le navigateur."
+      }
+    ],
+    "testimonials": {
+      "demo_only": true,
+      "title": "Ce qu'ils pourraient en dire",
+      "flag": "Exemple fictif",
+      "items": [
+        {
+          "quote": "J'apprends des mots d'anglais avec les chansons que j'écoute déjà.",
+          "name": "Mariam",
+          "note": "[PROVISOIRE]"
+        },
+        {
+          "quote": "Réviser avec mes chansons, c'est plus motivant qu'une liste de vocabulaire.",
+          "name": "Kwame",
+          "note": "[PROVISOIRE]"
+        }
+      ]
+    }
+  },
+  "gallery": {
+    "title": "Lyrics & Vocab en images",
+    "items": [
+      {
+        "src": "brand/captures/lyrics-vocab/revisions-desktop.webp",
+        "format": "desktop",
+        "alt": "Écran Révisions du jour de Lyrics & Vocab sur ordinateur : 20 mots à réviser, choix du niveau des phrases (Facile, Moyen, Difficile), bouton Commencer et révision rapide « retrouver le mot masqué ».",
+        "caption": "Les révisions du jour, avec trois niveaux de phrases."
+      },
+      {
+        "src": "brand/captures/lyrics-vocab/mots-desktop.webp",
+        "format": "desktop",
+        "alt": "Liste Mes mots de Lyrics & Vocab : chaque mot avec sa traduction et son statut, filtres Tous, Nouveau, En cours et Acquis, et champ de recherche.",
+        "caption": "Vos mots, avec leur traduction et leur statut."
+      },
+      {
+        "src": "brand/captures/lyrics-vocab/fiche-desktop.webp",
+        "format": "desktop",
+        "alt": "Fiche du mot « slay » dans Lyrics & Vocab : traduction « assurer, déchirer », explication générée automatiquement, extrait d'une chanson de démonstration et lien Écouter sur YouTube.",
+        "caption": "La fiche d'un mot : traduction, explication et extrait de chanson."
+      },
+      {
+        "src": "brand/captures/lyrics-vocab/artistes-photos-masquees.png",
+        "format": "desktop",
+        "alt": "Écran Choisis tes artistes préférés de Lyrics & Vocab sur ordinateur : champ de recherche, grille d'artistes avec leurs noms et une coche pour chaque artiste choisi, photos floutées, et bouton Continuer avec 17 artistes.",
+        "caption": "Le choix de vos artistes préférés. Photos d'artistes masquées."
+      },
+      {
+        "src": "brand/captures/lyrics-vocab/revisions-mobile.webp",
+        "format": "mobile",
+        "alt": "Écran Révisions du jour de Lyrics & Vocab sur téléphone : 20 mots à réviser, niveaux de phrases et bouton Commencer.",
+        "caption": "Les révisions du jour, sur téléphone."
+      },
+      {
+        "src": "brand/captures/lyrics-vocab/fiche-mobile.webp",
+        "format": "mobile",
+        "alt": "Fiche du mot « slay » sur téléphone : traduction, extrait d'une chanson de démonstration, lien Écouter sur YouTube et explication générée automatiquement.",
+        "caption": "La fiche d'un mot, sur téléphone."
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+# Sorties de build (régénérées)
+build/
+dist/
+__pycache__/
+*.pyc
+
+# Captures de contrôle (volumineuses, régénérables)
+qa/captures/
+
+# Dépendances
+node_modules/
+
+# Secrets : jamais suivis (les vrais secrets vivent hors du projet, ../legacy-corp-secrets/)
+.env
+.env.*
+*.env
+api.env*
+legacy-corp-secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*.json
+.claude/settings.local.json
+
+# Liaisons locales aux hébergeurs (identifiants de compte)
+.netlify/
+.vercel/
+
+# Divers
+.DS_Store
+Thumbs.db
+npm-debug.log*
+*.zip
+
+# Secrets locaux de Wrangler (jamais dans le projet : voir api/_dev/wrangler-local.mjs)
+.dev.vars*
+
+# Fichiers de travail de Wrangler (code groupé, état local)
+.wrangler/

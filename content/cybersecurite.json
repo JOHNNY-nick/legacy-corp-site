@@ -1,0 +1,76 @@
+{
+  "title": "Test d'intrusion, audit et phishing simulé | Legacy Corporation",
+  "meta_description": "Pentest, audit de sécurité, simulation de phishing et formation des équipes : nous testons vos systèmes comme un attaquant, puis nous les renforçons.",
+  "shape": "brand/cybersecurite-symbol-glass.svg",
+  "fragments": 5,
+  "palette": ["#16a34a", "#15803d", "#22c55e", "#b45309", "#0175f2"],
+  "cursor_trail": "#22c55e",
+  "frame": { "x": [-1.7, 1.5, -1.6, -1.4], "radius": 0.9, "portrait_radius": 1.8 },
+  "hero": {
+    "kicker": "Cybersécurité en Afrique",
+    "title": ["Vos failles,", "avant les autres."],
+    "lead": "Nous testons vos systèmes comme le ferait un attaquant, puis nous vous aidons à les renforcer. Tests d'intrusion, audit de sécurité, phishing simulé, formation de vos équipes : la sécurité se construit avec méthode.",
+    "cta": { "label": "Demander un audit", "href": "#contact" }
+  },
+  "about": {
+    "title": ["Penser comme", "un attaquant"],
+    "text": "Une défense ne vaut que si elle a été éprouvée. Nous menons des tests offensifs encadrés, mesurons la vigilance de vos équipes face au phishing, puis transformons chaque constat en plan d'action concret. Et quand vous avez besoin d'un logiciel, nous le concevons avec la sécurité intégrée dès le départ."
+  },
+  "benefits": {
+    "title": ["Quatre façons", "de vous protéger"],
+    "items": [
+      { "icon": "target", "text": "Tests d'intrusion sur vos applications, réseaux et systèmes." },
+      { "icon": "people", "text": "Campagnes de phishing simulées pour mesurer et entraîner vos équipes." },
+      { "icon": "check",  "text": "Formations en cybersécurité adaptées à chaque niveau." },
+      { "icon": "code",   "text": "Logiciels sur mesure, conçus avec une surcouche de sécurité.", "href": "sur-mesure/" }
+    ]
+  },
+  "results": {
+    "title": ["Des résultats", "mesurables"],
+    "lead": "Chiffres à remplacer par vos données réelles. [PROVISOIRE]"
+  },
+  "figures": [
+    { "value": 48, "suffix": " h", "label": "pour un premier<br>rapport [PROVISOIRE]" },
+    { "value": 60, "suffix": " %", "label": "de clics phishing en moins<br>après formation [PROVISOIRE]" },
+    { "value": 100, "suffix": " %", "label": "des failles critiques<br>documentées [PROVISOIRE]" }
+  ],
+  "contact": {
+    "title": ["Parlons de", "votre sécurité."],
+    "lead": "Décrivez votre contexte, nous revenons vers vous rapidement.",
+    "notice": "Ne décrivez pas de vulnérabilité sensible par e-mail : nous conviendrons d'un canal sécurisé.",
+    "subject": "[Cybersécurité]",
+    "select_label": "Besoin",
+    "need_select": ["Test d'intrusion", "Campagne de phishing", "Formation", "Logiciel sur mesure", "Autre"]
+  },
+  "more": {
+    "title": "Test d'intrusion, audit de sécurité et simulation de phishing en Afrique",
+    "paragraphs": [
+      "Un test d'intrusion, ou pentest, consiste à attaquer vos systèmes comme le ferait un attaquant réel, dans un cadre défini avec vous, pour trouver les failles avant qu'elles ne soient exploitées. Nous testons vos applications, vos réseaux et vos systèmes, puis nous transformons chaque constat en plan d'action concret.",
+      "Les attaques ne visent pas que les machines : elles passent aussi par les personnes. Nos campagnes de phishing simulées mesurent la vigilance de vos équipes, et nos formations en cybersécurité, adaptées à chaque niveau, la renforcent.",
+      "Legacy Corporation est une entreprise de cybersécurité africaine. Nous accompagnons les entreprises, les administrations et les startups, et nous concevons aussi des logiciels sur mesure, avec la sécurité intégrée dès le départ."
+    ],
+    "link": {
+      "label": "Toutes les questions et nos lectures",
+      "href": "faq/"
+    },
+    "faq_title": "Questions fréquentes sur la cybersécurité",
+    "faq": [
+      {
+        "q": "Qu'est-ce qu'un test d'intrusion ?",
+        "a": "Une attaque simulée, menée dans un cadre convenu avec vous, pour découvrir les failles de vos applications, de vos réseaux ou de vos systèmes avant qu'un attaquant ne les exploite. Chaque faille trouvée devient une action de correction."
+      },
+      {
+        "q": "Qu'est-ce qu'une campagne de phishing simulée ?",
+        "a": "De faux e-mails d'hameçonnage, envoyés à vos équipes dans un cadre convenu avec vous, pour mesurer leur vigilance et cibler la formation. L'objectif est d'apprendre, pas de piéger."
+      },
+      {
+        "q": "Comment se déroule une mission ?",
+        "a": "Nous définissons ensemble le périmètre et les règles, nous menons les tests, puis nous vous remettons un rapport et un plan d'action. Méthode détaillée et délais à préciser. [PROVISOIRE]"
+      },
+      {
+        "q": "Intervenez-vous dans mon pays ?",
+        "a": "Nous accompagnons des organisations partout en Afrique, du Maroc au Cameroun, en passant par le Sénégal ou la Côte d'Ivoire. [PROVISOIRE]"
+      }
+    ]
+  }
+}

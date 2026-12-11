@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}" class="page-editorial">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+{{ROBOTS_META}}<title>{{TITLE}}</title>
+<meta name="description" content="{{META_DESCRIPTION}}">
+<link rel="icon" href="{{ROOT}}favicon.svg" type="image/svg+xml">
+{{SEO_HEAD}}<link rel="stylesheet" href="{{SHARED}}css/styles.css?v={{VERSION}}">
+{{PAGE_CSS}}<link rel="stylesheet" href="./theme.css?v={{THEME_VERSION}}">
+<script src="{{SHARED}}js/cursor-trail.js?v={{VERSION}}" defer></script>
+{{GLASS_SCRIPTS}}<script type="module" src="{{SHARED}}js/editorial.js?v={{VERSION}}"></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#contenu">{{SKIP_LABEL}}</a>
+{{PREVIEW_BANNER}}<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="loader-inner">
+    <div class="loader-emblem" aria-hidden="true">
+      <svg class="loader-ring" viewBox="0 0 208 208">
+        <defs><linearGradient id="loader-ring-grad" x1="0" y1="0" x2="208" y2="208" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#19b5ff"/><stop offset=".45" stop-color="#0175f2"/>
+          <stop offset=".8" stop-color="#ff7a00"/><stop offset="1" stop-color="#ffc21a"/></linearGradient></defs>
+        <circle class="loader-ring-track" cx="104" cy="104" r="96"/>
+        <circle class="loader-ring-fill" id="loader-fill" cx="104" cy="104" r="96" pathLength="100"/>
+      </svg>
+      <span class="loader-logo">{{LOADER_LOGO}}</span>
+    </div>
+    <span class="loader-word">{{BRAND_FULL}}</span>
+{{LOADER_TAGLINE}}    <span class="loader-value"><span class="loader-hint">{{LOADER_HINT}} </span><span id="loader-count">00</span><span class="loader-unit">&#8239;%</span></span>
+  </div>
+</div>
+<script>
+(function () {
+  // Préchargeur de la page éditoriale (même anneau L2 que les pages 3D) : il se termine quand le
+  // verre 3D des fiches a rendu sa première image (glass-cards.js), ou dès la page chargée sans WebGL.
+  var el = document.getElementById('loader'), count = document.getElementById('loader-count'), fill = document.getElementById('loader-fill');
+  var start = performance.now(), ready = false, rampAt = 0, shownAtRamp = 0, shown = 0, finished = false, RAMP = 260;
+  var MIN_HOLD = 700;   // l'anneau a le temps de se remplir, même quand tout est déjà en cache
+  document.body.classList.add('is-loading');
+  function finish() {
+    if (finished) return;
+    finished = true;
+    count.textContent = '100'; fill.style.strokeDashoffset = '0';
+    el.classList.add('is-done');
+    document.body.classList.remove('is-loading');
+    window.dispatchEvent(new Event('legacy:loaded'));
+    setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 900);
+  }
+  function tick(now) {
+    if (finished) return;
+    if (ready && !rampAt) { rampAt = now; shownAtRamp = shown; }
+    if (rampAt) { var k = Math.min(1, (now - rampAt) / RAMP); shown = shownAtRamp + (100 - shownAtRamp) * (1 - Math.pow(1 - k, 3)); }
+    else shown = 92 * (1 - Math.exp(-(now - start) / 900));
+    count.textContent = String(Math.round(shown)).padStart(2, '0');
+    fill.style.strokeDashoffset = String(100 - shown);
+    if (rampAt && shown >= 99.5) { finish(); return; }
+    requestAnimationFrame(tick);
+  }
+  function done() { setTimeout(function () { ready = true; }, Math.max(0, MIN_HOLD - (performance.now() - start))); }
+  window.__glassLoader = { done: done, started: function () {} };
+  // sans verre 3D (pas de WebGL 2, erreur) : fin du chargement dès la page prête
+  window.addEventListener('load', function () { setTimeout(function () { if (!document.documentElement.classList.contains('has-glass-cards')) done(); }, 300); });
+  setTimeout(done, 6000);
+  requestAnimationFrame(tick);
+})();
+</script>
+<!-- Page éditoriale (gabarit engine/editorial.html) : sans moteur cinématique ; même header et même
+     pied de page que les pages 3D ; verre 3D des fiches par shared/js/glass-cards.js (verre CSS sinon). -->
+<div class="cursor-inner"></div>
+<div class="cursor-outer"><span class="cursor-ticks"><span></span><span></span><span></span><span></span></span></div>
+<div class="cursor-label" aria-hidden="true">000</div>
+<div class="ed-shell">
+<header class="main-header">
+  <a class="brand" href="{{HOME_HREF}}" data-home="{{HOME_STATE}}" aria-label="{{BRAND_FULL}}, {{NAV_HOME}}">
+    <span class="brand-mark" aria-hidden="true">{{BRAND_LOGO}}</span>
+    <span class="brand-text">{{BRAND}}</span>
+  </a>
+  <nav class="header-nav" aria-label="{{NAV_LABEL}}">
+{{NAV_PAGES}}
+  </nav>
+  <div class="header-actions">
+    <a href="#contact" class="contact-btn">{{NAV_CONTACT}} <span class="btn-arrow" aria-hidden="true">&#8599;</span></a>
+{{MOBILE_MENU}}
+  </div>
+</header>
+
+<!-- Trois mises en page (build_all.py) : « screens » (Qui sommes-nous : un écran à la fois),
+     « document » (pages légales, FAQ : texte en colonne) et « manifeste » (Vision : typographie
+     monumentale, défilement libre, css/manifeste.css). -->
+{{MAIN}}
+
+<footer class="ed-footer">
+  <nav class="footer-nav" aria-label="{{FOOTER_NAV_LABEL}}">
+{{FOOTER_NAV}}
+  </nav>
+  <div class="footer-meta">
+    <span>&copy; {{YEAR}} {{BRAND_FULL}}</span>{{DEMO_NOTICE}}
+    <a href="#top" class="footer-top">{{FOOTER_TOP}} <span aria-hidden="true">&uarr;</span></a>
+  </div>
+</footer>
+</div>
+</body>
+</html>

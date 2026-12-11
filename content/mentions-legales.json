@@ -1,0 +1,88 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "share": false,
+  "title": "Mentions légales | Legacy Corporation",
+  "meta_description": "Mentions légales du site de Legacy Corporation : éditeur, directeur de la publication, hébergeur, propriété intellectuelle et droit applicable.",
+  "palette": ["#2f7dff", "#3b2bd8", "#7a2bff", "#ff7a1a", "#c2410c"],
+  "hero": {
+    "eyebrow": "Informations légales",
+    "title": ["Mentions", "légales"],
+    "lead": "Qui édite ce site, qui l'héberge, et ce que vous pouvez faire de ses contenus. Les informations marquées « Provisoire » seront complétées avant la mise en ligne."
+  },
+  "updated": "Dernière mise à jour : 1<sup>er</sup> décembre 2026",
+  "sections": [
+    {
+      "id": "editeur",
+      "title": "Éditeur du site",
+      "blocks": [
+        { "dl": [
+          ["Raison sociale", "Legacy Corporation [PROVISOIRE]"],
+          ["Forme juridique", "À fournir [PROVISOIRE]"],
+          ["Capital social", "À fournir [PROVISOIRE]"],
+          ["Siège social", "À fournir [PROVISOIRE]"],
+          ["Immatriculation", "Registre et numéro à fournir [PROVISOIRE]"],
+          ["Identifiant fiscal", "À fournir [PROVISOIRE]"],
+          ["Contact", "Par e-mail, à l'adresse indiquée en bas de cette page."]
+        ] }
+      ]
+    },
+    {
+      "id": "publication",
+      "title": "Directeur de la publication",
+      "blocks": [
+        { "dl": [
+          ["Nom et fonction", "À fournir [PROVISOIRE]"]
+        ] }
+      ]
+    },
+    {
+      "id": "hebergement",
+      "title": "Hébergement",
+      "blocks": [
+        { "dl": [
+          ["Hébergeur", "Cloudflare, Inc."],
+          ["Adresse", "101 Townsend St., San Francisco, CA 94107, États-Unis"],
+          ["Contact", "<a href=\"https://www.cloudflare.com/privacypolicy/\" rel=\"noopener\">cloudflare.com/privacypolicy</a> (questions de confidentialité : privacyquestions@cloudflare.com)"]
+        ] }
+      ]
+    },
+    {
+      "id": "conception",
+      "title": "Conception et réalisation",
+      "blocks": [
+        "Site conçu et réalisé par Legacy Corporation. Toutes ses ressources (polices, scripts, images) sont servies par ce site lui-même : aucune ne provient d'un service tiers.",
+        { "list": [
+          "Typographie : Space Grotesk, sous licence SIL Open Font License.",
+          "Rendu 3D : Three.js, sous licence MIT."
+        ] }
+      ]
+    },
+    {
+      "id": "propriete",
+      "title": "Propriété intellectuelle",
+      "blocks": [
+        "Les textes, logos et visuels de ce site, dont ceux de Clean Slate, Kratos et Lyrics &amp; Vocab, appartiennent à Legacy Corporation, sauf mention contraire. Toute reproduction ou réutilisation sans autorisation écrite est interdite. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "liens",
+      "title": "Liens vers d'autres sites",
+      "blocks": [
+        "Ce site contient des liens vers des sites externes : sources documentaires, page de téléchargement, partage sur les réseaux sociaux. Ils s'ouvrent dans le même onglet. Le site de destination applique alors ses propres conditions et sa propre politique de confidentialité ; Legacy Corporation n'en contrôle pas le contenu."
+      ]
+    },
+    {
+      "id": "droit-applicable",
+      "title": "Droit applicable",
+      "blocks": [
+        "Droit applicable et juridiction compétente : à préciser selon le pays du siège. [PROVISOIRE]"
+      ]
+    }
+  ],
+  "contact": {
+    "title": "Une question sur ces mentions ?",
+    "lead": "Écrivez-nous, nous vous répondrons.",
+    "subject": "[Legacy Corp] Mentions légales"
+  }
+}

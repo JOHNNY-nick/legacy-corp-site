@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Icône Lyrics &amp; Vocab">
+  <rect width="200" height="200" rx="46" fill="#6C4DFF"/>
+  <rect x="76" y="34" width="48" height="86" rx="24" fill="#FFFFFF"/>
+  <path d="M88 62H112M88 78H112M88 94H112" stroke="#FF5C8A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M56 100a44 44 0 0 0 88 0" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M100 144V164M76 166H124" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M36 74Q28 94 36 114M164 74Q172 94 164 114" fill="none" stroke="#FFC93C" stroke-width="9" stroke-linecap="round"/>
+</svg>

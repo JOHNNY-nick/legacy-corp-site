@@ -1,0 +1,4 @@
+# Cloudflare Pages : redirections serveur (copié dans dist/ par scripts/publier.py --cible cloudflare).
+# Format : source destination code.
+# 2026-12-02 : la FAQ a retrouvé sa propre page (/faq/) ; les anciennes redirections /faq → /vision/#faq
+# sont retirées. Aucune redirection n'est nécessaire pour l'instant.

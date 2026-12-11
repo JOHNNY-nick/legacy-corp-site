@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Prestataire simulé</title><link rel="stylesheet" href="/_dev/demo.css"></head>
+<body>
+<p class="demo" role="status">Mode démonstration : aucun paiement réel — prestataire SIMULÉ</p>
+<h1>Page de paiement simulée</h1>
+<p>Remplace la page hébergée du prestataire pour les tests hors ligne.</p>
+<p><label>E-mail <input id="email" type="email" value="client@exemple.test" autocomplete="off"></label></p>
+<button id="payer" type="button">Simuler un paiement réussi</button>
+<button id="refuser" type="button">Simuler un échec</button>
+<p id="message" class="erreur" role="alert"></p>
+<script src="/_dev/simulateur.js" type="module"></script>
+</body>
+</html>

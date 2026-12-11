@@ -1,0 +1,5 @@
+# Cloudflare Pages : en-têtes HTTP (copié dans dist/ par scripts/publier.py --cible cloudflare).
+# Rempli en phase 12 (docs/02-cahier-technique.md § 9) : Content-Security-Policy (hash de l'import
+# map et du script du préchargeur, connect-src 'self' pour /api), X-Content-Type-Options: nosniff,
+# Referrer-Policy, Permissions-Policy, Strict-Transport-Security, cache long pour /shared/*,
+# Cache-Control: no-store pour /api/*. Volontairement vide d'ici là : aucun en-tête non vérifié.

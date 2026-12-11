@@ -1,0 +1,171 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "share": false,
+  "title": "Confidentialité | Legacy Corporation",
+  "meta_description": "Politique de confidentialité de Legacy Corporation : aucun cookie, aucun traceur, aucune mesure d'audience. Ce que devient un message envoyé depuis le site.",
+  "palette": [
+    "#2f7dff",
+    "#3b2bd8",
+    "#7a2bff",
+    "#ff7a1a",
+    "#c2410c"
+  ],
+  "hero": {
+    "eyebrow": "Informations légales",
+    "title": [
+      "Confidentialité",
+      "et données"
+    ],
+    "lead": "Nous défendons la souveraineté des données : ce site commence par ne rien collecter. Voici précisément ce qu'il fait, et ce qu'il ne fait pas."
+  },
+  "updated": "Dernière mise à jour : 3 décembre 2026",
+  "sections": [
+    {
+      "id": "en-bref",
+      "title": "En bref",
+      "blocks": [
+        {
+          "list": [
+            "Aucun cookie.",
+            "Aucun traceur, aucune publicité, aucune mesure d'audience.",
+            "Rien n'est enregistré dans votre navigateur, sauf si vous utilisez la boutique : votre panier (stockage local). Voir <a href=\"#panier\">Panier de la boutique</a>.",
+            {
+              "edition_demo": "Boutique : les achats sont simulés (aucun paiement réel) ; l'adresse e-mail saisie n'est jamais utilisée pour vous écrire. Voir <a href=\"#achat\">Achat sur la boutique</a>.",
+              "edition_publique": "Boutique : l'adresse e-mail saisie lors d'un achat n'est jamais utilisée pour vous écrire. Voir <a href=\"#achat\">Achat sur la boutique</a>."
+            },
+            "Aucune ressource chargée depuis un autre site : polices, scripts et images sont servis par ce site lui-même.",
+            "Le formulaire de contact n'envoie rien à ce site : il prépare un e-mail dans votre propre messagerie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "responsable",
+      "title": "Responsable du traitement",
+      "blocks": [
+        {
+          "dl": [
+            [
+              "Organisme",
+              "Legacy Corporation [PROVISOIRE]"
+            ],
+            [
+              "Adresse",
+              "À fournir [PROVISOIRE]"
+            ],
+            [
+              "Contact",
+              "Par e-mail, à l'adresse indiquée en bas de cette page."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formulaire",
+      "title": "Quand vous nous écrivez",
+      "blocks": [
+        "Le formulaire présent sur chaque page ne transmet rien à ce site. Il ouvre votre messagerie avec un e-mail prêt à envoyer : vous le relisez et c'est vous qui l'envoyez.",
+        "Nous recevons alors ce que contient votre e-mail : votre nom, votre adresse, votre organisation si vous l'indiquez, et votre message. Nous l'utilisons uniquement pour vous répondre et donner suite à votre demande. Nous ne le vendons pas et ne le cédons à personne.",
+        {
+          "dl": [
+            [
+              "Durée de conservation",
+              "À fournir [PROVISOIRE]"
+            ],
+            [
+              "Messagerie utilisée pour vous répondre",
+              "À fournir [PROVISOIRE]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hebergement",
+      "title": "Hébergement du site",
+      "blocks": [
+        "Ce site est hébergé par Cloudflare, Inc. (États-Unis), qui stocke ses données principalement aux États-Unis et dans l'Espace économique européen. Comme tout hébergeur, Cloudflare traite des données techniques de chaque visite, dont l'adresse IP, pour acheminer et protéger le trafic ; il agit pour ces journaux en sous-traitant de Legacy Corporation.",
+        "Durée de conservation de ces journaux : Cloudflare ne la précise pas dans sa politique de confidentialité. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "panier",
+      "title": "Panier de la boutique",
+      "blocks": [
+        "Quand vous ajoutez Clean Slate Pro au panier, votre navigateur enregistre le panier dans son stockage local (localStorage), sous le nom « lc-panier ». Rien n'est envoyé à ce site tant que vous ne cliquez pas sur « Payer ». Aucun cookie n'est utilisé.",
+        {
+          "dl": [
+            [
+              "Contenu exact",
+              "Une ligne par article : identifiant du produit (« cleanslate-pro »), édition (« standard »), nombre de postes et quantité. Ni nom, ni e-mail, ni prix."
+            ],
+            [
+              "Durée",
+              "Jusqu'au paiement (le panier est alors vidé), jusqu'à ce que vous retiriez les articles, ou jusqu'à ce que vous effaciez les données du site dans votre navigateur."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "achat",
+      "title": "Achat sur la boutique",
+      "blocks": [
+        {
+          "edition_demo": "Les achats de cette boutique sont simulés : aucun paiement réel n'a lieu, aucune carte n'est demandée, et les licences obtenues sont des licences de démonstration, sans valeur. Ce site ne demande aucune carte bancaire. Clean Slate Community n'envoie aucune donnée. Voir aussi les <a href=\"../conditions/\">conditions d'achat</a>.",
+          "edition_publique": "Ce site ne demande aucune carte bancaire. Clean Slate Community n'envoie aucune donnée. Voir aussi les <a href=\"../conditions/\">conditions d'achat</a>."
+        },
+        {
+          "dl": [
+            [
+              "Données",
+              "L'adresse e-mail saisie sur la page de paiement ; la commande (produit, nombre de postes, montant) ; la licence et, si elle est activée, les postes ; votre adresse IP, hachée et jamais conservée en clair, pour limiter les abus."
+            ],
+            [
+              "Finalités",
+              "Traiter la commande, créer les licences et limiter les abus. L'adresse e-mail n'est jamais utilisée pour vous écrire : aucun e-mail n'est envoyé."
+            ],
+            [
+              "Durées",
+              "Commande, adresse e-mail, licence et postes : effacés au bout de 30 jours (purge automatique quotidienne) ; l'hébergeur de la base garde en plus un historique de restauration de 6 heures."
+            ],
+            [
+              "Adresse IP",
+              "Hachée, conservée 48 heures pour les limites de commandes (30 par jour et par adresse IP, 1 000 par jour au total). [PROVISOIRE]"
+            ],
+            [
+              "Sous-traitants",
+              "Cloudflare (hébergement du site et de l'API) ; Neon (base de données)."
+            ],
+            [
+              "Carte bancaire",
+              "Ce site ne collecte aucune donnée de carte."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liens",
+      "title": "Liens vers d'autres sites",
+      "blocks": [
+        "Certains liens mènent à d'autres sites : sources documentaires, page de téléchargement de Clean Slate (hébergée sur GitHub), partage sur les réseaux sociaux. Rien n'est chargé tant que vous ne cliquez pas. Une fois sur le site de destination, c'est sa politique de confidentialité qui s'applique."
+      ]
+    },
+    {
+      "id": "droits",
+      "title": "Vos droits",
+      "blocks": [
+        "Vous pouvez nous demander d'accéder aux informations que nous détenons sur vous, de les corriger ou de les effacer, et vous opposer à leur utilisation. Écrivez-nous à l'adresse ci-dessous ; nous vous répondrons dans les délais prévus par la loi.",
+        "Loi applicable et autorité de protection des données compétente : à préciser selon le pays du siège. [PROVISOIRE]"
+      ]
+    }
+  ],
+  "contact": {
+    "title": "Exercer vos droits",
+    "lead": "Une question sur vos données ? Écrivez-nous.",
+    "subject": "[Legacy Corp] Données personnelles"
+  }
+}

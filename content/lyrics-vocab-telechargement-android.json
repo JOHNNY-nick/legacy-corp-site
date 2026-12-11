@@ -1,0 +1,101 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "path": "lyrics-vocab/telechargement-android/",
+  "noindex": true,
+  "download": {
+    "url": "https://github.com/JOHNNY-nick/lyrics-vocab-demo/releases/latest/download/LyricsVocab-demo.apk",
+    "active": true
+  },
+  "title": "Téléchargement de Lyrics & Vocab pour Android | Legacy Corporation",
+  "meta_description": "Téléchargement de la démo de Lyrics & Vocab pour Android : fichier, empreinte et installation pas à pas.",
+  "palette": [
+    "#2f7dff",
+    "#3b2bd8",
+    "#7a2bff",
+    "#ff7a1a",
+    "#c2410c"
+  ],
+  "hero": {
+    "eyebrow": "Lyrics & Vocab",
+    "title": [
+      "Merci, votre",
+      "téléchargement a démarré"
+    ],
+    "lead": "Le fichier de Lyrics & Vocab pour Android (version de démonstration, alpha) est en cours de téléchargement. S'il ne démarre pas, <a href=\"https://github.com/JOHNNY-nick/lyrics-vocab-demo/releases/latest/download/LyricsVocab-demo.apk\" rel=\"noopener\">relancez-le ici</a>."
+  },
+  "updated": "Version publiée le 3 décembre 2026",
+  "contact": {
+    "title": "Un souci à l'installation ?",
+    "lead": "Écrivez-nous en précisant votre appareil et la version de Android.",
+    "subject": "[Lyrics & Vocab] Installation Android"
+  },
+  "sections": [
+    {
+      "id": "fichier",
+      "title": "Le fichier",
+      "blocks": [
+        {
+          "dl": [
+            [
+              "Fichier",
+              "LyricsVocab-demo.apk"
+            ],
+            [
+              "Version",
+              "0.1.0-demo (démonstration, alpha)"
+            ],
+            [
+              "Taille",
+              "65,7 Mo (68 929 330 octets)"
+            ],
+            [
+              "Empreinte SHA-256",
+              "<code class=\"ed-hash\">5cc9ece7c911f1a0a48688b8f3a405db23e745b127e15a3614eae7acab329553</code>"
+            ],
+            [
+              "Configuration requise",
+              "Android 7.0 ou plus récent"
+            ]
+          ]
+        },
+        "Pour vérifier le fichier reçu, comparez son empreinte SHA-256 à celle du <a href=\"https://github.com/JOHNNY-nick/lyrics-vocab-demo/releases/latest/download/SHA256SUMS.txt\" rel=\"noopener\">fichier d'empreintes publié</a>. La taille et l'empreinte changent à chaque nouvelle version."
+      ]
+    },
+    {
+      "id": "installation",
+      "title": "Installation",
+      "blocks": [
+        {
+          "steps": [
+            "Ouvrez le fichier téléchargé (<strong>LyricsVocab-demo.apk</strong>).",
+            "Si Android le demande, autorisez l'installation depuis cette source (votre navigateur ou votre gestionnaire de fichiers).",
+            "Revenez au fichier et touchez « Installer ».",
+            "L'application s'appelle « Lyrics &amp; Vocab (démo) » : elle s'installe à côté des autres versions, sans les remplacer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-savoir",
+      "title": "À savoir",
+      "blocks": [
+        {
+          "list": [
+            "Application autonome : elle fonctionne entièrement sur l'appareil, sans compte, sans serveur, sans connexion internet ; pas de code d'invitation.",
+            "Version alpha : des défauts sont possibles ; pour garder vos mots : Réglages → Données → Exporter.",
+            "Les explications, exemples et exercices préparés à l'avance ne sont pas encore inclus ; ils arriveront dans une prochaine version de la démo.",
+            "Dictionnaire : <a href=\"https://fr.wiktionary.org/\" rel=\"noopener\">Wiktionnaire</a>, licence <a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.fr\" rel=\"noopener\">CC BY-SA 4.0</a>."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autres",
+      "title": "Autres appareils",
+      "blocks": [
+        "<a href=\"../telechargement-windows/\">Télécharger la démo pour Windows</a>. Version complète sur invitation : <a href=\"../#contact\">demandez un code</a> ; sur iPhone, <a href=\"https://johnny-nick.github.io/lyrics-vocab/\" rel=\"noopener\">ouvrir la version web</a>."
+      ]
+    }
+  ]
+}

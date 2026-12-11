@@ -1,0 +1,91 @@
+{
+  "description": "Source unique des prix (docs/07-systeme-licences.md § 6). amount en unité mineure (centimes). Un prix noté « indicatif » (démonstration) ou qui porte [PROVISOIRE] (ou une édition qui le porte) est invendable en production. Un produit \"demo_only\": true n'est vendable qu'en démonstration (mode test), jamais en vente réelle.",
+  "currency": "eur",
+  "products": {
+    "cleanslate-pro": {
+      "name": "Clean Slate Pro",
+      "sellable": true,
+      "editions": {
+        "standard": {
+          "name": "Clean Slate Pro",
+          "prices": {
+            "1": {
+              "amount": 1000,
+              "note": "indicatif"
+            },
+            "3": {
+              "amount": 2500,
+              "note": "indicatif"
+            },
+            "5": {
+              "amount": 4000,
+              "note": "indicatif"
+            }
+          },
+          "licence_days": null
+        }
+      }
+    },
+    "clean-slate": {
+      "name": "Clean Slate Community",
+      "sellable": false,
+      "reason": "open_source"
+    },
+    "lyrics-vocab": {
+      "name": "Lyrics & Vocab",
+      "sellable": false,
+      "reason": "invitation"
+    },
+    "kratos": {
+      "name": "Kratos",
+      "sellable": false,
+      "reason": "not_released"
+    },
+    "kratos-entreprise": {
+      "name": "Kratos Entreprise",
+      "sellable": true,
+      "demo_only": true,
+      "editions": {
+        "standard": {
+          "name": "Kratos — licence entreprise",
+          "seat_label": [
+            "installation",
+            "installations"
+          ],
+          "description": "Licence à vie, paiement unique : 1 serveur (1 installation chez le client), utilisateurs illimités.",
+          "maintenance": "Maintenance payante, sur devis",
+          "prices": {
+            "1": {
+              "amount": 280000,
+              "note": "indicatif",
+              "source": "3 000 USD au taux de référence de la BCE du 2026-12-03 (1 EUR = 1,0827 USD), arrondi à la centaine d'euros"
+            }
+          },
+          "licence_days": null
+        }
+      }
+    },
+    "lyrics-vocab-pack": {
+      "name": "Lyrics & Vocab — Pack toutes les langues",
+      "sellable": true,
+      "demo_only": true,
+      "editions": {
+        "standard": {
+          "name": "Lyrics & Vocab — Pack toutes les langues",
+          "seat_label": [
+            "appareil",
+            "appareils"
+          ],
+          "description": "Licence à vie, paiement unique, 1 appareil. Licence de démonstration : aucune langue n'est réellement développée.",
+          "prices": {
+            "1": {
+              "amount": 1000,
+              "note": "indicatif"
+            }
+          },
+          "licence_days": null
+        }
+      }
+    }
+  }
+}

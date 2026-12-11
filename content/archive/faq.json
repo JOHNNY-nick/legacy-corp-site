@@ -1,0 +1,153 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "title": "FAQ et ressources sur la souveraineté numérique | Legacy Corporation",
+  "meta_description": "Questions fréquentes sur Legacy Corporation, ses logiciels et ses services, et une sélection de lectures sur la souveraineté numérique africaine.",
+  "palette": ["#2f7dff", "#3b2bd8", "#7a2bff", "#ff7a1a", "#c2410c"],
+  "hero": {
+    "eyebrow": "Questions fréquentes",
+    "title": ["Vos questions,", "nos réponses"],
+    "lead": "Ce que fait Legacy Corporation, comment fonctionnent nos logiciels et nos services, et une sélection de lectures sur la souveraineté numérique africaine."
+  },
+  "updated": "Dernière mise à jour : 1<sup>er</sup> décembre 2026",
+  "sections": [
+    {
+      "id": "questions-generales",
+      "title": "Questions générales",
+      "blocks": [
+        { "faq": [
+          { "q": "Qui est Legacy Corporation ?",
+            "a": "Une entreprise technologique née en Afrique. Elle conçoit des logiciels (Kratos, Clean Slate, Lyrics &amp; Vocab) et propose des services de cybersécurité et de développement sur mesure. Son mot d'ordre : héritage et souveraineté numérique." },
+          { "q": "Pourquoi la souveraineté numérique ?",
+            "a": "Une grande partie des données et des outils de travail utilisés en Afrique sont conçus, hébergés et contrôlés hors du continent. La souveraineté numérique, c'est retrouver la capacité de choisir où vont vos données, qui y accède et avec quels outils vous travaillez. Ce n'est pas un repli : c'est un héritage à transmettre aux générations qui viennent." },
+          { "q": "Où sont stockés les fichiers avec Kratos Entreprise ?",
+            "a": "Sur les serveurs de votre organisation. Kratos Entreprise s'installe chez vous : vous possédez toute l'infrastructure et toute la configuration, et Legacy Corporation n'héberge pas vos fichiers." },
+          { "q": "Où est hébergé ce site ?",
+            "a": "L'hébergeur définitif n'est pas encore choisi ; nous le préciserons ici. [PROVISOIRE]" },
+          { "q": "Ce site utilise-t-il des cookies ?",
+            "a": "Non : aucun cookie, aucun traceur, aucune mesure d'audience, et aucune ressource chargée depuis un autre site. Le détail est dans notre <a href=\"../confidentialite/\">politique de confidentialité</a>." },
+          { "q": "Comment vous contacter ?",
+            "a": "Avec le formulaire en bas de chaque page : il prépare un e-mail dans votre messagerie, avec l'objet adapté à votre demande. Vous le relisez et c'est vous qui l'envoyez." }
+        ] }
+      ]
+    },
+    {
+      "id": "kratos",
+      "title": "Kratos",
+      "blocks": [
+        { "faq": [
+          { "q": "Quelle différence entre Kratos Entreprise et Kratos Particulier ?",
+            "a": "Kratos Entreprise fonctionne en client-serveur, sur l'infrastructure de votre organisation, pour le partage de fichiers en interne. Kratos Particulier fonctionne en pair-à-pair, entre deux personnes ou entre vos propres appareils." },
+          { "q": "Mes fichiers passent-ils par des serveurs extérieurs ?",
+            "a": "Avec Kratos Entreprise, vos fichiers ne transitent que par vos propres serveurs. [PROVISOIRE]" },
+          { "q": "Kratos est-il chiffré de bout en bout ?",
+            "a": "C'est prévu : un chiffrement de bout en bout inspiré du protocole Signal. Il n'est pas encore disponible. [PROVISOIRE]" },
+          { "q": "Comment obtenir Kratos ?",
+            "a": "Pour Kratos Entreprise, demandez une démo depuis la <a href=\"../kratos/#contact\">page Kratos</a>. Kratos Particulier n'est pas encore sorti : écrivez-nous pour être prévenu de sa sortie." }
+        ] }
+      ]
+    },
+    {
+      "id": "clean-slate",
+      "title": "Clean Slate",
+      "blocks": [
+        { "faq": [
+          { "q": "Clean Slate est-il gratuit ?",
+            "a": "Oui, la version bêta est gratuite. Elle se télécharge sur la <a href=\"https://github.com/JOHNNY-nick/CleanSlate/releases\" rel=\"noopener\">page des versions du projet</a>, hébergée sur GitHub." },
+          { "q": "Sur quels systèmes fonctionne-t-il ?",
+            "a": "Windows 10 (version 2004 ou plus récente) et Windows 11, en 64 bits. Les droits administrateur sont demandés au lancement." },
+          { "q": "Que fait Clean Slate de plus qu'une désinstallation classique ?",
+            "a": "Il retrouve les restes laissés par les applications désinstallées (dossiers, clés de registre, tâches planifiées), lance le désinstalleur officiel puis propose de nettoyer ce qu'il a oublié. Il montre aussi ce qui occupe votre disque pour vous aider à libérer de l'espace." },
+          { "q": "Peut-on annuler une suppression ?",
+            "a": "En mode « Sûr », oui : ce qui est supprimé va dans la Corbeille ou dans la quarantaine de Clean Slate, restaurable pendant 30 jours depuis l'Historique. En mode « Immédiat », la suppression est définitive. Rien n'est jamais coché à votre place." }
+        ] }
+      ]
+    },
+    {
+      "id": "lyrics-vocab",
+      "title": "Lyrics &amp; Vocab",
+      "blocks": [
+        { "faq": [
+          { "q": "Qu'est-ce que Lyrics &amp; Vocab ?",
+            "a": "L'application de Legacy Corporation pour apprendre l'anglais avec ses chansons. Elle est en bêta gratuite." },
+          { "q": "Comment rejoindre la bêta ?",
+            "a": "Écrivez-nous depuis la <a href=\"../lyrics-vocab/#contact\">page Lyrics &amp; Vocab</a> : nous vous préviendrons dès qu'elle sera disponible au téléchargement." },
+          { "q": "Sur quels appareils fonctionne-t-elle ?",
+            "a": "À préciser. [PROVISOIRE]" }
+        ] }
+      ]
+    },
+    {
+      "id": "cybersecurite",
+      "title": "Cybersécurité et développement",
+      "blocks": [
+        { "faq": [
+          { "q": "Qu'est-ce qu'un test d'intrusion ?",
+            "a": "Une attaque simulée, menée dans un cadre convenu avec vous, pour découvrir les failles de vos applications, de vos réseaux ou de vos systèmes avant qu'un attaquant ne les exploite. Chaque faille trouvée devient une action de correction." },
+          { "q": "Qu'est-ce qu'une campagne de phishing simulée ?",
+            "a": "De faux e-mails d'hameçonnage, envoyés à vos équipes dans un cadre convenu avec vous, pour mesurer leur vigilance et cibler la formation. L'objectif est d'apprendre, pas de piéger." },
+          { "q": "Intervenez-vous dans mon pays ?",
+            "a": "Nous accompagnons des organisations partout en Afrique, du Maroc au Cameroun, en passant par le Sénégal ou la Côte d'Ivoire. [PROVISOIRE]" },
+          { "q": "Développez-vous des applications mobiles ?",
+            "a": "Oui : des applications mobiles sur mesure, comme des sites web, des applications web et des logiciels métier, tous avec la sécurité intégrée dès la conception." },
+          { "q": "Combien coûte un projet ou un audit ?",
+            "a": "Chaque mission est chiffrée sur devis, après un échange sur votre besoin. Écrivez-nous depuis la page <a href=\"../cybersecurite/#contact\">Cybersécurité</a> ou <a href=\"../sur-mesure/#contact\">Développement logiciel</a>." }
+        ] }
+      ]
+    },
+    {
+      "id": "pour-aller-plus-loin",
+      "title": "Pour aller plus loin",
+      "blocks": [
+        "Une sélection d'articles et de rapports sur la souveraineté numérique africaine et la dépendance technologique du continent. Chaque lien a été ouvert et vérifié ; il s'ouvre dans cet onglet. Les textes publiés par des médias ou des auteurs n'engagent qu'eux.",
+        { "links": [
+          { "title": "Stratégie de transformation numérique pour l'Afrique (2020-2030)",
+            "url": "https://au.int/fr/node/38507",
+            "source": "Union africaine", "date": "18 mai 2020",
+            "summary": "La feuille de route numérique du continent, qui vise notamment un marché unique numérique africain d'ici 2030." },
+          { "title": "Cadre de politique des données de l'Union africaine",
+            "url": "https://au.int/fr/node/42078",
+            "source": "Union africaine", "date": "28 juillet 2022",
+            "summary": "Un cadre commun pour harmoniser la gouvernance des données entre pays africains et bâtir un espace de données partagé." },
+          { "title": "L'Afrique milite pour la souveraineté des données et l'indépendance numérique",
+            "url": "https://africarenewal.un.org/fr/magazine/lafrique-milite-pour-la-souverainete-des-donnees-et-lindependance-numerique",
+            "source": "Afrique Renouveau (ONU), Commission économique pour l'Afrique", "date": "11 mai 2026",
+            "summary": "À Tanger, des décideurs africains plaident pour des données stockées, traitées et gérées en Afrique." },
+          { "title": "Data centers : l'Afrique veut sa souveraineté numérique, mais peut-elle se l'offrir ?",
+            "url": "https://forbesafrique.com/data-centers-lafrique-veut-sa-souverainete-numerique-mais-peut-elle-se-loffrir/",
+            "source": "Forbes Afrique", "date": "29 juillet 2026",
+            "summary": "Tour d'horizon des projets de centres de données souverains et des freins énergétiques, financiers et de compétences." },
+          { "title": "Les promesses et les limites de la souveraineté des données sur le continent",
+            "url": "https://fr.allafrica.com/stories/202606110471.html",
+            "source": "Le Journal de l'Économie Sénégalaise, via allAfrica", "date": "11 juin 2026",
+            "summary": "Deux chercheurs en droit montrent que la souveraineté des données reste fragile tant que les filiales des géants du numérique relèvent de la juridiction de leur maison mère." },
+          { "title": "Souveraineté numérique et dépendance technologique sur le continent : qui contrôle l'intelligence artificielle contrôle l'avenir",
+            "url": "https://fr.allafrica.com/stories/202603060468.html",
+            "source": "Sud Quotidien, via allAfrica", "date": "6 mars 2026",
+            "summary": "Une analyse de la dépendance du continent aux technologies, aux données et aux serveurs étrangers, avec une feuille de route pour en sortir." },
+          { "title": "Une souveraineté numérique au pied d'argile : le vrai défi de l'Afrique n'est pas technologique, il est humain",
+            "url": "https://www.financialafrik.com/2026/06/16/une-souverainete-numerique-au-pied-dargile-le-vrai-defi-de-lafrique-nest-pas-technologique-il-est-humain/",
+            "source": "Financial Afrik, tribune de Jean Philippe Meiye", "date": "16 juin 2026",
+            "summary": "La souveraineté numérique passe d'abord par la formation et le capital humain, pas seulement par les infrastructures." },
+          { "title": "Who will control Africa's AI infrastructure, and at what cost?",
+            "url": "https://www.aljazeera.com/news/2026/6/26/who-will-control-africas-ai-infrastructure-and-at-what-cost",
+            "source": "Al Jazeera", "date": "26 juin 2026", "lang_note": "en anglais",
+            "summary": "Qui contrôlera les centres de données, le cloud et l'énergie dont dépend l'intelligence artificielle en Afrique ?" },
+          { "title": "Africa's Digital Sovereignty Trap: The Data Center Dilemma",
+            "url": "https://www.newamerica.org/insights/africas-digital-sovereignty-trap/",
+            "source": "New America", "date": "30 juillet 2025", "lang_note": "en anglais",
+            "summary": "Comment concilier souveraineté numérique et investissements étrangers dans les centres de données, sans reproduire la dépendance." },
+          { "title": "The African Union's Malabo Convention on Cyber Security and Personal Data Protection enters into force nearly after a decade",
+            "url": "https://www.ejiltalk.org/the-african-unions-malabo-convention-on-cyber-security-and-personal-data-protection-enters-into-force-nearly-after-a-decade-what-does-it-mean-for-data-privacy-in-africa-or-beyond/",
+            "source": "EJIL:Talk!, revue européenne de droit international", "date": "15 juin 2023", "lang_note": "en anglais",
+            "summary": "Ce que change l'entrée en vigueur de la convention africaine sur la cybersécurité et la protection des données personnelles." }
+        ] }
+      ]
+    }
+  ],
+  "contact": {
+    "title": "Une autre question ?",
+    "lead": "Écrivez-nous, nous vous répondrons.",
+    "subject": "[Legacy Corp] Question"
+  }
+}

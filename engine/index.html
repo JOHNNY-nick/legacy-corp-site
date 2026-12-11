@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+{{ROBOTS_META}}<title>{{TITLE}}</title>
+<meta name="description" content="{{META_DESCRIPTION}}">
+<link rel="icon" href="{{ROOT}}favicon.svg" type="image/svg+xml">
+{{SEO_HEAD}}<link rel="stylesheet" href="{{SHARED}}css/styles.css?v={{VERSION}}">
+<link rel="stylesheet" href="./theme.css?v={{THEME_VERSION}}">
+<script src="{{SHARED}}js/cursor-trail.js?v={{VERSION}}" defer></script>
+{{LIGHTBOX_SCRIPT}}<script type="importmap">
+{
+  "imports": {
+    "three": "{{SHARED}}vendor/three.module.js?v={{VERSION}}",
+    "three/examples/jsm/loaders/SVGLoader.js": "{{SHARED}}vendor/SVGLoader.js?v={{VERSION}}",
+    "legacy/config": "./config.js?v={{CONFIG_VERSION}}"
+  }
+}
+</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#contenu">{{SKIP_LABEL}}</a>
+{{PREVIEW_BANNER}}<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="loader-inner">
+    <div class="loader-emblem" aria-hidden="true">
+      <svg class="loader-ring" viewBox="0 0 208 208">
+        <defs><linearGradient id="loader-ring-grad" x1="0" y1="0" x2="208" y2="208" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#19b5ff"/><stop offset=".45" stop-color="#0175f2"/>
+          <stop offset=".8" stop-color="#ff7a00"/><stop offset="1" stop-color="#ffc21a"/></linearGradient></defs>
+        <circle class="loader-ring-track" cx="104" cy="104" r="96"/>
+        <circle class="loader-ring-fill" id="loader-fill" cx="104" cy="104" r="96" pathLength="100"/>
+      </svg>
+      <span class="loader-logo">{{LOADER_LOGO}}</span>
+    </div>
+    <span class="loader-word">{{BRAND_FULL}}</span>
+{{LOADER_TAGLINE}}    <span class="loader-value"><span class="loader-hint">{{LOADER_HINT}} </span><span id="loader-count">00</span><span class="loader-unit">&#8239;%</span></span>
+  </div>
+</div>
+<script>
+(function () {
+  var el = document.getElementById('loader'), count = document.getElementById('loader-count'), fill = document.getElementById('loader-fill');
+  var start = performance.now(), ready = false, rampAt = 0, shownAtRamp = 0, shown = 0, finished = false;
+  var MIN_HOLD = 0, RAMP = 180;   // ms: minimum time on screen, then the run to 100
+  var SAFETY = 6000;              // Legacy Corp: no 3D after 6 s rather than a 17 s wait
+  var root = document.documentElement;
+  document.body.classList.add('is-loading');
+  function finish() {
+    if (finished) return;
+    finished = true;
+    count.textContent = '100';
+    fill.style.strokeDashoffset = '0';
+    el.classList.add('is-done');
+    document.body.classList.remove('is-loading');
+    setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 900);
+  }
+  function tick(now) {
+    if (finished) return;
+    if (ready && !rampAt && now - start >= MIN_HOLD) { rampAt = now; shownAtRamp = shown; }
+    if (rampAt) {
+      var k = Math.min(1, (now - rampAt) / RAMP);
+      shown = shownAtRamp + (100 - shownAtRamp) * (1 - Math.pow(1 - k, 3));
+    } else {
+      // Time-based pseudo progress while the modules and the scene are prepared.
+      shown = 92 * (1 - Math.exp(-(now - start) / 1600));
+    }
+    count.textContent = String(Math.round(shown)).padStart(2, '0');
+    fill.style.strokeDashoffset = String(100 - shown);   // anneau : pathLength = 100
+    if (rampAt && shown >= 99.5) { finish(); return; }
+    requestAnimationFrame(tick);
+  }
+  // Legacy Corp: page without 3D when WebGL 2 or import maps are missing.
+  function has3D() {
+    if (!(window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('importmap'))) return false;
+    try {
+      var gl = document.createElement('canvas').getContext('webgl2');
+      if (!gl) return false;
+      // Legacy Corp (2026-12-02): the test context is no longer freed with loseContext(): Firefox logged
+      // « WebGL context was lost. » (phase 11 recette); the browser collects the unused context itself.
+      return true;
+    } catch (e) { return false; }
+  }
+  // Readable even if app.js never runs: chapters lose `inert` once the DOM is parsed.
+  function goStatic() {
+    root.classList.add('no-webgl');
+    finish();
+    var release = function () {
+      var slides = document.querySelectorAll('.slide[inert]');
+      for (var i = 0; i < slides.length; i++) slides[i].removeAttribute('inert');
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', release); else release();
+  }
+  // started(): app.js reached init() and is building the scene. After 6 s a started engine
+  // only releases the preloader (slow fonts or shaders keep the 3D); an engine that never
+  // started (module blocked or still downloading) gives way to the page without 3D.
+  var started = false;
+  window.__glassLoader = { done: function (now) { ready = true; if (now) finish(); }, started: function () { started = true; } };
+  if (!has3D()) { goStatic(); return; }
+  requestAnimationFrame(tick);
+  setTimeout(function () {
+    if (ready || finished) return;
+    if (started) { ready = true; return; }
+    goStatic();
+    window.dispatchEvent(new CustomEvent('legacy:no3d', { detail: 'moteur 3D non prêt après 6 s' }));
+  }, SAFETY);
+})();
+</script>
+<div class="cursor-inner"></div>
+<div class="cursor-outer"><span class="cursor-ticks"><span></span><span></span><span></span><span></span></span></div>
+<div class="cursor-label" aria-hidden="true">000</div>
+<div class="cinematic-container">
+<header class="main-header">
+  <a class="brand" href="{{HOME_HREF}}" data-home="{{HOME_STATE}}" aria-label="{{BRAND_FULL}}, {{NAV_HOME}}">
+    <span class="brand-mark" aria-hidden="true">{{BRAND_LOGO}}</span>
+    <span class="brand-text">{{BRAND}}</span>
+  </a>
+  <nav class="header-nav" aria-label="{{NAV_LABEL}}">
+{{NAV_PAGES}}
+  </nav>
+  <div class="header-actions">
+    <a href="#contact" class="contact-btn">{{NAV_CONTACT}} <span class="btn-arrow" aria-hidden="true">&#8599;</span></a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu">{{MENU_LABEL}}<span class="menu-btn-lines" aria-hidden="true"><span></span><span></span></span></button>
+  </div>
+</header>
+
+<main class="slides" id="contenu" tabindex="-1">
+{{FALLBACK_IMG}}<section class="slide" id="slide-1" inert>
+{{HERO_BADGE}}{{HERO_HEAD}}
+  <div class="desc-row">
+    <div class="col-1">
+      <p class="slide-desc">{{LEAD_1}}</p>
+{{HERO_CTAS}}
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="slide-2" inert>
+  <h2 class="slide-title">{{T2_A}} <br>{{T2_B}}</h2>
+  <p class="slide-desc">{{ABOUT}}</p>{{ABOUT_LINK}}
+</section>
+
+<section class="slide" id="slide-3" inert>
+  <h2 class="slide-title">{{T3_A}} <br>{{T3_B}}</h2>
+  <ul class="benefits">
+{{BENEFITS}}
+  </ul>
+</section>
+
+<section class="slide" id="slide-4" inert>
+  <h2 class="slide-title">{{T4_A}} <br>{{T4_B}}</h2>
+  <p class="slide-desc">{{RESULTS_LEAD}}</p>
+{{RESULTS_BODY}}
+</section>
+</main>
+</div>
+
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <nav class="mobile-menu-panel" aria-label="{{NAV_LABEL}}">
+    <ul class="mobile-menu-list">
+{{MOBILE_NAV}}
+    </ul>
+  </nav>
+</div>
+
+<div class="scroll-stage" aria-hidden="true"></div>
+<section class="contact{{CONTACT_CLASS}}" id="contact" aria-labelledby="contact-title">
+  <div class="contact-inner">
+    <div class="contact-intro">
+      <p class="contact-eyebrow"><span class="eyebrow-dot"></span>{{NAV_CONTACT}}</p>
+      <h2 class="contact-title" id="contact-title"><span class="line"><span class="line-inner">{{CT_A}}</span></span><span class="line muted"><span class="line-inner">{{CT_B}}</span></span></h2>
+      <p class="contact-lead">{{CONTACT_LEAD}}</p>
+      <p class="contact-mail-row"><a class="contact-mail" href="{{MAIL_HREF}}">{{EMAIL}} <span class="arrow" aria-hidden="true">&#8599;</span></a>{{EMAIL_BADGE}}</p>
+      {{SOCIAL_CONTACT}}
+    </div>
+    <form class="contact-card" id="contact-form" data-email="{{EMAIL}}" data-subject="{{FORM_SUBJECT}}" method="dialog">
+      <div class="card-head"><span>{{FORM_TITLE}}</span><span class="arrow" aria-hidden="true">&#8599;</span></div>
+      <div class="field-grid">
+{{FORM_SELECT}}
+        <label class="field"><span class="field-label">{{F_NAME}} <em>*</em></span><input type="text" name="name" placeholder="{{F_NAME_PLACEHOLDER}}" autocomplete="name" required></label>
+        <label class="field"><span class="field-label">{{F_EMAIL}} <em>*</em></span><input type="email" name="email" placeholder="{{F_EMAIL_PLACEHOLDER}}" autocomplete="email" spellcheck="false" required></label>
+        <label class="field field-wide"><span class="field-label">{{F_COMPANY}} <small>{{F_OPTIONAL}}</small></span><input type="text" name="company" placeholder="{{F_COMPANY_PLACEHOLDER}}" autocomplete="organization"></label>
+        <label class="field field-wide"><span class="field-label">{{F_PROJECT}} <em>*</em></span><textarea name="project" rows="4" placeholder="{{F_PROJECT_PLACEHOLDER}}" required></textarea></label>
+      </div>
+      <div class="card-foot">
+        <p class="card-note">{{FORM_NOTE}}</p>
+        <button type="submit" class="pill-btn"><span class="btn-label">{{FORM_BUTTON}}</span> <span class="arrow" aria-hidden="true">&#8599;</span></button>
+      </div>
+{{FORM_NOTICE}}
+    </form>
+  </div>{{CONTACT_MORE}}{{GALLERY}}
+  <footer class="contact-footer">
+    <nav class="footer-nav" aria-label="{{FOOTER_NAV_LABEL}}">
+{{FOOTER_NAV}}
+    </nav>
+    <div class="footer-meta">
+      <span>&copy; {{YEAR}} {{BRAND_FULL}}</span>{{DEMO_NOTICE}}
+      <a href="#top" class="footer-top">{{FOOTER_TOP}} <span aria-hidden="true">&uarr;</span></a>
+    </div>
+  </footer>
+</section>
+<div class="grid-horizontal-line"></div>
+<div class="header-progress" aria-hidden="true"><span id="header-progress-fill"></span></div>
+<div class="story-progress" aria-hidden="true">
+  <div class="story-dashes">
+    <div class="story-dash"><div class="story-dash-fill" id="dash-fill-1"></div></div>
+    <div class="story-dash"><div class="story-dash-fill" id="dash-fill-2"></div></div>
+    <div class="story-dash"><div class="story-dash-fill" id="dash-fill-3"></div></div>
+    <div class="story-dash"><div class="story-dash-fill" id="dash-fill-4"></div></div>
+  </div>
+</div>
+<canvas id="webgl" aria-hidden="true"></canvas>
+<script type="module" src="{{SHARED}}js/app.js?v={{VERSION}}"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "name": "legacy-corp-api",
+  "private": true,
+  "type": "module",
+  "description": "Fonctions /api de Legacy Corporation : paiement et licences (voir docs/07-systeme-licences.md).",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node _dev/serveur.mjs",
+    "site": "node _dev/wrangler-local.mjs --site",
+    "verifier-site": "node _outils/verifier-site-local.mjs",
+    "site-arret": "node _dev/arreter-site.mjs",
+    "compteurs-zero": "node _outils/compteurs-zero.mjs",
+    "verifier-paquet": "node _outils/verifier-paquet.mjs",
+    "test": "node --test \"_tests/*.test.mjs\"",
+    "cles": "node _outils/generer-cles.mjs",
+    "migrer": "node _outils/migrer.mjs",
+    "vecteurs": "node _outils/vecteurs.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "1.2.2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.1",
+    "wrangler": "^4.170.0"
+  }
+}

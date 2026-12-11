@@ -1,0 +1,111 @@
+{
+  "brand": "Legacy Corp",
+  "brand_full": "Legacy Corporation",
+  "email": "[PROVISOIRE]",
+  "social_label": "Suivez-nous",
+  "social": [
+    {
+      "network": "linkedin",
+      "url": "[PROVISOIRE]"
+    },
+    {
+      "network": "facebook",
+      "url": "[PROVISOIRE]"
+    },
+    {
+      "network": "instagram",
+      "url": "[PROVISOIRE]"
+    },
+    {
+      "network": "x",
+      "url": "[PROVISOIRE]"
+    },
+    {
+      "network": "youtube",
+      "url": "[PROVISOIRE]"
+    },
+    {
+      "network": "tiktok",
+      "url": "[PROVISOIRE]"
+    },
+    {
+      "network": "whatsapp",
+      "url": "[PROVISOIRE]"
+    }
+  ],
+  "domain": "[PROVISOIRE]",
+  "lang": "fr",
+  "mark": "brand/legacy-mark.svg",
+  "nav_label": "Navigation principale",
+  "footer_nav_label": "Plan du site",
+  "menu": "Menu",
+  "nav_pages": [
+    {
+      "label": "Accueil",
+      "href": ""
+    },
+    {
+      "label": "Boutique",
+      "href": "boutique/",
+      "current_for": [
+        "kratos/",
+        "clean-slate/",
+        "lyrics-vocab/",
+        "cybersecurite/",
+        "sur-mesure/",
+        "lyrics-vocab/telechargement-android/",
+        "lyrics-vocab/telechargement-windows/",
+        "clean-slate/telechargement/"
+      ]
+    },
+    {
+      "label": "Qui sommes-nous",
+      "href": "qui-sommes-nous/"
+    },
+    {
+      "label": "Vision",
+      "href": "vision/"
+    },
+    {
+      "label": "FAQ",
+      "href": "faq/"
+    }
+  ],
+  "share": {
+    "label": "Partager cette page",
+    "recommend": "Recommander à un collègue",
+    "mail_subject": "À lire : {title}",
+    "mail_body": "Bonjour,\n\nJe pense que cette page peut vous intéresser :\n{title}\n{url}\n",
+    "text": "{title}"
+  },
+  "nav_contact": "Contact",
+  "loader_hint": "Chargement",
+  "skip_link": "Aller au contenu",
+  "loader_logo": "brand/legacy-logo.svg",
+  "footer": {
+    "top": "Haut de page",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité",
+    "delivery": "Livraison et accès",
+    "demo_terms": "Conditions d'achat"
+  },
+  "form": {
+    "title": "Votre message",
+    "name": "Votre nom",
+    "email": "Votre e-mail",
+    "company": "Organisation",
+    "project": "Votre besoin",
+    "optional": "optionnel",
+    "name_placeholder": "Nom et prénom",
+    "email_placeholder": "vous@organisation.com",
+    "company_placeholder": "Entreprise, administration, école…",
+    "project_placeholder": "Expliquez-nous votre besoin…",
+    "note": "Votre messagerie s'ouvrira<br>avec le message prêt à envoyer.",
+    "button": "Préparer mon e-mail"
+  },
+  "shop_mode": "demonstration",
+  "demo_notice": {
+    "demo_only": true,
+    "text": "Site de démonstration : aucun paiement réel"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "path": "boutique/paiement-demo/",
+  "noindex": true,
+  "referrer": "no-referrer",
+  "shop": true,
+  "title": {
+    "edition_demo": "Paiement simulé | Legacy Corporation",
+    "edition_publique": "Paiement | Legacy Corporation"
+  },
+  "meta_description": {
+    "edition_demo": "Paiement simulé de la boutique de démonstration de Legacy Corporation : aucun paiement réel.",
+    "edition_publique": "Paiement des commandes de la boutique de Legacy Corporation."
+  },
+  "palette": [
+    "#2f7dff",
+    "#3b2bd8",
+    "#7a2bff",
+    "#ff7a1a",
+    "#c2410c"
+  ],
+  "hero": {
+    "eyebrow": "Boutique",
+    "title": {
+      "edition_demo": [
+        "Paiement",
+        "simulé"
+      ],
+      "edition_publique": [
+        "Paiement",
+        "de la commande"
+      ]
+    },
+    "lead": "Vérifiez le montant, indiquez l'adresse e-mail associée à vos licences, puis validez le paiement."
+  },
+  "contact": {
+    "title": "Une question ?",
+    "lead": "Écrivez-nous, nous vous répondrons.",
+    "subject": "[Boutique] Paiement"
+  },
+  "sections": [
+    {
+      "id": "paiement",
+      "title": "Votre paiement",
+      "blocks": [
+        {
+          "shop": "paiement-demo"
+        }
+      ]
+    }
+  ]
+}

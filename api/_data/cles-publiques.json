@@ -1,0 +1,16 @@
+{
+  "description": "Clés publiques de vérification des licences Legacy Corporation (ECDSA P-256, SHA-256, signature IEEE P1363). Voir docs/07-systeme-licences.md § 3.2. Aucune clé privée ici.",
+  "keys": [
+    {
+      "kid": "test-2026-12",
+      "env": "test",
+      "alg": "ES256-P1363",
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "PFaXJBKU-iNyhL4pUzqQk3Fuao7DXVZC651LGLdaqHc",
+      "y": "-Fu3fIw2uzRcMHmp_GeO8c71FC7YQeziPcGHRH51FiE",
+      "retired": false,
+      "created": "2026-12-01"
+    }
+  ]
+}

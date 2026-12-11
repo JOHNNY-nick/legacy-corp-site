@@ -1,0 +1,21 @@
+// Configuration Wrangler des ESSAIS LOCAUX seulement (npm run site, _dev/wrangler-local.mjs, qui la
+// passe par --config). Nom NON standard exprès (renommé le 2026-12-08, depuis wrangler.jsonc) :
+// aucune commande Wrangler lancée depuis api/ ne la prend par défaut (incident du 2026-12-05 :
+// une commande Pages lancée ici a créé un Worker et envoyé ../dist). Ne jamais déployer avec.
+// Les secrets ne sont JAMAIS ici : `wrangler secret put <NOM>` (LICENCE_SIGNING_KEY,
+// SERVER_PEPPER, DATABASE_URL, STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET).
+{
+  "name": "legacy-corp",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "LICENCE_ENV": "test",
+    "PAYMENT_PROVIDER": "simulateur",
+    "EMAIL_PROVIDER": "aucun"
+  }
+}

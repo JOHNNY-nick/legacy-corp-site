@@ -1,0 +1,61 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "noindex": true,
+  "download": {
+    "url": "https://github.com/JOHNNY-nick/lyrics-vocab/releases/latest/download/LyricsVocab.apk",
+    "active": false
+  },
+  "title": "Téléchargement de Lyrics & Vocab | Legacy Corporation",
+  "meta_description": "Téléchargement de Lyrics & Vocab pour Android : informations sur le fichier et installation hors Play Store, étape par étape.",
+  "palette": ["#2f7dff", "#3b2bd8", "#7a2bff", "#ff7a1a", "#c2410c"],
+  "hero": {
+    "eyebrow": "Lyrics & Vocab",
+    "title": ["Merci, votre", "téléchargement a démarré"],
+    "lead": "Le fichier d'installation de Lyrics & Vocab pour Android est en cours de téléchargement. S'il ne démarre pas, <a href=\"https://github.com/JOHNNY-nick/lyrics-vocab/releases/latest/download/LyricsVocab.apk\" rel=\"noopener\">relancez-le ici</a>. [PROVISOIRE]"
+  },
+  "updated": "Dernière mise à jour : 2 décembre 2026",
+  "contact": {
+    "title": "Un souci à l'installation ?",
+    "lead": "Écrivez-nous en précisant votre modèle de téléphone et la version d'Android.",
+    "subject": "[Lyrics & Vocab] Installation"
+  },
+  "sections": [
+    {
+      "id": "fichier",
+      "title": "Le fichier",
+      "blocks": [
+        { "dl": [
+          ["Fichier", "LyricsVocab.apk"],
+          ["Version", "À préciser [PROVISOIRE]"],
+          ["Taille", "À préciser [PROVISOIRE]"],
+          ["Empreinte SHA-256", "À préciser [PROVISOIRE]"],
+          ["Compatibilité", "Version minimale d'Android à préciser [PROVISOIRE]"]
+        ] },
+        "L'empreinte SHA-256 permet de vérifier que le fichier reçu est bien celui que nous publions : comparez-la à celle qu'affiche un outil de calcul d'empreinte sur votre appareil."
+      ]
+    },
+    {
+      "id": "installation",
+      "title": "Installer l'application hors Play Store",
+      "blocks": [
+        "Lyrics & Vocab n'est pas distribuée sur le Play Store : elle s'installe directement depuis le fichier téléchargé.",
+        { "steps": [
+          "Une fois le téléchargement terminé, ouvrez le fichier <strong>LyricsVocab.apk</strong> depuis la notification ou le dossier Téléchargements.",
+          "Android vous demande d'autoriser l'installation d'applications depuis votre navigateur (Chrome, par exemple) : ouvrez les paramètres proposés et activez l'autorisation. Cet avertissement est normal pour une application installée hors Play Store.",
+          "Revenez au fichier et confirmez l'installation.",
+          "Ouvrez Lyrics & Vocab et saisissez votre code d'invitation. [PROVISOIRE]",
+          "Au premier lancement, choisissez vos artistes et autorisez les notifications."
+        ] }
+      ]
+    },
+    {
+      "id": "invitation",
+      "title": "Code d'invitation",
+      "blocks": [
+        "Bêta sur invitation : l'application nécessite un code, et sa disponibilité est limitée. Pas encore de code ? Demandez-le depuis la <a href=\"../lyrics-vocab/#contact\">page de Lyrics &amp; Vocab</a>.",
+        "Sur iPhone, Lyrics & Vocab s'utilise depuis le navigateur : <a href=\"https://johnny-nick.github.io/lyrics-vocab/\" rel=\"noopener\">ouvrir la version web</a>."
+      ]
+    }
+  ]
+}

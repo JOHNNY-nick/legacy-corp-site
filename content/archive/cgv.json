@@ -1,0 +1,113 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "noindex": true,
+  "title": "Conditions générales de vente | Legacy Corporation",
+  "meta_description": "Conditions générales de vente de Legacy Corporation (brouillon, en cours de relecture).",
+  "palette": ["#2f7dff", "#3b2bd8", "#7a2bff", "#ff7a1a", "#c2410c"],
+  "banner": "Brouillon en cours de relecture : ces conditions ne s'appliquent à aucune vente réelle",
+  "hero": {
+    "eyebrow": "Boutique",
+    "title": ["Conditions générales", "de vente"],
+    "lead": "Ces conditions encadrent la vente de licences de Clean Slate Pro sur ce site. Elles sont un brouillon, qui sera relu par un juriste avant toute vente réelle. [PROVISOIRE]"
+  },
+  "updated": "Brouillon du 2 décembre 2026",
+  "contact": {
+    "title": "Une question sur ces conditions ?",
+    "lead": "Écrivez-nous, nous vous répondrons.",
+    "subject": "[Legacy Corp] Conditions générales de vente"
+  },
+  "sections": [
+    {
+      "id": "objet",
+      "title": "1. Objet et champ d'application",
+      "blocks": [
+        "Les présentes conditions s'appliquent à toute commande de licence de Clean Slate Pro passée sur ce site. Passer commande implique de les accepter, en cochant la case prévue avant le paiement. [PROVISOIRE]",
+        "Elles ne s'appliquent ni aux services de cybersécurité ni au développement sur mesure, qui font l'objet d'un devis et d'un contrat propres. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "vendeur",
+      "title": "2. Vendeur",
+      "blocks": [
+        "Legacy Corporation : raison sociale, forme, siège, immatriculation et identifiant fiscal à compléter (voir les <a href=\"../mentions-legales/\">mentions légales</a>). [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "produits",
+      "title": "3. Produits : Clean Slate Community et Clean Slate Pro",
+      "blocks": [
+        "Clean Slate Community est gratuit et open source, sous licence MIT : il n'est pas vendu, ne demande aucune licence et n'est pas concerné par ces conditions, en dehors de la présente mention. [PROVISOIRE]",
+        "Clean Slate Pro est un module propriétaire, vendu sous forme de licence d'utilisation par poste. Un poste correspond à un ordinateur sous Windows ; une licence de 3 postes permet d'activer Clean Slate Pro sur 3 ordinateurs à la fois. [PROVISOIRE]",
+        "La licence est accordée pour une durée indiquée lors de la commande (sans limite de durée pour l'édition proposée en démonstration). Elle est personnelle et ne peut être revendue ni cédée sans accord écrit. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "prix",
+      "title": "4. Prix, devise et taxes",
+      "blocks": [
+        "Les prix sont affichés dans la boutique, par nombre de postes. Pendant la démonstration, ils sont exprimés en euros (EUR) et indicatifs. [PROVISOIRE]",
+        "Régime de TVA et taxes applicables à préciser selon le pays de l'acheteur. [PROVISOIRE]",
+        "Le prix facturé est celui calculé par nos serveurs au moment de la commande, jamais une valeur saisie dans le navigateur. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "commande",
+      "title": "5. Commande et paiement",
+      "blocks": [
+        "La commande se fait depuis le panier : choix du nombre de postes, acceptation des présentes conditions, puis paiement. [PROVISOIRE]",
+        "Le paiement a lieu sur la page du prestataire de paiement, vers laquelle vous êtes redirigé : ce site ne collecte aucune donnée de carte bancaire. Prestataire à désigner ; pendant la démonstration, un paiement simulé remplace le prestataire et aucun paiement réel n'a lieu. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "livraison",
+      "title": "6. Livraison de la licence",
+      "blocks": [
+        "La licence s'affiche dès la confirmation du paiement et vous est envoyée par e-mail (aucun e-mail n'est envoyé pendant la démonstration). Rien n'est envoyé par la poste. Voir <a href=\"../livraison/\">Livraison et accès</a>. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "activation",
+      "title": "7. Activation et changement d'ordinateur",
+      "blocks": [
+        "La licence s'active dans Clean Slate Pro, sur chaque poste. Vous pouvez libérer un poste pour activer la licence sur un autre ordinateur, dans la limite de 3 libérations par période de 30 jours ; réinstaller Windows compte comme un nouvel ordinateur. [PROVISOIRE]",
+        "Clean Slate Pro fonctionne hors ligne jusqu'à 30 jours après sa dernière vérification. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "retractation",
+      "title": "8. Droit de rétractation",
+      "blocks": [
+        "Pour un contenu numérique fourni sans support matériel, le droit de rétractation peut ne plus s'appliquer une fois la licence livrée, si vous l'avez expressément accepté. Conditions exactes, délai et formulaire à préciser selon le droit applicable. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "remboursement",
+      "title": "9. Remboursement et révocation",
+      "blocks": [
+        "Un remboursement total entraîne la révocation des licences de la commande. Un paiement contesté auprès de la banque entraîne aussi leur révocation ; en cas d'erreur, écrivez-nous. Un remboursement partiel laisse la licence active. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "garanties",
+      "title": "10. Garanties et responsabilité",
+      "blocks": [
+        "Garanties légales, limites de responsabilité et assistance à préciser. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "donnees",
+      "title": "11. Données personnelles",
+      "blocks": [
+        "Les données nécessaires à la commande et à l'activation sont décrites dans la <a href=\"../confidentialite/#achat\">politique de confidentialité</a>. [PROVISOIRE]"
+      ]
+    },
+    {
+      "id": "droit",
+      "title": "12. Droit applicable et litiges",
+      "blocks": [
+        "Droit applicable, juridiction compétente et médiation de la consommation à préciser. [PROVISOIRE]"
+      ]
+    }
+  ]
+}

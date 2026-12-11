@@ -1,0 +1,78 @@
+{
+  "title": "Développement logiciel sur mesure et sécurisé | Legacy Corporation",
+  "meta_description": "Sites web, applications web et mobiles, logiciels métier : Legacy Corporation développe vos outils sur mesure, avec la sécurité intégrée dès la conception.",
+  "shape": "brand/surmesure-symbol-glass.svg",
+  "fragments": 3,
+  "palette": ["#d97706", "#b45309", "#22d3ee", "#7c2d12", "#0891b2"],
+  "frame": { "x": [-1.7, 1.5, -1.6, -1.4], "radius": 0.6, "portrait_radius": 1.6 },
+  "glass_paint": { "strength": 0.5, "glow": 0.22, "parts": [
+    { "at": [0.165, 0.25], "colors": ["#ffc21a", "#b45309"], "dir": [0.35, 1] },
+    { "at": [0.5, 0.5],    "colors": ["#5eeaff", "#0e7490"], "dir": [0.35, 1] },
+    { "at": [0.835, 0.25], "colors": ["#ffc21a", "#b45309"], "dir": [0.35, 1] }
+  ] },
+  "hero": {
+    "kicker": "Développement sur mesure",
+    "title": ["Votre code,", "sous bonne garde."],
+    "lead": "Sites web, applications, logiciels : nous concevons vos outils sur mesure, avec une surcouche de sécurité intégrée dès la première ligne de code.",
+    "cta": { "label": "Parler de mon projet", "href": "#contact" }
+  },
+  "about": {
+    "title": ["La sécurité", "dès la conception"],
+    "text": "Trop souvent, la sécurité arrive après coup, quand le produit est déjà en ligne. Chez Legacy Corporation, elle fait partie du projet dès le départ : chaque site, chaque application, chaque logiciel que nous concevons est pensé pour résister aux attaques. Notre méthode détaillée sera présentée ici. [PROVISOIRE]"
+  },
+  "benefits": {
+    "title": ["Du besoin", "à la mise en ligne"],
+    "items": [
+      { "icon": "code",   "text": "Sites web conçus sur mesure, à votre image." },
+      { "icon": "phone",  "text": "Applications et logiciels adaptés à vos usages." },
+      { "icon": "shield", "text": "Une surcouche de sécurité intégrée dès la conception." },
+      { "icon": "target", "text": "Des tests d'intrusion menés par notre équipe cybersécurité avant la mise en ligne. [PROVISOIRE]", "href": "cybersecurite/" }
+    ]
+  },
+  "results": {
+    "title": ["Nos", "engagements"],
+    "lead": "Engagements à confirmer par Legacy Corporation. [PROVISOIRE]"
+  },
+  "figures": [
+    { "value": 100, "suffix": " %", "label": "du code testé<br>avant la mise en ligne [PROVISOIRE]" },
+    { "value": 0,   "suffix": "",   "label": "traqueur tiers<br>ajouté sans votre accord [PROVISOIRE]" },
+    { "value": 1,   "suffix": "",   "label": "interlocuteur unique<br>du début à la fin [PROVISOIRE]" }
+  ],
+  "contact": {
+    "title": ["Parlons de", "votre projet."],
+    "lead": "Décrivez votre besoin, nous revenons vers vous rapidement.",
+    "subject": "[Développement logiciel]",
+    "select_label": "Besoin",
+    "need_select": ["Site web", "Application mobile", "Logiciel métier", "Refonte sécurisée", "Autre"]
+  },
+  "more": {
+    "title": "Sites, applications web et mobiles, logiciels : développement sur mesure et sécurisé",
+    "paragraphs": [
+      "Legacy Corporation conçoit des sites web, des applications web et mobiles et des logiciels métier sur mesure, pour les entreprises, les administrations et les startups. Nous pouvons aussi reprendre un site ou une application existants pour une refonte sécurisée.",
+      "La sécurité fait partie du projet dès le départ : chaque outil que nous concevons reçoit une surcouche de sécurité intégrée dès la conception, plutôt qu'ajoutée après coup, quand le produit est déjà en ligne."
+    ],
+    "link": {
+      "label": "Toutes les questions et nos lectures",
+      "href": "faq/"
+    },
+    "faq_title": "Questions fréquentes sur le développement",
+    "faq": [
+      {
+        "q": "Développez-vous des applications mobiles ?",
+        "a": "Oui : des applications mobiles sur mesure, comme des sites web, des applications web et des logiciels métier."
+      },
+      {
+        "q": "Que veut dire « sécurité dès la conception » ?",
+        "a": "La sécurité est pensée dès le cahier des charges et intégrée à chaque étape du développement, au lieu d'être ajoutée une fois le produit en ligne."
+      },
+      {
+        "q": "Testez-vous la sécurité avant la mise en ligne ?",
+        "a": "C'est prévu : des tests d'intrusion menés par notre équipe cybersécurité avant la mise en ligne. [PROVISOIRE]"
+      },
+      {
+        "q": "Combien coûte un projet ?",
+        "a": "Chaque projet est chiffré sur devis, après un échange sur votre besoin. Décrivez-le avec le formulaire ci-dessus."
+      }
+    ]
+  }
+}

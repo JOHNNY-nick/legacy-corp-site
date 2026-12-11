@@ -1,0 +1,98 @@
+{
+  "description": "Vecteurs de test des licences Legacy Corporation (spec § 15). Clé publiée exprès, sans valeur.",
+  "algorithm": "ECDSA P-256, SHA-256, signature IEEE P1363 (r||s, 64 octets)",
+  "key": {
+    "kid": "test-vecteurs",
+    "env": "test",
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "Dc1NopFEztuNK4JwWVdsA8W5gzVyE8_6md04sThkwgI",
+    "y": "-g8ZNEN4nF45jxeddZ2ONtR_MuNsO2TKijGk2iVJPe4",
+    "private_pkcs8_b64url_PUBLIEE_SANS_VALEUR": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgJA1wmWNgkbfQEHR4k-gNOrkaVEEX9i45_BejtrSm8ZOhRANCAAQNzU2ikUTO240rgnBZV2wDxbmDNXITz_qZ3TixOGTCAvoPGTRDeJxeOY8XnXWdjjbUfzLjbDtkyooxpNolST3u"
+  },
+  "device": {
+    "product": "cleanslate-pro",
+    "machine_guid": "8f3a2c1e-4b5d-4e6f-9a0b-1c2d3e4f5a6b",
+    "input": "LC-DEVICE-v1|cleanslate-pro|8f3a2c1e-4b5d-4e6f-9a0b-1c2d3e4f5a6b",
+    "dfh": "aC8bXGf5GBBSKUvy_2rPHIxgwnovBNBxI0NnzrtAuQg"
+  },
+  "verify_at": 1796500000,
+  "product": "cleanslate-pro",
+  "env": "test",
+  "cases": [
+    {
+      "name": "licence valide",
+      "type": "licence",
+      "value": "LCL1.test-vecteurs.eyJ2IjoxLCJ0eXAiOiJsaWNlbmNlIiwiZW52IjoidGVzdCIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJzZWF0cyI6MywiZW1sIjoidmVjdGV1cnNAZXhlbXBsZS5pbnZhbGlkIiwiaWF0IjoxNzk2MDgzMjAwLCJleHAiOm51bGx9.qfiU1Gn0NzQ7KLNAi_bnhYZUOpnL45UFXZA5I71_0N_u_SxG64Do50QXMQBc8dSzAZ-CGFjWKhs5jV4EWj8jJw",
+      "expected": "valide"
+    },
+    {
+      "name": "jeton d'activation valide (appareil du guid ci-dessus)",
+      "type": "activation",
+      "value": "LCA1.test-vecteurs.eyJ2IjoxLCJ0eXAiOiJhY3RpdmF0aW9uIiwiZW52IjoidGVzdCIsImFpZCI6ImFjdF8wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJkZXYiOiJhQzhiWEdmNUdCQlNLVXZ5XzJyUEhJeGd3bm92Qk5CeEkwTm56cnRBdVFnIiwiaWF0IjoxNzk2MDgzMjAwLCJyZmEiOjE3OTY2ODgwMDAsImV4cCI6MTc5ODY3NTIwMH0.etiBE5ogFMffZI6NOQac6yMziha0guv36dDAF5q60DiwRniEJ5FXOls9-FeDiGfsYDsgRpeCH_edmaYEMVjoEw",
+      "expected": "valide"
+    },
+    {
+      "name": "postes modifiés (3 → 30) avec la signature d'origine",
+      "type": "licence",
+      "value": "LCL1.test-vecteurs.eyJ2IjoxLCJ0eXAiOiJsaWNlbmNlIiwiZW52IjoidGVzdCIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJzZWF0cyI6MzAsImVtbCI6InZlY3RldXJzQGV4ZW1wbGUuaW52YWxpZCIsImlhdCI6MTc5NjA4MzIwMCwiZXhwIjpudWxsfQ.qfiU1Gn0NzQ7KLNAi_bnhYZUOpnL45UFXZA5I71_0N_u_SxG64Do50QXMQBc8dSzAZ-CGFjWKhs5jV4EWj8jJw",
+      "expected": "signature"
+    },
+    {
+      "name": "signature tronquée à 63 octets",
+      "type": "licence",
+      "value": "LCL1.test-vecteurs.eyJ2IjoxLCJ0eXAiOiJsaWNlbmNlIiwiZW52IjoidGVzdCIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJzZWF0cyI6MywiZW1sIjoidmVjdGV1cnNAZXhlbXBsZS5pbnZhbGlkIiwiaWF0IjoxNzk2MDgzMjAwLCJleHAiOm51bGx9.qfiU1Gn0NzQ7KLNAi_bnhYZUOpnL45UFXZA5I71_0N_u_SxG64Do50QXMQBc8dSzAZ-CGFjWKhs5jV4EWj8j",
+      "expected": "signature_taille"
+    },
+    {
+      "name": "même signature encodée en DER (refusée : P1363 exigé)",
+      "type": "licence",
+      "value": "LCL1.test-vecteurs.eyJ2IjoxLCJ0eXAiOiJsaWNlbmNlIiwiZW52IjoidGVzdCIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJzZWF0cyI6MywiZW1sIjoidmVjdGV1cnNAZXhlbXBsZS5pbnZhbGlkIiwiaWF0IjoxNzk2MDgzMjAwLCJleHAiOm51bGx9.MEYCIQCp-JTUafQ3NDsos0CL9ueFhlQ6mcvjlQVdkDkjvX_Q3wIhAO79LEbrgOjnRBcxAFzx1LMBn4IYWNYqGzmNXgRaPyMn",
+      "expected": "signature_taille"
+    },
+    {
+      "name": "kid inconnu",
+      "type": "licence",
+      "value": "LCL1.test-inconnu.eyJ2IjoxLCJ0eXAiOiJsaWNlbmNlIiwiZW52IjoidGVzdCIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJzZWF0cyI6MywiZW1sIjoidmVjdGV1cnNAZXhlbXBsZS5pbnZhbGlkIiwiaWF0IjoxNzk2MDgzMjAwLCJleHAiOm51bGx9.qfiU1Gn0NzQ7KLNAi_bnhYZUOpnL45UFXZA5I71_0N_u_SxG64Do50QXMQBc8dSzAZ-CGFjWKhs5jV4EWj8jJw",
+      "expected": "kid_inconnu"
+    },
+    {
+      "name": "signée par une autre clé, même kid",
+      "type": "licence",
+      "value": "LCL1.test-vecteurs.eyJ2IjoxLCJ0eXAiOiJsaWNlbmNlIiwiZW52IjoidGVzdCIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJzZWF0cyI6MywiZW1sIjoidmVjdGV1cnNAZXhlbXBsZS5pbnZhbGlkIiwiaWF0IjoxNzk2MDgzMjAwLCJleHAiOm51bGx9.mkBjCBwyvGQd0J4w6lbPBFpjf2cHaQ2BwswEV5lGLJbkOAVsKQsnkf8xXj80IpiJII5UcnjqT8gG-Eszh8bdpQ",
+      "expected": "signature"
+    },
+    {
+      "name": "jeton d'activation présenté comme licence",
+      "type": "licence",
+      "value": "LCA1.test-vecteurs.eyJ2IjoxLCJ0eXAiOiJhY3RpdmF0aW9uIiwiZW52IjoidGVzdCIsImFpZCI6ImFjdF8wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJkZXYiOiJhQzhiWEdmNUdCQlNLVXZ5XzJyUEhJeGd3bm92Qk5CeEkwTm56cnRBdVFnIiwiaWF0IjoxNzk2MDgzMjAwLCJyZmEiOjE3OTY2ODgwMDAsImV4cCI6MTc5ODY3NTIwMH0.etiBE5ogFMffZI6NOQac6yMziha0guv36dDAF5q60DiwRniEJ5FXOls9-FeDiGfsYDsgRpeCH_edmaYEMVjoEw",
+      "expected": "format"
+    },
+    {
+      "name": "licence expirée (exp = iat + 1 jour)",
+      "type": "licence",
+      "value": "LCL1.test-vecteurs.eyJ2IjoxLCJ0eXAiOiJsaWNlbmNlIiwiZW52IjoidGVzdCIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJzZWF0cyI6MywiZW1sIjoidmVjdGV1cnNAZXhlbXBsZS5pbnZhbGlkIiwiaWF0IjoxNzk2MDgzMjAwLCJleHAiOjE3OTYxNjk2MDB9.SJxyT4bX5g3qzZX-nspYDWQtK76vmhRGmV9LbRNmqck-_ZObpdsq5uzmYRTfLkcATjOT5Io9tMmbzPljPUGFnA",
+      "expected": "expiree"
+    },
+    {
+      "name": "licence de test vérifiée par une version de production (env attendu : production)",
+      "type": "licence",
+      "value": "LCL1.test-vecteurs.eyJ2IjoxLCJ0eXAiOiJsaWNlbmNlIiwiZW52IjoidGVzdCIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJzZWF0cyI6MywiZW1sIjoidmVjdGV1cnNAZXhlbXBsZS5pbnZhbGlkIiwiaWF0IjoxNzk2MDgzMjAwLCJleHAiOm51bGx9.qfiU1Gn0NzQ7KLNAi_bnhYZUOpnL45UFXZA5I71_0N_u_SxG64Do50QXMQBc8dSzAZ-CGFjWKhs5jV4EWj8jJw",
+      "verifyEnv": "production",
+      "expected": "environnement"
+    },
+    {
+      "name": "jeton vérifié sur un autre appareil (guid 00000000-0000-0000-0000-000000000000)",
+      "type": "activation",
+      "value": "LCA1.test-vecteurs.eyJ2IjoxLCJ0eXAiOiJhY3RpdmF0aW9uIiwiZW52IjoidGVzdCIsImFpZCI6ImFjdF8wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJkZXYiOiJhQzhiWEdmNUdCQlNLVXZ5XzJyUEhJeGd3bm92Qk5CeEkwTm56cnRBdVFnIiwiaWF0IjoxNzk2MDgzMjAwLCJyZmEiOjE3OTY2ODgwMDAsImV4cCI6MTc5ODY3NTIwMH0.etiBE5ogFMffZI6NOQac6yMziha0guv36dDAF5q60DiwRniEJ5FXOls9-FeDiGfsYDsgRpeCH_edmaYEMVjoEw",
+      "otherGuid": "00000000-0000-0000-0000-000000000000",
+      "expected": "autre_appareil"
+    },
+    {
+      "name": "malléabilité : s remplacé par n − s (VALIDE en ECDSA, ne pas s'appuyer sur l'unicité)",
+      "type": "licence",
+      "value": "LCL1.test-vecteurs.eyJ2IjoxLCJ0eXAiOiJsaWNlbmNlIiwiZW52IjoidGVzdCIsImxpZCI6ImxpY18wMUtCQ1YwMDAwVkVDVEVWUlMwMDAwMDAwMSIsInByZCI6ImNsZWFuc2xhdGUtcHJvIiwiZWRuIjoic3RhbmRhcmQiLCJzZWF0cyI6MywiZW1sIjoidmVjdGV1cnNAZXhlbXBsZS5pbnZhbGlkIiwiaWF0IjoxNzk2MDgzMjAwLCJleHAiOm51bGx9.qfiU1Gn0NzQ7KLNAi_bnhYZUOpnL45UFXZA5I71_0N8RAtO4FH8XGbvozv-jDitMu0d4lU5BdGm6LGy-oiQCKg",
+      "expected": "valide"
+    }
+  ]
+}

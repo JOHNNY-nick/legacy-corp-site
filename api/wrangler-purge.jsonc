@@ -1,0 +1,16 @@
+// Worker SÉPARÉ de purge planifiée de la démonstration en ligne (spec § 14 ter, P14) —
+// PRÉPARATION, rien n'est déployé. Déploiement : api/README.md, « Purge planifiée ».
+// Un seul secret, jamais ici : DATABASE_URL (chaîne Neon pooled de la démonstration),
+//   npx wrangler secret put DATABASE_URL --config wrangler-purge.jsonc
+{
+  "name": "legacy-corp-demo-purge",
+  "main": "worker-purge.mjs",
+  "compatibility_date": "2026-12-01",
+  // Aucune adresse publique : ni workers.dev, ni route. (Les adresses de version restent
+  // possibles côté Cloudflare : le Worker y répond 404, il n'a aucune route HTTP.)
+  "workers_dev": false,
+  // Une fois par jour, à 03:00 UTC.
+  "triggers": { "crons": ["0 3 * * *"] },
+  // Journaux conservés (Workers Logs) : une ligne JSON par exécution.
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<!-- Outil de QA (dev uniquement, jamais dans dist/) : enregistre les événements « wheel » réels
+     du pavé tactile pour régler la règle « un geste = un écran ». Ouvrir par double-clic. -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journal du pavé</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: #0a0e20; color: #e8ecf8; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px; }
+  .zone { height: 220px; border: 2px dashed #3b6cff; border-radius: 14px; display: grid; place-items: center;
+          text-align: center; padding: 16px; margin: 20px 0; user-select: none; }
+  .count { font-size: 40px; font-weight: 700; }
+  button { font: inherit; padding: 10px 18px; border-radius: 10px; border: 0; margin-right: 8px;
+           background: #2f7dff; color: #fff; cursor: pointer; }
+  button.second { background: #2a3150; }
+  ol { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Journal du pavé tactile</h1>
+  <ol>
+    <li>Posez le pointeur dans le cadre bleu.</li>
+    <li>Faites <strong>un seul coup</strong> de deux doigts vers le bas, comme sur le site, puis attendez 2 secondes.</li>
+    <li>Recommencez 5 fois, puis 5 fois vers le haut. Variez : lents, rapides, courts.</li>
+    <li>Cliquez « Enregistrer le fichier » : le fichier <code>journal-pave.json</code> part dans Téléchargements.</li>
+  </ol>
+  <div class="zone" id="zone"><div><div class="count" id="count">0</div>événements reçus · <span id="gestes">0</span> pause(s) &gt; 0,4 s</div></div>
+  <button id="save">Enregistrer le fichier</button>
+  <button id="reset" class="second">Recommencer</button>
+</main>
+<script>
+  let log = [];
+  const zone = document.getElementById('zone'), count = document.getElementById('count'), gestes = document.getElementById('gestes');
+  zone.addEventListener('wheel', e => {
+    e.preventDefault();
+    log.push([+e.timeStamp.toFixed(1), +performance.now().toFixed(1), +e.deltaY.toFixed(2), +e.deltaX.toFixed(2), e.deltaMode]);
+    count.textContent = log.length;
+    let n = 0; for (let i = 1; i < log.length; i++) if (log[i][0] - log[i - 1][0] > 400) n++;
+    gestes.textContent = n;
+  }, { passive: false });
+  document.getElementById('reset').onclick = () => { log = []; count.textContent = 0; gestes.textContent = 0; };
+  document.getElementById('save').onclick = () => {
+    const data = { ua: navigator.userAgent, dpr: devicePixelRatio, colonnes: ['timeStamp', 'traitement', 'deltaY', 'deltaX', 'deltaMode'], log };
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: 'application/json' }));
+    a.download = 'journal-pave.json';
+    a.click();
+  };
+</script>
+</body>
+</html>

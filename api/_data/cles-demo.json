@@ -1,0 +1,29 @@
+{
+  "description": "Clés publiques des versions « démonstration » des logiciels (spec § 14 quater). Version démo PUBLIQUE : épingler seulement usage « demo-en-ligne ». Compilation de développement : toutes. Version officielle : aucune. Aucune clé privée.",
+  "keys": [
+    {
+      "kid": "test-demo-2026-12",
+      "env": "test",
+      "alg": "ES256-P1363",
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "zo4vlNo2W-kDIW3rvI3Jpl75ZYqvAaHJm9kltduUvtU",
+      "y": "EiBtk7wPSIzwa2QFFOGxu11XYO44fuPB51VwF54U1tw",
+      "retired": false,
+      "created": "2026-12-04",
+      "usage": "demo-en-ligne"
+    },
+    {
+      "kid": "test-2026-12",
+      "env": "test",
+      "alg": "ES256-P1363",
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "PFaXJBKU-iNyhL4pUzqQk3Fuao7DXVZC651LGLdaqHc",
+      "y": "-Fu3fIw2uzRcMHmp_GeO8c71FC7YQeziPcGHRH51FiE",
+      "retired": false,
+      "created": "2026-12-01",
+      "usage": "developpement-local"
+    }
+  ]
+}

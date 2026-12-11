@@ -1,0 +1,41 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "path": "boutique/panier/",
+  "noindex": true,
+  "shop": true,
+  "title": "Panier | Legacy Corporation",
+  "meta_description": "Panier de la boutique de Legacy Corporation.",
+  "palette": [
+    "#2f7dff",
+    "#3b2bd8",
+    "#7a2bff",
+    "#ff7a1a",
+    "#c2410c"
+  ],
+  "hero": {
+    "eyebrow": "Boutique",
+    "title": [
+      "Votre",
+      "panier"
+    ],
+    "lead": "Vérifiez votre commande, acceptez les conditions d'achat, puis passez au paiement."
+  },
+  "contact": {
+    "title": "Une question sur votre commande ?",
+    "lead": "Écrivez-nous, nous vous répondrons.",
+    "subject": "[Boutique] Commande"
+  },
+  "sections": [
+    {
+      "id": "panier",
+      "title": "Récapitulatif",
+      "blocks": [
+        {
+          "shop": "panier"
+        },
+        "Votre panier reste dans ce navigateur (aucun cookie) : <a href=\"../../confidentialite/#panier\">ce qui est enregistré</a>."
+      ]
+    }
+  ]
+}

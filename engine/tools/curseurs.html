@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Choix du curseur</title>
+<!-- Outil de dev (comme preview.html) : essayer les formes de curseur proposées pour le site.
+     Servir engine/ (python serve.py 5181) puis http://127.0.0.1:5181/tools/curseurs.html
+     Autonome : police locale, aucune ressource externe. -->
+<style>
+@font-face { font-family: 'Space Grotesk'; font-weight: 300; src: url('../assets/fonts/space-grotesk-300.ttf') format('truetype'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 400; src: url('../assets/fonts/space-grotesk-400.ttf') format('truetype'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 500; src: url('../assets/fonts/space-grotesk-500.ttf') format('truetype'); }
+@font-face { font-family: 'Space Grotesk'; font-weight: 600; src: url('../assets/fonts/space-grotesk-600.ttf') format('truetype'); }
+:root { --accent: #19b5ff; --accent-2: #0175f2; --warm: #ff7a1a; }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body {
+    font-family: 'Space Grotesk', system-ui, sans-serif; color: #fff; overflow: hidden;
+    background:
+        radial-gradient(55% 60% at 78% 30%, rgba(1, 117, 242, 0.28), transparent 70%),
+        radial-gradient(40% 50% at 20% 90%, rgba(122, 43, 255, 0.18), transparent 70%),
+        radial-gradient(30% 40% at 95% 95%, rgba(255, 122, 26, 0.14), transparent 70%),
+        #03040a;
+}
+body.hide-system, body.hide-system * { cursor: none !important; }
+body.hide-system input, body.hide-system textarea { cursor: text !important; }
+.layout { display: grid; grid-template-columns: 380px 1fr; height: 100%; }
+
+/* ---- liste des curseurs ---- */
+.picker { padding: 34px 26px; border-right: 1px solid rgba(255,255,255,.1); background: rgba(5,7,14,.6); overflow-y: auto; }
+.picker h1 { font-size: 13px; font-weight: 500; letter-spacing: .24em; text-transform: uppercase; color: rgba(255,255,255,.7); }
+.picker p.hint { margin: 10px 0 22px; font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.6); }
+.opt {
+    display: grid; grid-template-columns: 34px 1fr; gap: 4px 14px; width: 100%; text-align: left; padding: 14px 16px; margin-bottom: 8px;
+    color: #fff; font: inherit; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.09); border-radius: 16px;
+    transition: background .25s, border-color .25s;
+}
+.opt:hover { background: rgba(255,255,255,.07); }
+.opt[aria-pressed="true"] { background: rgba(25,181,255,.12); border-color: rgba(25,181,255,.65); box-shadow: 0 0 0 1px rgba(25,181,255,.25), 0 10px 30px rgba(1,117,242,.18); }
+.opt .num { grid-row: span 2; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; font-size: 14px; font-weight: 600; background: rgba(255,255,255,.08); }
+.opt[aria-pressed="true"] .num { background: var(--accent); color: #001226; }
+.opt strong { font-size: 15px; font-weight: 500; }
+.opt span.d { font-size: 12.5px; line-height: 1.45; color: rgba(255,255,255,.62); }
+.choice { margin-top: 18px; padding: 14px 16px; border-radius: 14px; font-size: 13px; line-height: 1.5; background: rgba(255,122,26,.1); border: 1px solid rgba(255,122,26,.4); }
+
+/* ---- zone d'essai ---- */
+.stage { position: relative; padding: 56px 64px; overflow-y: auto; }
+.stage .eyebrow { font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: rgba(255,255,255,.65); }
+.stage h2 { margin: 16px 0 18px; font-size: clamp(40px, 5vw, 72px); font-weight: 400; line-height: 1.04; letter-spacing: -.03em; }
+.stage h2 span { color: rgba(214,224,240,.7); }
+.stage .lead { max-width: 560px; font-size: 17px; font-weight: 300; line-height: 1.6; color: rgba(255,255,255,.82); }
+.row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin: 30px 0; }
+.btn { display: inline-flex; gap: 10px; align-items: center; padding: 14px 24px; border-radius: 999px; font: 500 15px 'Space Grotesk', sans-serif; text-decoration: none; border: 0; }
+.btn.light { background: #f3f6ff; color: #02040c; }
+.btn.ghost { color: #fff; background: transparent; border: 1px solid rgba(255,255,255,.4); }
+.link { color: #fff; font-size: 18px; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.4); padding-bottom: 4px; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; max-width: 860px; margin-top: 10px; }
+.card { padding: 22px; border-radius: 22px; background: linear-gradient(180deg, rgba(20,22,32,.75), rgba(6,7,12,.85)); border: 1px solid rgba(255,255,255,.12); box-shadow: inset 0 1px 0 rgba(255,255,255,.18); }
+.card b { display: block; font-size: 30px; font-weight: 400; }
+.card small { font-size: 13px; color: rgba(255,255,255,.62); }
+.field { display: grid; gap: 8px; max-width: 420px; margin-top: 30px; font-size: 13px; color: rgba(255,255,255,.7); }
+.field input { padding: 13px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.05); color: #fff; font: 15px 'Space Grotesk', sans-serif; }
+.legend { position: absolute; right: 26px; bottom: 20px; font-size: 12px; color: rgba(255,255,255,.45); }
+
+/* ---- calques des curseurs ---- */
+.cur { position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999; display: none; will-change: transform; }
+body.c1 .c1-el, body.c8 .c1-el, body.c2 .c2-el, body.c3 .c3-el, body.c4 .c4-el, body.c5 .c5-el { display: block; }
+body.over-field .cur { opacity: 0; }
+.cur { transition: opacity .25s; }
+
+/* 1 · réticule (actuel) */
+.c1-dot { width: 4px; height: 4px; margin: -2px 0 0 -2px; border-radius: 50%; background: #fff; mix-blend-mode: difference; transition: width .25s, height .25s, margin .25s, opacity .25s; }
+.c1-ring { width: 36px; height: 36px; margin: -18px 0 0 -18px; border: 1px solid rgba(255,255,255,.6); border-radius: 50%; mix-blend-mode: difference;
+    transition: width .35s cubic-bezier(.25,1,.5,1), height .35s cubic-bezier(.25,1,.5,1), margin .35s cubic-bezier(.25,1,.5,1), border-color .35s, opacity .25s; }
+.c1-ring .ticks { position: absolute; inset: -7px; animation: spin 16s linear infinite; }
+.c1-ring .ticks i { position: absolute; background: #fff; }
+.c1-ring .ticks i:nth-child(1) { left: 50%; top: 0; width: 1px; height: 6px; }
+.c1-ring .ticks i:nth-child(2) { left: 50%; bottom: 0; width: 1px; height: 6px; }
+.c1-ring .ticks i:nth-child(3) { top: 50%; left: 0; width: 6px; height: 1px; }
+.c1-ring .ticks i:nth-child(4) { top: 50%; right: 0; width: 6px; height: 1px; }
+.c1-label { font: 500 9px/1 'Space Grotesk', sans-serif; letter-spacing: 2px; color: rgba(255,255,255,.55); transform: translate(26px, 14px); mix-blend-mode: difference; }
+body.c8 .c1-dot { opacity: 0; }
+body.hover .c1-ring { width: 58px; height: 58px; margin: -29px 0 0 -29px; border-color: #fff; }
+body.hover .c1-ring .ticks { animation-duration: 3s; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* 2 · point magnétique */
+.c2-dot { width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: #fff; mix-blend-mode: difference;
+    transition: width .35s cubic-bezier(.25,1,.5,1), height .35s cubic-bezier(.25,1,.5,1), margin .35s cubic-bezier(.25,1,.5,1), opacity .25s; }
+body.hover .c2-dot { width: 54px; height: 54px; margin: -27px 0 0 -27px; }
+
+/* 3 · anneau de verre */
+.c3-lens { width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%;
+    background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.35), rgba(255,255,255,.06) 42%, rgba(25,181,255,.08) 70%, rgba(255,255,255,.12));
+    -webkit-backdrop-filter: blur(3px) saturate(160%) brightness(1.25); backdrop-filter: blur(3px) saturate(160%) brightness(1.25);
+    box-shadow: inset 0 1px 1px rgba(255,255,255,.7), inset 0 -2px 6px rgba(1,117,242,.35), 0 0 0 1px rgba(255,255,255,.28), 0 8px 24px rgba(0,0,0,.35);
+    transition: width .35s cubic-bezier(.25,1,.5,1), height .35s cubic-bezier(.25,1,.5,1), margin .35s cubic-bezier(.25,1,.5,1), opacity .25s; }
+.c3-core { width: 4px; height: 4px; margin: -2px 0 0 -2px; border-radius: 50%; background: #fff; box-shadow: 0 0 8px rgba(25,181,255,.9); }
+body.hover .c3-lens { width: 74px; height: 74px; margin: -37px 0 0 -37px; }
+
+/* 4 · losange facette */
+.c4-gem { width: 22px; height: 22px; margin: -11px 0 0 -11px; }
+.c4-gem i { position: absolute; inset: 0; transform: rotate(45deg); border-radius: 4px;
+    background: linear-gradient(135deg, rgba(255,255,255,.9), rgba(25,181,255,.55) 45%, rgba(1,117,242,.25) 60%, rgba(255,122,26,.55));
+    box-shadow: 0 0 14px rgba(25,181,255,.45), inset 0 0 0 1px rgba(255,255,255,.6);
+    transition: transform .45s cubic-bezier(.25,1,.5,1), inset .35s; }
+body.hover .c4-gem i { transform: rotate(225deg) scale(1.7); }
+.c4-dot { width: 3px; height: 3px; margin: -1.5px 0 0 -1.5px; border-radius: 50%; background: #fff; }
+
+/* 5 · symbole Legacy */
+.c5-logo { width: 34px; margin: -13px 0 0 -17px; filter: drop-shadow(0 4px 12px rgba(1,117,242,.55)); transition: width .35s, margin .35s, opacity .25s; }
+.c5-logo svg { display: block; width: 100%; height: auto; }
+.c5-ring { width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35);
+    transition: width .35s cubic-bezier(.25,1,.5,1), height .35s cubic-bezier(.25,1,.5,1), margin .35s cubic-bezier(.25,1,.5,1), border-color .35s, opacity .25s; }
+body.hover .c5-ring { width: 70px; height: 70px; margin: -35px 0 0 -35px; border-color: rgba(255,194,26,.9); }
+body.hover .c5-logo { width: 26px; margin: -10px 0 0 -13px; }
+
+/* 6 · traînée lumineuse */
+#trail { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 9998; display: none; }
+body.c6 #trail, body.c8 #trail { display: block; }
+
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .picker { display: none; } }
+</style>
+</head>
+<body class="c1 hide-system">
+<div class="layout">
+  <aside class="picker">
+    <h1>Choix du curseur</h1>
+    <p class="hint">Clique sur une forme (ou tape 1 à 8), puis promène la souris à droite : sur le titre, les boutons, le lien, les cartes et le champ de texte.</p>
+    <div id="options"></div>
+    <div class="choice" id="choice">Choix actuel : <b>1 · Réticule</b>. Dis-moi simplement le numéro qui te plaît.</div>
+  </aside>
+
+  <main class="stage">
+    <p class="eyebrow">Zone d'essai</p>
+    <h2>Bâtir l'héritage<br><span>numérique africain</span></h2>
+    <p class="lead">Legacy Corporation conçoit des logiciels souverains et sécurise les systèmes des organisations africaines. Promène le curseur ici pour voir comment il se comporte sur du texte.</p>
+    <div class="row">
+      <a href="#" class="btn light" onclick="return false">Découvrir nos solutions ↗</a>
+      <button class="btn ghost" type="button">Demander une démo ↗</button>
+      <a href="#" class="link" onclick="return false">contact@legacy-corp ↗</a>
+    </div>
+    <div class="cards">
+      <div class="card"><b>100 %</b><small>exemple de carte</small></div>
+      <div class="card"><b>0</b><small>exemple de carte</small></div>
+      <div class="card"><b>3</b><small>exemple de carte</small></div>
+    </div>
+    <label class="field">Champ de formulaire (le curseur texte du système revient ici)
+      <input type="text" placeholder="Votre nom">
+    </label>
+    <p class="legend">Outil de démonstration, hors du site</p>
+  </main>
+</div>
+
+<!-- calques -->
+<div class="cur c1-el c1-dot" id="c1-dot"></div>
+<div class="cur c1-el c1-ring" id="c1-ring"><span class="ticks"><i></i><i></i><i></i><i></i></span></div>
+<div class="cur c1-el c1-label" id="c1-label">000</div>
+<div class="cur c2-el c2-dot" id="c2-dot"></div>
+<div class="cur c3-el c3-lens" id="c3-lens"></div>
+<div class="cur c3-el c3-core" id="c3-core"></div>
+<div class="cur c4-el c4-gem" id="c4-gem"><i></i></div>
+<div class="cur c4-el c4-dot" id="c4-dot"></div>
+<div class="cur c5-el c5-ring" id="c5-ring"></div>
+<div class="cur c5-el c5-logo" id="c5-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="62 150 1142 888">
+
+<defs>
+  <linearGradient id="cur-lg" x1="0" y1="190" x2="0" y2="776" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#0087fd"/><stop offset=".45" stop-color="#0033a8"/><stop offset="1" stop-color="#00003a"/>
+  </linearGradient>
+  <linearGradient id="cur-ld" x1="0" y1="300" x2="0" y2="698" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#0060e6"/><stop offset=".5" stop-color="#0047cb"/><stop offset="1" stop-color="#030369"/>
+  </linearGradient>
+  <linearGradient id="cur-rf" x1="0" y1="260" x2="0" y2="640" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#19b5ff"/><stop offset=".55" stop-color="#0a6ff0" stop-opacity=".55"/><stop offset="1" stop-color="#0a3cc0" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="cur-ob" x1="103" y1="0" x2="1164" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#00186e"/><stop offset=".09" stop-color="#0050dc"/>
+    <stop offset=".24" stop-color="#062a9a"/><stop offset=".29" stop-color="#6e3324"/>
+    <stop offset=".37" stop-color="#f56001"/><stop offset=".47" stop-color="#fda802"/>
+    <stop offset=".57" stop-color="#feca13"/><stop offset=".7" stop-color="#feb902"/>
+    <stop offset=".84" stop-color="#ff8000"/><stop offset="1" stop-color="#ffd23a"/>
+  </linearGradient>
+  <radialGradient id="cur-ob-or" cx="1112" cy="318" r="150" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#ffe347"/><stop offset="1" stop-color="#ffc21a" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="cur-ob-cyan" cx="212" cy="736" r="110" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#19b5ff"/><stop offset="1" stop-color="#19b5ff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="cur-ai" x1="560" y1="900" x2="1060" y2="700" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#000a5c"/><stop offset=".42" stop-color="#0a2fb0"/>
+    <stop offset=".6" stop-color="#3a10d8"/><stop offset="1" stop-color="#9e00fd"/>
+  </linearGradient>
+</defs>
+<path fill="url(#cur-ob)" d="M399.0 505.0 C391.3 508.0 383.4 510.4 376.0 514.0 C362.3 520.7 349.2 528.4 336.0 536.0 C322.5 543.8 309.0 551.5 296.0 560.0 C282.4 568.9 269.0 578.2 256.0 588.0 C242.3 598.2 228.9 608.8 216.0 620.0 C202.2 632.1 188.5 644.5 176.0 658.0 C163.1 671.9 150.8 686.4 140.0 702.0 C129.4 717.2 118.8 732.8 112.0 750.0 C106.3 764.2 102.3 779.7 103.0 795.0 C103.7 811.2 107.2 828.3 116.0 842.0 C123.7 854.0 137.1 861.9 150.0 868.0 C164.3 874.8 180.2 878.8 196.0 880.0 C216.0 881.5 236.2 879.4 256.0 876.0 C283.1 871.4 309.7 863.9 336.0 856.0 C363.1 847.9 389.4 837.6 416.0 828.0 C442.8 818.3 469.6 808.6 496.0 798.0 C522.9 787.2 549.3 775.3 576.0 764.0 C602.7 752.7 629.5 741.6 656.0 730.0 C682.8 718.3 709.3 706.0 736.0 694.0 C762.7 682.0 789.6 670.5 816.0 658.0 C842.9 645.2 869.7 632.1 896.0 618.0 C923.1 603.4 949.6 587.8 976.0 572.0 C996.3 559.8 1016.7 547.7 1036.0 534.0 C1053.4 521.7 1070.4 508.6 1086.0 494.0 C1100.5 480.5 1114.3 466.0 1126.0 450.0 C1136.4 435.8 1145.4 420.3 1152.0 404.0 C1158.2 388.7 1163.3 372.5 1164.0 356.0 C1164.6 342.4 1161.9 328.2 1156.0 316.0 C1150.2 304.1 1140.9 293.5 1130.0 286.0 C1116.9 277.0 1101.4 271.9 1086.0 268.0 C1069.7 263.8 1052.8 262.3 1036.0 262.0 C1016.0 261.6 995.9 263.4 976.0 266.0 C955.8 268.7 935.8 273.2 916.0 278.0 C895.8 282.9 875.7 288.4 856.0 295.0 C835.7 301.8 815.9 310.2 796.0 318.0 C784.6 322.5 773.3 327.2 762.0 332.0 C756.0 334.6 750.0 337.3 744.0 340.0 C754.7 336.7 765.3 333.3 776.0 330.0 C796.0 323.9 815.7 316.9 836.0 312.0 C855.8 307.2 875.8 303.0 896.0 301.0 C915.9 299.0 936.0 298.6 956.0 300.0 C969.6 300.9 983.1 303.7 996.0 308.0 C1005.3 311.1 1014.6 315.5 1022.0 322.0 C1030.3 329.2 1037.7 337.9 1042.0 348.0 C1046.0 357.3 1047.3 368.0 1046.0 378.0 C1044.6 388.7 1038.8 398.4 1034.0 408.0 C1027.5 421.1 1020.2 433.9 1012.0 446.0 C1000.8 462.6 989.2 479.0 976.0 494.0 C963.8 507.8 949.9 520.0 936.0 532.0 C916.6 548.7 896.7 564.9 876.0 580.0 C856.6 594.2 836.5 607.4 816.0 620.0 C796.4 632.1 776.3 643.3 756.0 654.0 C729.6 667.9 702.9 681.2 676.0 694.0 C649.6 706.5 622.8 718.3 596.0 730.0 C569.5 741.6 543.1 753.8 516.0 764.0 C489.7 773.8 463.1 782.9 436.0 790.0 C409.7 796.9 383.0 802.5 356.0 806.0 C336.2 808.6 316.0 809.5 296.0 808.0 C280.4 806.8 264.6 803.8 250.0 798.0 C238.8 793.6 227.4 787.5 220.0 778.0 C211.7 767.2 206.3 753.6 205.0 740.0 C203.5 724.6 207.0 708.7 212.0 694.0 C217.5 677.6 226.1 662.2 236.0 648.0 C247.6 631.3 262.0 616.7 276.0 602.0 C288.7 588.7 302.2 576.1 316.0 564.0 C328.9 552.8 342.1 541.9 356.0 532.0 C369.8 522.2 384.7 514.0 399.0 505.0 Z"/>
+<path fill="url(#cur-ob-or)" d="M399.0 505.0 C391.3 508.0 383.4 510.4 376.0 514.0 C362.3 520.7 349.2 528.4 336.0 536.0 C322.5 543.8 309.0 551.5 296.0 560.0 C282.4 568.9 269.0 578.2 256.0 588.0 C242.3 598.2 228.9 608.8 216.0 620.0 C202.2 632.1 188.5 644.5 176.0 658.0 C163.1 671.9 150.8 686.4 140.0 702.0 C129.4 717.2 118.8 732.8 112.0 750.0 C106.3 764.2 102.3 779.7 103.0 795.0 C103.7 811.2 107.2 828.3 116.0 842.0 C123.7 854.0 137.1 861.9 150.0 868.0 C164.3 874.8 180.2 878.8 196.0 880.0 C216.0 881.5 236.2 879.4 256.0 876.0 C283.1 871.4 309.7 863.9 336.0 856.0 C363.1 847.9 389.4 837.6 416.0 828.0 C442.8 818.3 469.6 808.6 496.0 798.0 C522.9 787.2 549.3 775.3 576.0 764.0 C602.7 752.7 629.5 741.6 656.0 730.0 C682.8 718.3 709.3 706.0 736.0 694.0 C762.7 682.0 789.6 670.5 816.0 658.0 C842.9 645.2 869.7 632.1 896.0 618.0 C923.1 603.4 949.6 587.8 976.0 572.0 C996.3 559.8 1016.7 547.7 1036.0 534.0 C1053.4 521.7 1070.4 508.6 1086.0 494.0 C1100.5 480.5 1114.3 466.0 1126.0 450.0 C1136.4 435.8 1145.4 420.3 1152.0 404.0 C1158.2 388.7 1163.3 372.5 1164.0 356.0 C1164.6 342.4 1161.9 328.2 1156.0 316.0 C1150.2 304.1 1140.9 293.5 1130.0 286.0 C1116.9 277.0 1101.4 271.9 1086.0 268.0 C1069.7 263.8 1052.8 262.3 1036.0 262.0 C1016.0 261.6 995.9 263.4 976.0 266.0 C955.8 268.7 935.8 273.2 916.0 278.0 C895.8 282.9 875.7 288.4 856.0 295.0 C835.7 301.8 815.9 310.2 796.0 318.0 C784.6 322.5 773.3 327.2 762.0 332.0 C756.0 334.6 750.0 337.3 744.0 340.0 C754.7 336.7 765.3 333.3 776.0 330.0 C796.0 323.9 815.7 316.9 836.0 312.0 C855.8 307.2 875.8 303.0 896.0 301.0 C915.9 299.0 936.0 298.6 956.0 300.0 C969.6 300.9 983.1 303.7 996.0 308.0 C1005.3 311.1 1014.6 315.5 1022.0 322.0 C1030.3 329.2 1037.7 337.9 1042.0 348.0 C1046.0 357.3 1047.3 368.0 1046.0 378.0 C1044.6 388.7 1038.8 398.4 1034.0 408.0 C1027.5 421.1 1020.2 433.9 1012.0 446.0 C1000.8 462.6 989.2 479.0 976.0 494.0 C963.8 507.8 949.9 520.0 936.0 532.0 C916.6 548.7 896.7 564.9 876.0 580.0 C856.6 594.2 836.5 607.4 816.0 620.0 C796.4 632.1 776.3 643.3 756.0 654.0 C729.6 667.9 702.9 681.2 676.0 694.0 C649.6 706.5 622.8 718.3 596.0 730.0 C569.5 741.6 543.1 753.8 516.0 764.0 C489.7 773.8 463.1 782.9 436.0 790.0 C409.7 796.9 383.0 802.5 356.0 806.0 C336.2 808.6 316.0 809.5 296.0 808.0 C280.4 806.8 264.6 803.8 250.0 798.0 C238.8 793.6 227.4 787.5 220.0 778.0 C211.7 767.2 206.3 753.6 205.0 740.0 C203.5 724.6 207.0 708.7 212.0 694.0 C217.5 677.6 226.1 662.2 236.0 648.0 C247.6 631.3 262.0 616.7 276.0 602.0 C288.7 588.7 302.2 576.1 316.0 564.0 C328.9 552.8 342.1 541.9 356.0 532.0 C369.8 522.2 384.7 514.0 399.0 505.0 Z"/>
+<path fill="url(#cur-ob-cyan)" d="M399.0 505.0 C391.3 508.0 383.4 510.4 376.0 514.0 C362.3 520.7 349.2 528.4 336.0 536.0 C322.5 543.8 309.0 551.5 296.0 560.0 C282.4 568.9 269.0 578.2 256.0 588.0 C242.3 598.2 228.9 608.8 216.0 620.0 C202.2 632.1 188.5 644.5 176.0 658.0 C163.1 671.9 150.8 686.4 140.0 702.0 C129.4 717.2 118.8 732.8 112.0 750.0 C106.3 764.2 102.3 779.7 103.0 795.0 C103.7 811.2 107.2 828.3 116.0 842.0 C123.7 854.0 137.1 861.9 150.0 868.0 C164.3 874.8 180.2 878.8 196.0 880.0 C216.0 881.5 236.2 879.4 256.0 876.0 C283.1 871.4 309.7 863.9 336.0 856.0 C363.1 847.9 389.4 837.6 416.0 828.0 C442.8 818.3 469.6 808.6 496.0 798.0 C522.9 787.2 549.3 775.3 576.0 764.0 C602.7 752.7 629.5 741.6 656.0 730.0 C682.8 718.3 709.3 706.0 736.0 694.0 C762.7 682.0 789.6 670.5 816.0 658.0 C842.9 645.2 869.7 632.1 896.0 618.0 C923.1 603.4 949.6 587.8 976.0 572.0 C996.3 559.8 1016.7 547.7 1036.0 534.0 C1053.4 521.7 1070.4 508.6 1086.0 494.0 C1100.5 480.5 1114.3 466.0 1126.0 450.0 C1136.4 435.8 1145.4 420.3 1152.0 404.0 C1158.2 388.7 1163.3 372.5 1164.0 356.0 C1164.6 342.4 1161.9 328.2 1156.0 316.0 C1150.2 304.1 1140.9 293.5 1130.0 286.0 C1116.9 277.0 1101.4 271.9 1086.0 268.0 C1069.7 263.8 1052.8 262.3 1036.0 262.0 C1016.0 261.6 995.9 263.4 976.0 266.0 C955.8 268.7 935.8 273.2 916.0 278.0 C895.8 282.9 875.7 288.4 856.0 295.0 C835.7 301.8 815.9 310.2 796.0 318.0 C784.6 322.5 773.3 327.2 762.0 332.0 C756.0 334.6 750.0 337.3 744.0 340.0 C754.7 336.7 765.3 333.3 776.0 330.0 C796.0 323.9 815.7 316.9 836.0 312.0 C855.8 307.2 875.8 303.0 896.0 301.0 C915.9 299.0 936.0 298.6 956.0 300.0 C969.6 300.9 983.1 303.7 996.0 308.0 C1005.3 311.1 1014.6 315.5 1022.0 322.0 C1030.3 329.2 1037.7 337.9 1042.0 348.0 C1046.0 357.3 1047.3 368.0 1046.0 378.0 C1044.6 388.7 1038.8 398.4 1034.0 408.0 C1027.5 421.1 1020.2 433.9 1012.0 446.0 C1000.8 462.6 989.2 479.0 976.0 494.0 C963.8 507.8 949.9 520.0 936.0 532.0 C916.6 548.7 896.7 564.9 876.0 580.0 C856.6 594.2 836.5 607.4 816.0 620.0 C796.4 632.1 776.3 643.3 756.0 654.0 C729.6 667.9 702.9 681.2 676.0 694.0 C649.6 706.5 622.8 718.3 596.0 730.0 C569.5 741.6 543.1 753.8 516.0 764.0 C489.7 773.8 463.1 782.9 436.0 790.0 C409.7 796.9 383.0 802.5 356.0 806.0 C336.2 808.6 316.0 809.5 296.0 808.0 C280.4 806.8 264.6 803.8 250.0 798.0 C238.8 793.6 227.4 787.5 220.0 778.0 C211.7 767.2 206.3 753.6 205.0 740.0 C203.5 724.6 207.0 708.7 212.0 694.0 C217.5 677.6 226.1 662.2 236.0 648.0 C247.6 631.3 262.0 616.7 276.0 602.0 C288.7 588.7 302.2 576.1 316.0 564.0 C328.9 552.8 342.1 541.9 356.0 532.0 C369.8 522.2 384.7 514.0 399.0 505.0 Z"/>
+<path fill="url(#cur-lg)" d="M418.0 776.0 C418.0 591.3 416.4 406.7 418.0 222.0 C418.1 214.2 418.5 205.4 423.0 199.0 C426.6 193.9 434.4 188.3 440.0 191.0 C479.0 209.7 514.1 235.9 550.0 260.0 C558.8 265.9 567.9 272.3 574.0 281.0 C580.3 290.1 585.7 300.9 586.0 312.0 C589.7 445.3 586.0 578.7 586.0 712.0 C530.0 733.3 474.0 754.7 418.0 776.0 Z"/>
+<path fill="url(#cur-rf)" d="M548.0 259.0 C556.7 266.3 567.4 271.8 574.0 281.0 C580.5 290.0 585.6 300.9 586.0 312.0 C589.7 421.3 586.0 530.7 586.0 640.0 C579.3 613.3 569.2 587.3 566.0 560.0 C560.5 513.6 561.9 466.7 560.0 420.0 C558.6 386.7 558.5 353.3 556.0 320.0 C554.5 299.5 550.7 279.3 548.0 259.0 Z"/>
+<path fill="url(#cur-ld)" d="M618.0 698.0 C617.7 565.3 617.3 432.7 617.0 300.0 C660.7 329.3 706.6 355.5 748.0 388.0 C758.2 396.0 764.7 408.2 770.0 420.0 C774.9 430.9 777.5 443.0 778.0 455.0 C780.2 508.0 778.0 561.0 778.0 614.0 C724.7 642.0 671.3 670.0 618.0 698.0 Z"/>
+<path fill="url(#cur-rf)" d="M746.0 387.0 C754.0 398.0 764.2 407.7 770.0 420.0 C775.1 430.8 777.5 443.0 778.0 455.0 C780.1 503.3 778.0 551.7 778.0 600.0 C772.7 580.0 764.6 560.5 762.0 540.0 C758.6 513.5 762.8 486.5 760.0 460.0 C757.4 435.4 750.7 411.3 746.0 387.0 Z"/>
+<path fill="url(#cur-ai)" d="M402.0 998.0 C403.0 983.7 402.7 969.2 405.0 955.0 C407.7 938.1 410.3 920.8 417.0 905.0 C422.2 892.6 431.0 881.9 440.0 872.0 C450.8 860.1 462.5 848.6 476.0 840.0 C501.4 823.8 528.7 810.8 556.0 798.0 C595.5 779.5 635.8 762.9 676.0 746.0 C703.8 734.3 731.3 721.4 760.0 712.0 C776.1 706.7 793.0 702.6 810.0 702.0 C909.3 698.6 1008.7 700.7 1108.0 700.0 C1097.3 709.3 1086.5 718.4 1076.0 728.0 C1055.8 746.4 1035.7 765.0 1016.0 784.0 C995.7 803.7 978.1 826.3 956.0 844.0 C937.8 858.6 917.5 871.1 896.0 880.0 C881.6 886.0 865.6 887.5 850.0 888.0 C780.0 890.2 710.0 886.3 640.0 888.0 C613.2 888.6 586.2 889.4 560.0 895.0 C539.1 899.5 519.5 909.1 500.0 918.0 C482.8 925.8 465.9 934.7 450.0 945.0 C439.1 952.1 428.7 960.4 420.0 970.0 C412.6 978.2 408.0 988.7 402.0 998.0 Z"/>
+</svg></div>
+<canvas id="trail" aria-hidden="true"></canvas>
+
+<script>
+const OPTIONS = [
+  ['Réticule (actuel)', "Point + anneau à graduations qui tourne, pourcentage de lecture à côté. Style « viseur »."],
+  ['Point magnétique', "Petit point plein qui grossit en disque sur les liens. Très sobre, façon Apple."],
+  ['Anneau de verre', "Petite loupe translucide qui floute et éclaire ce qu'elle survole. Cohérent avec le thème verre."],
+  ['Losange facette', "Éclat de verre incliné aux couleurs du logo, qui pivote et grandit sur les liens."],
+  ['Symbole Legacy', "Le logo en couleurs comme pointeur, dans un anneau qui devient doré sur les liens."],
+  ['Traînée lumineuse', "Point suivi d'une traînée bleue qui s'efface. Spectaculaire, mais distrait davantage."],
+  ['Curseur classique', "La flèche habituelle du système, sans effet. Le plus simple et le plus accessible."],
+  ['Réticule + traînée (1 + 6)', "Le réticule actuel, avec la traînée lumineuse qui suit la pointe. Sur le site, la traînée prendrait la couleur de chaque page."],
+];
+const body = document.body, box = document.getElementById('options');
+let current = 1;
+OPTIONS.forEach(([name, desc], i) => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'opt'; b.dataset.n = i + 1;
+  b.innerHTML = `<span class="num">${i + 1}</span><strong>${name}</strong><span class="d">${desc}</span>`;
+  b.addEventListener('click', () => select(i + 1));
+  box.appendChild(b);
+});
+function select(n) {
+  current = n;
+  for (let k = 1; k <= 8; k++) body.classList.toggle('c' + k, k === n);
+  body.classList.toggle('hide-system', n !== 7);
+  document.querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.n === n)));
+  document.getElementById('choice').innerHTML = `Choix actuel : <b>${n} · ${OPTIONS[n - 1][0]}</b>. Dis-moi simplement le numéro qui te plaît.`;
+}
+select(8);
+window.addEventListener('keydown', e => { if (e.target.tagName !== 'INPUT' && e.key >= '1' && e.key <= '8') select(+e.key); });
+
+// position : pointeur exact pour les points, suivi doux pour les anneaux
+let x = innerWidth / 2, y = innerHeight / 2, sx = x, sy = y;
+const $ = id => document.getElementById(id);
+const exact = ['c1-dot', 'c2-dot', 'c3-core', 'c4-dot'].map($);
+const soft = ['c1-ring', 'c1-label', 'c3-lens', 'c4-gem', 'c5-ring', 'c5-logo'].map($);
+addEventListener('mousemove', e => { x = e.clientX; y = e.clientY; for (const el of exact) el.style.transform = `translate(${x}px, ${y}px)`; });
+document.addEventListener('mouseover', e => {
+  const t = e.target instanceof Element ? e.target : null;
+  body.classList.toggle('hover', Boolean(t && t.closest('a, button')));
+  body.classList.toggle('over-field', Boolean(t && t.closest('input')));
+});
+const trail = $('trail'), ctx = trail.getContext('2d'), points = [];
+function resize() { const r = devicePixelRatio || 1; trail.width = innerWidth * r; trail.height = innerHeight * r; ctx.setTransform(r, 0, 0, r, 0, 0); }
+resize(); addEventListener('resize', resize);
+const stage = document.querySelector('.stage');
+function frame() {
+  sx += (x - sx) * 0.2; sy += (y - sy) * 0.2;
+  for (const el of soft) el.style.transform = `translate(${sx}px, ${sy}px)` + (el.id === 'c1-label' ? ' translate(26px, 14px)' : '');
+  const max = Math.max(1, stage.scrollHeight - stage.clientHeight);
+  $('c1-label').textContent = String(Math.round(100 * Math.min(1, x / innerWidth))).padStart(3, '0');
+  if (current === 6 || current === 8) {
+    points.push({ x, y, life: 1 });
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    for (let i = 1; i < points.length; i++) {
+      const a = points[i - 1], b = points[i];
+      ctx.strokeStyle = `rgba(25, 181, 255, ${b.life * 0.85})`;
+      ctx.lineWidth = 1 + b.life * 7; ctx.lineCap = 'round';
+      ctx.shadowColor = 'rgba(1, 117, 242, .9)'; ctx.shadowBlur = 14 * b.life;
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    }
+    for (const p of points) p.life -= 0.045;
+    while (points.length && points[0].life <= 0) points.shift();
+    const hover = body.classList.contains('hover');
+    ctx.shadowBlur = 16; ctx.fillStyle = '#fff';
+    if (current === 6) { ctx.beginPath(); ctx.arc(x, y, hover ? 9 : 4, 0, Math.PI * 2); ctx.fill(); }
+    else { ctx.shadowBlur = 8; ctx.beginPath(); ctx.arc(x, y, 2.2, 0, Math.PI * 2); ctx.fill(); }
+  }
+  requestAnimationFrame(frame);
+}
+frame();
+</script>
+</body>
+</html>

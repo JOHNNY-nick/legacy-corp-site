@@ -1,0 +1,63 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "title": "Livraison et accès | Legacy Corporation",
+  "meta_description": "Comment recevoir les logiciels et les services de Legacy Corporation : téléchargement, licence, installation sur vos serveurs, intervention sur devis.",
+  "palette": ["#2f7dff", "#3b2bd8", "#7a2bff", "#ff7a1a", "#c2410c"],
+  "hero": {
+    "eyebrow": "Boutique",
+    "title": ["Livraison", "et accès"],
+    "lead": "Rien n'est envoyé par la poste : nos logiciels se téléchargent ou s'installent chez vous, nos services se planifient avec vous."
+  },
+  "updated": "Dernière mise à jour : 1<sup>er</sup> décembre 2026",
+  "contact": {
+    "title": "Une question ?",
+    "lead": "Écrivez-nous, nous vous répondrons.",
+    "subject": "[Legacy Corp] Livraison et accès"
+  },
+  "sections": [
+    {
+      "id": "clean-slate-community",
+      "title": "Clean Slate Community",
+      "blocks": [
+        "Clean Slate Community se télécharge librement depuis la <a href=\"https://github.com/JOHNNY-nick/CleanSlate/releases\" rel=\"noopener\">page des versions du projet</a>, sur GitHub. Il est gratuit et open source (licence MIT) : aucune licence à saisir, et le logiciel n'envoie aucune donnée."
+      ]
+    },
+    {
+      "id": "clean-slate-pro",
+      "title": "Clean Slate Pro",
+      "blocks": [
+        "Clean Slate Pro n'est pas encore sorti. Une fois disponible, la licence s'affichera dès l'achat et vous sera envoyée par e-mail ; vous l'activerez dans le logiciel, sur chaque poste. Rien n'est envoyé par la poste.",
+        "Pendant la démonstration de la boutique, la licence s'affiche sur la page de confirmation, avec un bouton pour la copier et un fichier .lic à télécharger ; aucun e-mail n'est envoyé."
+      ]
+    },
+    {
+      "id": "kratos",
+      "title": "Kratos Entreprise",
+      "blocks": [
+        "Kratos n'est pas encore disponible à l'achat. Kratos Entreprise s'installe sur les serveurs de votre organisation : vos données restent sur votre infrastructure, là où vous la choisissez."
+      ]
+    },
+    {
+      "id": "lyrics-vocab",
+      "title": "Lyrics & Vocab",
+      "blocks": [
+        "L'application est accessible sur invitation : demandez la vôtre depuis la <a href=\"../lyrics-vocab/#contact\">page de Lyrics &amp; Vocab</a>."
+      ]
+    },
+    {
+      "id": "services",
+      "title": "Services de cybersécurité",
+      "blocks": [
+        "Chaque intervention commence par un devis. Une fois le devis accepté, nous planifions l'intervention avec vous."
+      ]
+    },
+    {
+      "id": "delais",
+      "title": "Délais",
+      "blocks": [
+        "Délais de livraison et d'intervention : à préciser. [PROVISOIRE]"
+      ]
+    }
+  ]
+}

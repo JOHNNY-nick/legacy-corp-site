@@ -1,0 +1,94 @@
+{
+  "template": "editorial",
+  "layout": "document",
+  "title": "Conditions d'achat | Legacy Corporation",
+  "meta_description": "Conditions d'achat de la boutique de Legacy Corporation : commande, licences, données collectées.",
+  "palette": [
+    "#2f7dff",
+    "#3b2bd8",
+    "#7a2bff",
+    "#ff7a1a",
+    "#c2410c"
+  ],
+  "hero": {
+    "eyebrow": "Boutique",
+    "title": [
+      "Conditions",
+      "d'achat"
+    ],
+    "lead": {
+      "edition_demo": "Ce site est une démonstration. Les achats de cette boutique sont simulés : aucun paiement réel n'a lieu, aucune carte n'est demandée, et les licences obtenues sont des licences de démonstration, sans valeur.",
+      "edition_publique": "Les achats en ligne ne sont pas encore ouverts : ces conditions décrivent le parcours d'achat tel qu'il fonctionnera."
+    }
+  },
+  "updated": "Dernière mise à jour : 4 décembre 2026",
+  "contact": {
+    "title": "Une question sur votre commande ?",
+    "lead": "Écrivez-nous, nous vous répondrons.",
+    "subject": "[Boutique] Conditions"
+  },
+  "sections": [
+    {
+      "id": "paiement",
+      "title": "Commande et paiement",
+      "blocks": [
+        {
+          "edition_demo": "Les achats de cette boutique sont simulés : aucun paiement réel n'a lieu, aucune carte n'est demandée, et les licences obtenues sont des licences de démonstration, sans valeur.",
+          "edition_publique": null
+        },
+        "Le paiement se fait sur la page de paiement de la boutique. Ce site ne demande jamais de carte bancaire.",
+        "La commande est confirmée dès que le paiement est validé ; les licences s'affichent alors sur la page de confirmation."
+      ]
+    },
+    {
+      "id": "licences",
+      "title": "Licences",
+      "blocks": [
+        "Une licence est créée pour chaque produit commandé, pour le nombre de postes, d'installations ou d'appareils choisi.",
+        "Conservez votre clé : elle s'affiche sur la page de confirmation et peut être copiée ou téléchargée (fichier .lic) ; elle n'est pas envoyée par e-mail.",
+        {
+          "edition_demo": "Une licence de démonstration n'active aucun logiciel et ne donne droit à rien.",
+          "edition_publique": null
+        }
+      ]
+    },
+    {
+      "id": "donnees",
+      "title": "Données collectées",
+      "blocks": [
+        {
+          "dl": [
+            [
+              "Panier",
+              "Enregistré dans votre navigateur seulement (aucun cookie), jusqu'au paiement ou jusqu'à ce que vous le vidiez."
+            ],
+            [
+              "E-mail",
+              "L'adresse saisie sur la page de paiement. Elle n'est pas utilisée pour vous écrire : aucun e-mail n'est envoyé."
+            ],
+            [
+              "Commande",
+              "Le produit, le nombre de postes, le montant et la licence."
+            ],
+            [
+              "Adresse IP",
+              "Hachée, jamais conservée en clair, pour limiter les abus (par exemple un nombre maximal de commandes par jour)."
+            ]
+          ]
+        },
+        "La commande, l'adresse e-mail, la licence et les postes éventuellement activés sont effacés au bout de 30 jours par une purge automatique quotidienne. L'hébergeur de la base garde en plus un historique de restauration de 6 heures.",
+        "L'adresse IP hachée est conservée 48 heures. [PROVISOIRE]",
+        "Limites : 30 commandes par jour et par adresse IP, 1 000 par jour au total. Une fois le plafond atteint, la page l'indique. [PROVISOIRE]",
+        "Le détail de ces traitements figure dans la <a href=\"../confidentialite/#achat\">politique de confidentialité</a>."
+      ]
+    },
+    {
+      "id": "hebergement",
+      "title": "Où sont traitées les données",
+      "blocks": [
+        "Le site et son API sont hébergés par Cloudflare (Pages pour le site, fonctions pour l'API). Les commandes sont enregistrées dans une base de données chez Neon."
+      ]
+    }
+  ],
+  "path": "conditions/"
+}

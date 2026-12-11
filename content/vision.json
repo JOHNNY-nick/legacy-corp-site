@@ -1,0 +1,115 @@
+{
+  "template": "editorial",
+  "layout": "manifeste",
+  "title": "Vision — Un héritage numérique pour l'Afrique | Legacy Corporation",
+  "meta_description": "La vision de Legacy Corporation : souveraineté numérique, pôles IA et IoT, accompagnement des jeunes entrepreneurs, hackathons et concours pour les lycéens.",
+  "palette": [
+    "#ffb21c",
+    "#ff7a1a",
+    "#e0478a",
+    "#7a2bff",
+    "#2f7dff"
+  ],
+  "background": [
+    "#ff7a1a",
+    "#7a2bff",
+    "#2f7dff"
+  ],
+  "cursor_trail": "#ff7a1a",
+  "hero": {
+    "kicker": "Souveraineté numérique africaine",
+    "title": [
+      "Un héritage",
+      "pour demain"
+    ],
+    "highlight": [
+      "héritage",
+      "demain"
+    ],
+    "lead": "Legacy Corporation veut prouver qu'un géant de la tech peut naître en Afrique. Notre ambition se mesure à ce que nous transmettrons."
+  },
+  "about": {
+    "title": [
+      "Ne plus dépendre,",
+      "construire"
+    ],
+    "text": "Nos données, nos communications et nos outils de travail dépendent aujourd'hui d'acteurs lointains. La souveraineté numérique n'est pas un repli : c'est la capacité de choisir. Nous voulons que les générations suivantes héritent de cette capacité, et de l'envie de la faire grandir."
+  },
+  "benefits": {
+    "title": [
+      "Nos pôles",
+      "à venir"
+    ],
+    "items": [
+      {
+        "icon": "spark",
+        "soon": true,
+        "text": "Un pôle de création de modèles d'intelligence artificielle."
+      },
+      {
+        "icon": "wrench",
+        "soon": true,
+        "text": "Un pôle de recherche en IoT et systèmes embarqués."
+      },
+      {
+        "icon": "target",
+        "soon": true,
+        "text": "L'accompagnement des jeunes entrepreneurs ambitieux."
+      },
+      {
+        "icon": "people",
+        "soon": true,
+        "text": "Un programme jeunesse : hackathons et concours."
+      }
+    ]
+  },
+  "results": {
+    "title": [
+      "La jeunesse",
+      "au premier plan"
+    ],
+    "lead": "Hackathons, concours de mathématiques pour les lycéens, concours de sciences : nous voulons révéler les talents tôt. [PROVISOIRE]",
+    "formats": [
+      "Hackathons",
+      "Concours de mathématiques",
+      "Concours de sciences"
+    ]
+  },
+  "figures": [
+    {
+      "value": 4,
+      "suffix": "",
+      "label": "pôles d'avenir<br>en préparation"
+    },
+    {
+      "value": 3,
+      "suffix": "",
+      "label": "formats prévus pour la jeunesse :<br>hackathons, maths, sciences"
+    },
+    {
+      "value": 54,
+      "suffix": "",
+      "featured": true,
+      "label": "pays africains,<br>un même horizon"
+    }
+  ],
+  "contact": {
+    "title": [
+      "Rejoignez",
+      "l'héritage."
+    ],
+    "lead": "École, entreprise, institution, talent : construisons ensemble.<br>Écrivez-nous.",
+    "subject": "[Vision] Partenariat / programme jeunesse"
+  },
+  "more": {
+    "title": "Souveraineté numérique africaine : notre vision",
+    "paragraphs": [
+      "Legacy Corporation veut prouver qu'un géant de la tech peut naître en Afrique, et laisser aux générations futures un héritage : des outils, des compétences et un état d'esprit d'émancipation.",
+      "Quatre pôles sont en préparation : la création de modèles d'intelligence artificielle, la recherche en IoT et systèmes embarqués, l'accompagnement des jeunes entrepreneurs ambitieux, et un programme jeunesse, avec des hackathons, des concours de mathématiques pour les lycéens et des concours de sciences."
+    ],
+    "link": {
+      "label": "Nos lectures sur la souveraineté numérique",
+      "href": "#pour-aller-plus-loin"
+    }
+  }
+}
